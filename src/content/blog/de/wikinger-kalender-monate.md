@@ -1,7 +1,7 @@
 ---
 title: "Der Wikinger-Kalender: Winter, Sommer und die alten Monate"
 description: "Wikinger-Kalender erklärt: zwei Jahreszeiten, 364 Tage, Schaltwoche und die zwölf isländischen Monate. Was Quellen belegen und was spätere Zutat ist."
-pubDate: 2026-01-01
+pubDate: 2026-11-29
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikingerzeit", "Island", "Jul", "Althing", "Nordische Gesellschaft"]
 heroImage: "/images/library/alltag/longhouse.jpg"

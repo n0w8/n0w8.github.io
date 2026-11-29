@@ -1,7 +1,7 @@
 ---
 title: "The Viking Calendar: Winter, Summer and the Old Months"
 description: "The Viking calendar explained: two seasons, a 364-day year, a leap week and twelve Icelandic months. What the sources prove and what is later invention."
-pubDate: 2026-01-01
+pubDate: 2026-11-29
 category: "Alltag & Kultur"
 tags: ["Daily Life", "Viking Age", "Iceland", "Yule", "Althing", "Viking Society"]
 heroImage: "/images/library/alltag/longhouse.jpg"
