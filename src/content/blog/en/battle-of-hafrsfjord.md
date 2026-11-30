@@ -1,7 +1,7 @@
 ---
 title: "Battle of Hafrsfjord: Did It Really Happen?"
 description: "The Battle of Hafrsfjord around 872: what Snorri, Hornklofi and archaeology tell us about Harald Fairhair, and why the date is still disputed today."
-pubDate: 2026-01-01
+pubDate: 2026-11-30
 category: "Krieger & Schlachten"
 tags: ["Battle of Hafrsfjord", "Harald Fairhair", "Heimskringla", "Viking Age", "Skalds", "Norway"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"

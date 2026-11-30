@@ -1,7 +1,7 @@
 ---
 title: "Schlacht bei Hafrsfjord: Gab es sie wirklich?"
 description: "Die Schlacht bei Hafrsfjord um 872: Was Snorri, Hornklofi und die Archäologie über Harald Schönhaar wissen und warum das Datum bis heute umstritten ist."
-pubDate: 2026-01-01
+pubDate: 2026-11-30
 category: "Krieger & Schlachten"
 tags: ["Schlacht bei Hafrsfjord", "Harald Schönhaar", "Heimskringla", "Wikingerzeit", "Skalden", "Norwegen"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"
