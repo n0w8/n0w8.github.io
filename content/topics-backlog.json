@@ -2335,13 +2335,16 @@
     },
     {
       "translationKey": "holmgang-zweikampf-wikinger",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "holmgang zweikampf wikinger",
       "keyword_en": "holmgang viking duel",
       "title_de": "Holmgang: So lief ein Wikinger-Zweikampf ab",
-      "title_en": "Holmgang: How a Viking Duel Worked"
+      "title_en": "Holmgang: How a Viking Duel Worked",
+      "queuedDate": "2026-12-01",
+      "slug_de": "holmgang-zweikampf-wikinger",
+      "slug_en": "holmgang-viking-duel"
     },
     {
       "translationKey": "schlacht-svolder-1000",
