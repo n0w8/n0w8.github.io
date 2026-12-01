@@ -1,7 +1,7 @@
 ---
 title: "Frigg: Odins Frau und die Göttin des Schicksalswissens"
 description: "Frigg Göttin im Überblick: Fensalir, Friggs Eide für Balder, die Wette um Geirröd, Saxos Skandal und Lokis Vorwürfe - was die Quellen belegen."
-pubDate: 2026-01-01
+pubDate: 2026-12-01
 category: "Mythologie"
 tags: ["Frigg", "Odin", "Nordische Mythologie", "Edda", "Balder", "Nordische Götter"]
 heroImage: "/images/library/mythologie/aurora-temple.jpg"

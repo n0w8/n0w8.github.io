@@ -1,7 +1,7 @@
 ---
 title: "Frigg: Odin's Wife and Goddess of Hidden Fate"
 description: "Frigg Norse goddess explained: Fensalir, her oaths for Baldr, the wager over Geirröd, Saxo's scandal and Loki's taunts - what the sources say."
-pubDate: 2026-01-01
+pubDate: 2026-12-01
 category: "Mythologie"
 tags: ["Frigg", "Odin", "Norse Mythology", "Edda", "Baldr", "Norse Gods"]
 heroImage: "/images/library/mythologie/aurora-temple.jpg"
