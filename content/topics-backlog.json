@@ -2249,6 +2249,169 @@
       "keyword_en": "havamal sayings",
       "title_de": "Hávamál Sprüche: Odins Regeln für Gäste",
       "title_en": "Havamal Sayings: Odin's Rules for Guests and Hosts"
+    },
+    {
+      "translationKey": "ullr-gott-ski-bogen",
+      "status": "done",
+      "category": "Mythologie",
+      "artistKey": "domsgard",
+      "keyword_de": "ullr nordischer gott",
+      "keyword_en": "ullr norse god",
+      "title_de": "Ullr: Gott des Winters, der Skier und des Bogens",
+      "title_en": "Ullr: Norse God of Skis, Bow and Winter Duels",
+      "queuedDate": "2026-12-01",
+      "slug_de": "ullr-gott-ski-bogen",
+      "slug_en": "ullr-norse-god-skis-bow"
+    },
+    {
+      "translationKey": "sif-goettin-goldenes-haar",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "eldruna",
+      "keyword_de": "sif göttin",
+      "keyword_en": "sif norse goddess",
+      "title_de": "Sif: Thors Frau und das Geheimnis ihres goldenen Haars",
+      "title_en": "Sif: Thor's Wife and the Secret of Her Golden Hair"
+    },
+    {
+      "translationKey": "forseti-gott-der-gerechtigkeit",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "domsgard",
+      "keyword_de": "forseti nordischer gott",
+      "keyword_en": "forseti norse god of justice",
+      "title_de": "Forseti: Der Gott, der jeden Streit schlichtet",
+      "title_en": "Forseti: The God Who Settled Every Dispute"
+    },
+    {
+      "translationKey": "vidar-der-schweigende-raecher",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "domsgard",
+      "keyword_de": "vidar nordischer gott",
+      "keyword_en": "vidar norse god",
+      "title_de": "Vidar: Der schweigende Rächer von Ragnarök",
+      "title_en": "Vidar: The Silent Avenger of Ragnarok"
+    },
+    {
+      "translationKey": "aegir-ran-meeresgoetter",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "eldruna",
+      "keyword_de": "aegir ran meeresgötter",
+      "keyword_en": "aegir and ran sea gods",
+      "title_de": "Ägir und Rán: Die Meeresgötter und ihr Goldnetz",
+      "title_en": "Aegir and Ran: The Sea Gods and Their Net"
+    },
+    {
+      "translationKey": "nidhoegg-wurzeln-yggdrasil",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "domsgard",
+      "keyword_de": "nidhöggr drache yggdrasil",
+      "keyword_en": "nidhogg dragon yggdrasil",
+      "title_de": "Nidhöggr: Der Drache an den Wurzeln Yggdrasils",
+      "title_en": "Nidhogg: The Dragon at the Roots of Yggdrasil"
+    },
+    {
+      "translationKey": "jarl-karl-thrall-staende",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "jarl karl thrall stände",
+      "keyword_en": "viking social classes jarl karl thrall",
+      "title_de": "Jarl, Karl, Thrall: Die drei Stände der Wikinger",
+      "title_en": "Jarl, Karl, Thrall: The Three Classes of Viking Society"
+    },
+    {
+      "translationKey": "odal-erbrecht-wikinger",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger erbrecht odal",
+      "keyword_en": "viking inheritance odal law",
+      "title_de": "Odal: Wie Wikinger Land erbten und verteidigten",
+      "title_en": "Odal: How Vikings Inherited and Defended Land"
+    },
+    {
+      "translationKey": "holmgang-zweikampf-wikinger",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "holmgang zweikampf wikinger",
+      "keyword_en": "holmgang viking duel",
+      "title_de": "Holmgang: So lief ein Wikinger-Zweikampf ab",
+      "title_en": "Holmgang: How a Viking Duel Worked"
+    },
+    {
+      "translationKey": "schlacht-svolder-1000",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "schlacht von svolder 1000",
+      "keyword_en": "battle of svolder 1000",
+      "title_de": "Die Schlacht von Svolder 1000: Olaf Tryggvasons letzter Kampf",
+      "title_en": "The Battle of Svolder 1000: Olaf Tryggvason's Last Fight"
+    },
+    {
+      "translationKey": "schlacht-clontarf-1014",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "schlacht von clontarf 1014",
+      "keyword_en": "battle of clontarf 1014",
+      "title_de": "Clontarf 1014: Der Tag, an dem Brian Boru starb",
+      "title_en": "Clontarf 1014: The Day Brian Boru Died"
+    },
+    {
+      "translationKey": "fehu-rune-vieh-besitz",
+      "status": "todo",
+      "category": "Runen & Symbole",
+      "artistKey": "eldruna",
+      "keyword_de": "fehu rune bedeutung",
+      "keyword_en": "fehu rune meaning",
+      "title_de": "Fehu-Rune: Warum die erste Rune Vieh und Besitz bedeutet",
+      "title_en": "Fehu Rune: Why the First Rune Means Cattle and Wealth"
+    },
+    {
+      "translationKey": "wikinger-medizin-heilkraeuter",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger medizin heilkräuter",
+      "keyword_en": "viking medicine healing herbs",
+      "title_de": "Wikinger-Medizin: Heilkräuter, Wunden und Knochenbrüche",
+      "title_en": "Viking Medicine: Herbs, Wounds and Broken Bones"
+    },
+    {
+      "translationKey": "knorr-handelsschiff-wikinger",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "domsgard",
+      "keyword_de": "knorr handelsschiff wikinger",
+      "keyword_en": "viking knorr cargo ship",
+      "title_de": "Der Knorr: Das Frachtschiff, das Grönland versorgte",
+      "title_en": "The Knarr: The Cargo Ship That Supplied Greenland"
+    },
+    {
+      "translationKey": "wikinger-tiere-pferd-hund-rind",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger tiere pferd hund",
+      "keyword_en": "viking animals horse dog cattle",
+      "title_de": "Wikinger-Tiere: Pferde, Hunde und Rinder im Alltag",
+      "title_en": "Viking Animals: Horses, Dogs and Cattle in Daily Life"
+    },
+    {
+      "translationKey": "eberkopf-schlachtformation-svinfylking",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "eberkopf schlachtformation wikinger",
+      "keyword_en": "viking boar's head formation svinfylking",
+      "title_de": "Svinfylking: Gab es den Eberkopf der Wikinger wirklich?",
+      "title_en": "Svinfylking: Did the Viking Boar's Head Formation Exist?"
     }
   ]
 }
