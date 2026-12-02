@@ -2315,13 +2315,16 @@
     },
     {
       "translationKey": "jarl-karl-thrall-staende",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "jarl karl thrall stände",
       "keyword_en": "viking social classes jarl karl thrall",
       "title_de": "Jarl, Karl, Thrall: Die drei Stände der Wikinger",
-      "title_en": "Jarl, Karl, Thrall: The Three Classes of Viking Society"
+      "title_en": "Jarl, Karl, Thrall: The Three Classes of Viking Society",
+      "queuedDate": "2026-12-02",
+      "slug_de": "jarl-karl-thrall-staende-wikinger",
+      "slug_en": "viking-social-classes-jarl-karl-thrall"
     },
     {
       "translationKey": "odal-erbrecht-wikinger",
