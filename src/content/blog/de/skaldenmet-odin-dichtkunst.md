@@ -1,7 +1,7 @@
 ---
 title: "Der Skaldenmet: Wie Odin die Dichtkunst stahl"
 description: "Der Skaldenmet erklärt: Kvasirs Blut, Gunnlöð, Suttungs Berg und Odins Flug als Adler - was Snorri und die Hávamál tatsächlich über die Dichtkunst erzählen."
-pubDate: 2026-01-01
+pubDate: 2026-12-02
 category: "Mythologie"
 tags: ["Odin", "Nordische Mythologie", "Edda", "Prosa-Edda", "Skalden", "Hávamál"]
 heroImage: "/images/library/mythologie/asgard.jpg"

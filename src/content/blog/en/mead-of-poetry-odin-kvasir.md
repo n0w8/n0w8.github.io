@@ -1,7 +1,7 @@
 ---
 title: "The Mead of Poetry: How Odin Stole the Gift of Verse"
 description: "The mead of poetry explained: Kvasir's blood, Gunnlöð, Suttung's mountain and Odin's flight as an eagle - what Snorri and the Hávamál really say."
-pubDate: 2026-01-01
+pubDate: 2026-12-02
 category: "Mythologie"
 tags: ["Odin", "Norse Mythology", "Edda", "Prose Edda", "Skalds", "Hávamál"]
 heroImage: "/images/library/mythologie/asgard.jpg"
