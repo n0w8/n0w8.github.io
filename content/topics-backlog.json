@@ -2351,13 +2351,16 @@
     },
     {
       "translationKey": "schlacht-svolder-1000",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "schlacht von svolder 1000",
       "keyword_en": "battle of svolder 1000",
       "title_de": "Die Schlacht von Svolder 1000: Olaf Tryggvasons letzter Kampf",
-      "title_en": "The Battle of Svolder 1000: Olaf Tryggvason's Last Fight"
+      "title_en": "The Battle of Svolder 1000: Olaf Tryggvason's Last Fight",
+      "queuedDate": "2026-12-02",
+      "slug_de": "schlacht-von-svolder-1000",
+      "slug_en": "battle-of-svolder-1000"
     },
     {
       "translationKey": "schlacht-clontarf-1014",
