@@ -2275,13 +2275,16 @@
     },
     {
       "translationKey": "forseti-gott-der-gerechtigkeit",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "domsgard",
       "keyword_de": "forseti nordischer gott",
       "keyword_en": "forseti norse god of justice",
       "title_de": "Forseti: Der Gott, der jeden Streit schlichtet",
-      "title_en": "Forseti: The God Who Settled Every Dispute"
+      "title_en": "Forseti: The God Who Settled Every Dispute",
+      "queuedDate": "2026-12-03",
+      "slug_de": "forseti-nordischer-gott-gerechtigkeit",
+      "slug_en": "forseti-norse-god-of-justice"
     },
     {
       "translationKey": "vidar-der-schweigende-raecher",
