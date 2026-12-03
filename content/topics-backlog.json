@@ -2288,13 +2288,16 @@
     },
     {
       "translationKey": "vidar-der-schweigende-raecher",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "domsgard",
       "keyword_de": "vidar nordischer gott",
       "keyword_en": "vidar norse god",
       "title_de": "Vidar: Der schweigende Rächer von Ragnarök",
-      "title_en": "Vidar: The Silent Avenger of Ragnarok"
+      "title_en": "Vidar: The Silent Avenger of Ragnarok",
+      "queuedDate": "2026-12-03",
+      "slug_de": "vidar-nordischer-gott-ragnarok",
+      "slug_en": "vidar-norse-god-ragnarok"
     },
     {
       "translationKey": "aegir-ran-meeresgoetter",
