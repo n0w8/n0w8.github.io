@@ -1,7 +1,7 @@
 ---
 title: "Life Aboard a Viking Ship: How the Crew Lived"
 description: "Life aboard a Viking ship: 32 oars on Gokstad, rowing versus sailing, steering, food, sleeping and gear. What finds and sources actually say about the crew."
-pubDate: 2026-01-01
+pubDate: 2026-12-03
 category: "Alltag & Kultur"
 tags: ["Longship", "Seafaring", "Viking Daily Life", "Gokstad Ship", "Skuldelev", "Daily Life"]
 heroImage: "/images/library/alltag/harbor.jpg"

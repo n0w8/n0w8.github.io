@@ -1,7 +1,7 @@
 ---
 title: "Leben an Bord: So lebte eine Wikingerschiff-Mannschaft"
 description: "Leben an Bord eines Wikingerschiffs: 32 Riemen auf der Gokstad, Wachen, Proviant, Steuerbord und Nachtlager. Was Funde und Quellen über die Mannschaft belegen."
-pubDate: 2026-01-01
+pubDate: 2026-12-03
 category: "Alltag & Kultur"
 tags: ["Langschiff", "Seefahrt", "Wikinger Alltag", "Gokstad-Schiff", "Skuldelev", "Alltag"]
 heroImage: "/images/library/alltag/harbor.jpg"
