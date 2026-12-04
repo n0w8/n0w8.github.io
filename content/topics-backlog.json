@@ -2265,13 +2265,16 @@
     },
     {
       "translationKey": "sif-goettin-goldenes-haar",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "eldruna",
       "keyword_de": "sif göttin",
       "keyword_en": "sif norse goddess",
       "title_de": "Sif: Thors Frau und das Geheimnis ihres goldenen Haars",
-      "title_en": "Sif: Thor's Wife and the Secret of Her Golden Hair"
+      "title_en": "Sif: Thor's Wife and the Secret of Her Golden Hair",
+      "queuedDate": "2026-12-04",
+      "slug_de": "sif-goettin-thors-frau",
+      "slug_en": "sif-norse-goddess-thors-wife"
     },
     {
       "translationKey": "forseti-gott-der-gerechtigkeit",
