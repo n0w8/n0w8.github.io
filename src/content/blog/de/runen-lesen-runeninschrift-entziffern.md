@@ -1,7 +1,7 @@
 ---
 title: "Runen lesen: Eine Runeninschrift in 6 Schritten"
 description: "Runen lesen Schritt für Schritt: Runenreihe bestimmen, Leserichtung finden, umschreiben, übersetzen. Mit Tabelle des Jüngeren Futhark und Beispielen."
-pubDate: 2026-01-01
+pubDate: 2026-12-04
 category: "Runen & Symbole"
 tags: ["Runen", "Futhark", "Runensteine", "Schrift", "Wikingerzeit", "Jelling"]
 heroImage: "/images/library/runen/runes-closeup.jpg"

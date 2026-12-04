@@ -1,7 +1,7 @@
 ---
 title: "How to Read Runes: A Rune Inscription in 6 Steps"
 description: "How to read runes step by step: identify the futhark, find the reading direction, transliterate and translate. With a Younger Futhark table and real examples."
-pubDate: 2026-01-01
+pubDate: 2026-12-04
 category: "Runen & Symbole"
 tags: ["Runes", "Futhark", "Rune Stones", "Viking Age", "Writing", "Jelling"]
 heroImage: "/images/library/runen/runes-closeup.jpg"
