@@ -2311,13 +2311,16 @@
     },
     {
       "translationKey": "nidhoegg-wurzeln-yggdrasil",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "domsgard",
       "keyword_de": "nidhöggr drache yggdrasil",
       "keyword_en": "nidhogg dragon yggdrasil",
       "title_de": "Nidhöggr: Der Drache an den Wurzeln Yggdrasils",
-      "title_en": "Nidhogg: The Dragon at the Roots of Yggdrasil"
+      "title_en": "Nidhogg: The Dragon at the Roots of Yggdrasil",
+      "queuedDate": "2026-12-04",
+      "slug_de": "nidhoeggr-drache-yggdrasil-wurzeln",
+      "slug_en": "nidhogg-dragon-yggdrasil-roots"
     },
     {
       "translationKey": "jarl-karl-thrall-staende",
