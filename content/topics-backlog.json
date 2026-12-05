@@ -2343,13 +2343,16 @@
     },
     {
       "translationKey": "odal-erbrecht-wikinger",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger erbrecht odal",
       "keyword_en": "viking inheritance odal law",
       "title_de": "Odal: Wie Wikinger Land erbten und verteidigten",
-      "title_en": "Odal: How Vikings Inherited and Defended Land"
+      "title_en": "Odal: How Vikings Inherited and Defended Land",
+      "queuedDate": "2026-12-05",
+      "slug_de": "wikinger-erbrecht-odal-land",
+      "slug_en": "viking-inheritance-law-odal"
     },
     {
       "translationKey": "holmgang-zweikampf-wikinger",
