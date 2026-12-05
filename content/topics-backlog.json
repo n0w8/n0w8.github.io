@@ -2304,13 +2304,16 @@
     },
     {
       "translationKey": "aegir-ran-meeresgoetter",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "eldruna",
       "keyword_de": "aegir ran meeresgötter",
       "keyword_en": "aegir and ran sea gods",
       "title_de": "Ägir und Rán: Die Meeresgötter und ihr Goldnetz",
-      "title_en": "Aegir and Ran: The Sea Gods and Their Net"
+      "title_en": "Aegir and Ran: The Sea Gods and Their Net",
+      "queuedDate": "2026-12-05",
+      "slug_de": "aegir-und-ran-meeresgoetter",
+      "slug_en": "aegir-and-ran-sea-gods"
     },
     {
       "translationKey": "nidhoegg-wurzeln-yggdrasil",
