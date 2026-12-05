@@ -1,7 +1,7 @@
 ---
 title: "Viking Farm Life: A Year of Sowing, Haymaking and Slaughter"
 description: "A Viking farm year from sowing to haymaking, summer pastures and the slaughter month. How a farm in Scandinavia and Iceland actually survived the winter."
-pubDate: 2026-01-01
+pubDate: 2026-12-05
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Longhouse", "Viking Food", "Archaeology", "Iceland", "Viking Age"]
 heroImage: "/images/library/alltag/village-fjord.jpg"

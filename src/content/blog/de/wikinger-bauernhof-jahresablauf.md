@@ -1,7 +1,7 @@
 ---
 title: "Wikinger Bauernhof: Ein Jahr zwischen Aussaat, Heuernte und Schlachtzeit"
 description: "Der Wikinger Bauernhof im Jahreslauf: Aussaat, Heuernte, Sommerweide und Schlachtmonat. Wie ein Hof in Skandinavien und Island wirklich über den Winter kam."
-pubDate: 2026-01-01
+pubDate: 2026-12-05
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikingerzeit", "Langhaus", "Wikinger Essen", "Archäologie", "Island"]
 heroImage: "/images/library/alltag/village-fjord.jpg"
