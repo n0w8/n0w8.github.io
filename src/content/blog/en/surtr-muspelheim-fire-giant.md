@@ -1,7 +1,7 @@
 ---
 title: "Surtr and Muspelheim: The Fire at the End of the World"
 description: "Surtr and Muspelheim explained: the guardian of the fire realm, the sparks of creation, the flaming sword and the world-burning at Ragnarok - with sources from Voluspa and Snorri."
-pubDate: 2026-01-01
+pubDate: 2026-12-06
 category: "Mythologie"
 tags: ["Surtr", "Ragnarok", "Norse Mythology", "Edda", "Mythology", "Iceland"]
 heroImage: "/images/library/mythologie/asgard.jpg"

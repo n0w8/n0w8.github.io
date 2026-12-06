@@ -1,7 +1,7 @@
 ---
 title: "Surtr und Muspelheim: Das Feuer am Ende der Welt"
 description: "Surtr und Muspelheim erklärt: Wächter des Feuerreichs, Schöpfungsfunken, Flammenschwert und Weltenbrand bei Ragnarök - mit Quellen aus Völuspá und Snorri-Edda."
-pubDate: 2026-01-01
+pubDate: 2026-12-06
 category: "Mythologie"
 tags: ["Surtr", "Ragnarök", "Nordische Mythologie", "Edda", "Mythologie", "Island"]
 heroImage: "/images/library/mythologie/asgard.jpg"
