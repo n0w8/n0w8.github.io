@@ -2382,13 +2382,16 @@
     },
     {
       "translationKey": "schlacht-clontarf-1014",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "schlacht von clontarf 1014",
       "keyword_en": "battle of clontarf 1014",
       "title_de": "Clontarf 1014: Der Tag, an dem Brian Boru starb",
-      "title_en": "Clontarf 1014: The Day Brian Boru Died"
+      "title_en": "Clontarf 1014: The Day Brian Boru Died",
+      "queuedDate": "2026-12-06",
+      "slug_de": "schlacht-clontarf-1014-brian-boru",
+      "slug_en": "battle-of-clontarf-1014-brian-boru"
     },
     {
       "translationKey": "fehu-rune-vieh-besitz",
