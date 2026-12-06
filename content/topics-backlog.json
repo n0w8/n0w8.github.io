@@ -2432,13 +2432,16 @@
     },
     {
       "translationKey": "eberkopf-schlachtformation-svinfylking",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "eberkopf schlachtformation wikinger",
       "keyword_en": "viking boar's head formation svinfylking",
       "title_de": "Svinfylking: Gab es den Eberkopf der Wikinger wirklich?",
-      "title_en": "Svinfylking: Did the Viking Boar's Head Formation Exist?"
+      "title_en": "Svinfylking: Did the Viking Boar's Head Formation Exist?",
+      "queuedDate": "2026-12-06",
+      "slug_de": "svinfylking-eberkopf-schlachtformation",
+      "slug_en": "svinfylking-boars-head-formation"
     }
   ]
 }
