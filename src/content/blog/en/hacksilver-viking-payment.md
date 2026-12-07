@@ -1,7 +1,7 @@
 ---
 title: "Hacksilver: How Vikings Paid Without Coins"
 description: "Hacksilver was Viking money: cut-up silver weighed on small scales. How payment by weight worked, where the silver came from and how buyers spotted fakes."
-pubDate: 2026-01-01
+pubDate: 2026-12-07
 category: "Alltag & Kultur"
 tags: ["Hacksilver", "Viking Silver Hoard", "Dirham", "Viking Age", "Viking Daily Life", "Viking Trade"]
 heroImage: "/images/library/alltag/harbor.jpg"

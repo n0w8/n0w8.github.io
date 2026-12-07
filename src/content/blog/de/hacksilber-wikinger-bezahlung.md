@@ -1,7 +1,7 @@
 ---
 title: "Hacksilber: Wie Wikinger ohne Münzen bezahlten"
 description: "Hacksilber war das Wikinger-Geld: zerhacktes Silber, auf der Feinwaage gewogen. Wie das Bezahlen mit Gewicht funktionierte und woran man Betrug erkannte."
-pubDate: 2026-01-01
+pubDate: 2026-12-07
 category: "Alltag & Kultur"
 tags: ["Hacksilber", "Wikinger-Silberschatz", "Dirham", "Wikingerzeit", "Wikinger Alltag", "Wikinger Handel"]
 heroImage: "/images/library/alltag/harbor.jpg"
