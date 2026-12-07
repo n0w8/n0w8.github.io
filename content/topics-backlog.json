@@ -2418,13 +2418,16 @@
     },
     {
       "translationKey": "knorr-handelsschiff-wikinger",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "domsgard",
       "keyword_de": "knorr handelsschiff wikinger",
       "keyword_en": "viking knorr cargo ship",
       "title_de": "Der Knorr: Das Frachtschiff, das Grönland versorgte",
-      "title_en": "The Knarr: The Cargo Ship That Supplied Greenland"
+      "title_en": "The Knarr: The Cargo Ship That Supplied Greenland",
+      "queuedDate": "2026-12-07",
+      "slug_de": "knorr-handelsschiff-wikinger",
+      "slug_en": "viking-knarr-cargo-ship"
     },
     {
       "translationKey": "wikinger-tiere-pferd-hund-rind",
