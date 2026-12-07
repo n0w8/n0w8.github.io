@@ -2405,13 +2405,16 @@
     },
     {
       "translationKey": "wikinger-medizin-heilkraeuter",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger medizin heilkräuter",
       "keyword_en": "viking medicine healing herbs",
       "title_de": "Wikinger-Medizin: Heilkräuter, Wunden und Knochenbrüche",
-      "title_en": "Viking Medicine: Herbs, Wounds and Broken Bones"
+      "title_en": "Viking Medicine: Herbs, Wounds and Broken Bones",
+      "queuedDate": "2026-12-07",
+      "slug_de": "wikinger-medizin-heilkraeuter-wunden",
+      "slug_en": "viking-medicine-herbs-wounds"
     },
     {
       "translationKey": "knorr-handelsschiff-wikinger",
