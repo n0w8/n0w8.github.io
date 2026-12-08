@@ -1,7 +1,7 @@
 ---
 title: "Gewichtswebstuhl der Wikinger: So entstanden Stoffe"
 description: "Der Gewichtswebstuhl der Wikinger: Wie aus Wolle Kleidung, Segeltuch und Zahlungsmittel wurde, was Webgewichte verraten und warum Weben Frauenarbeit war."
-pubDate: 2026-01-01
+pubDate: 2026-12-08
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Handwerk", "Textilhandwerk", "Wikinger Kleidung", "Wikingerzeit", "Island"]
 heroImage: "/images/library/alltag/longhouse.jpg"

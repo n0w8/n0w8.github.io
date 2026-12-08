@@ -1,7 +1,7 @@
 ---
 title: "Viking Warp-Weighted Loom: How Cloth Was Woven"
 description: "The Viking warp-weighted loom explained: how wool became clothing, sailcloth and money, what loom weights reveal and why weaving was mostly women's work."
-pubDate: 2026-01-01
+pubDate: 2026-12-08
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Craftsmanship", "Textile Craft", "Viking Clothing", "Viking Age", "Iceland"]
 heroImage: "/images/library/alltag/longhouse.jpg"
