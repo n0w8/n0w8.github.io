@@ -2434,13 +2434,16 @@
     },
     {
       "translationKey": "wikinger-tiere-pferd-hund-rind",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger tiere pferd hund",
       "keyword_en": "viking animals horse dog cattle",
       "title_de": "Wikinger-Tiere: Pferde, Hunde und Rinder im Alltag",
-      "title_en": "Viking Animals: Horses, Dogs and Cattle in Daily Life"
+      "title_en": "Viking Animals: Horses, Dogs and Cattle in Daily Life",
+      "queuedDate": "2026-12-08",
+      "slug_de": "wikinger-tiere-pferd-hund-rind",
+      "slug_en": "viking-animals-horses-dogs-cattle"
     },
     {
       "translationKey": "eberkopf-schlachtformation-svinfylking",
