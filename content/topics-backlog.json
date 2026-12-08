@@ -2395,13 +2395,16 @@
     },
     {
       "translationKey": "fehu-rune-vieh-besitz",
-      "status": "todo",
+      "status": "done",
       "category": "Runen & Symbole",
       "artistKey": "eldruna",
       "keyword_de": "fehu rune bedeutung",
       "keyword_en": "fehu rune meaning",
       "title_de": "Fehu-Rune: Warum die erste Rune Vieh und Besitz bedeutet",
-      "title_en": "Fehu Rune: Why the First Rune Means Cattle and Wealth"
+      "title_en": "Fehu Rune: Why the First Rune Means Cattle and Wealth",
+      "queuedDate": "2026-12-08",
+      "slug_de": "fehu-rune-bedeutung",
+      "slug_en": "fehu-rune-meaning"
     },
     {
       "translationKey": "wikinger-medizin-heilkraeuter",
