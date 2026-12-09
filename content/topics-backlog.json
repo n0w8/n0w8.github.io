@@ -2457,6 +2457,159 @@
       "queuedDate": "2026-12-06",
       "slug_de": "svinfylking-eberkopf-schlachtformation",
       "slug_en": "svinfylking-boars-head-formation"
+    },
+    {
+      "translationKey": "wikinger-schiffsnamen-und-taufe",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger schiffsnamen",
+      "keyword_en": "viking ship names",
+      "title_de": "Wie hiessen Wikingerschiffe? Namen, Kenninge und Aberglaube",
+      "title_en": "What Were Viking Ships Called? Names, Kennings and Superstition"
+    },
+    {
+      "translationKey": "wikinger-gastfreundschaft-trinkgelage",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger trinkgelage sitten",
+      "keyword_en": "viking drinking feast customs",
+      "title_de": "Das Trinkgelage der Wikinger: Regeln, Hoerner und Trinkspruch",
+      "title_en": "The Viking Drinking Feast: Rules, Horns and Toasts"
+    },
+    {
+      "translationKey": "wikinger-schmuck-fibeln-perlen",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger schmuck fibeln",
+      "keyword_en": "viking jewelry brooches beads",
+      "title_de": "Wikingerschmuck: Ovalfibeln, Perlen und was sie verraten",
+      "title_en": "Viking Jewelry: Oval Brooches, Beads and What They Reveal"
+    },
+    {
+      "translationKey": "wikinger-sklavenhandel-dublin",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "domsgard",
+      "keyword_de": "wikinger sklavenhandel",
+      "keyword_en": "viking slave trade",
+      "title_de": "Der Sklavenhandel der Wikinger: Wie gross war er wirklich?",
+      "title_en": "The Viking Slave Trade: How Big Was It Really?"
+    },
+    {
+      "translationKey": "wikinger-winter-ueberleben",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger winter ueberleben",
+      "keyword_en": "how vikings survived winter",
+      "title_de": "Wie ueberlebten Wikinger den Winter? Vorrat, Kleidung, Feuer",
+      "title_en": "How Did Vikings Survive Winter? Stores, Clothing, Fire"
+    },
+    {
+      "translationKey": "rune-thurisaz-thurs-riese",
+      "status": "todo",
+      "category": "Runen & Symbole",
+      "artistKey": "domsgard",
+      "keyword_de": "thurisaz rune bedeutung",
+      "keyword_en": "thurisaz rune meaning",
+      "title_de": "Die Thurisaz-Rune: Riese, Dorn und ihre Rolle in Inschriften",
+      "title_en": "The Thurisaz Rune: Giant, Thorn and Its Role in Inscriptions"
+    },
+    {
+      "translationKey": "rune-ansuz-odin-mund",
+      "status": "todo",
+      "category": "Runen & Symbole",
+      "artistKey": "domsgard",
+      "keyword_de": "ansuz rune bedeutung",
+      "keyword_en": "ansuz rune meaning",
+      "title_de": "Die Ansuz-Rune: Von der Gottheit zum Mund",
+      "title_en": "The Ansuz Rune: From Divine Being to Mouth"
+    },
+    {
+      "translationKey": "schlacht-von-ashdown-871",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "schlacht von ashdown 871",
+      "keyword_en": "battle of ashdown 871",
+      "title_de": "Ashdown 871: Alfred und die Daenen am Berkshire-Hang",
+      "title_en": "Ashdown 871: Alfred and the Danes on the Berkshire Downs"
+    },
+    {
+      "translationKey": "schlacht-von-edington-878",
+      "status": "todo",
+      "category": "Krieger & Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "schlacht von edington 878",
+      "keyword_en": "battle of edington 878",
+      "title_de": "Edington 878: Der Sieg, der Wessex rettete",
+      "title_en": "Edington 878: The Victory That Saved Wessex"
+    },
+    {
+      "translationKey": "hel-goettin-totenreich-herrscherin",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "eldruna",
+      "keyword_de": "hel goettin loki tochter",
+      "keyword_en": "hel goddess daughter of loki",
+      "title_de": "Hel: Die Herrscherin des Totenreichs und ihre Halle",
+      "title_en": "Hel: Ruler of the Realm of the Dead and Her Hall"
+    },
+    {
+      "translationKey": "mythos-wikinger-blutadler",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "domsgard",
+      "keyword_de": "blutadler wikinger mythos",
+      "keyword_en": "blood eagle viking myth",
+      "title_de": "Der Blutadler: Mythos, Quellen und Forschungsstreit",
+      "title_en": "The Blood Eagle: Myth, Sources and Scholarly Debate"
+    },
+    {
+      "translationKey": "wikinger-bernstein-handel-ostsee",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "eldruna",
+      "keyword_de": "bernstein wikinger handel",
+      "keyword_en": "viking amber trade baltic",
+      "title_de": "Bernstein der Wikinger: Handel, Schmuck und Fundorte",
+      "title_en": "Viking Amber: Trade, Jewelry and Find Sites"
+    },
+    {
+      "translationKey": "hedeby-hafen-wikinger-fund",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "domsgard",
+      "keyword_de": "haithabu hafen grabung",
+      "keyword_en": "hedeby harbour excavation",
+      "title_de": "Haithabu: Der versunkene Hafen und seine Funde",
+      "title_en": "Hedeby: The Sunken Harbour and Its Finds",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "vimose-kammerfund-runen",
+      "status": "todo",
+      "category": "Runen & Symbole",
+      "artistKey": "domsgard",
+      "keyword_de": "vimose kamm runeninschrift",
+      "keyword_en": "vimose comb runic inscription",
+      "title_de": "Der Vimose-Kamm: Eine der aeltesten Runeninschriften",
+      "title_en": "The Vimose Comb: One of the Oldest Runic Inscriptions",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "sutton-hoo-schiffsgrab",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "eldruna",
+      "keyword_de": "sutton hoo schiffsgrab",
+      "keyword_en": "sutton hoo ship burial",
+      "title_de": "Sutton Hoo: Das Schiffsgrab und die Nordsee-Verbindung",
+      "title_en": "Sutton Hoo: The Ship Burial and the North Sea Connection",
+      "imagePolicy": "real-photo"
     }
   ]
 }
