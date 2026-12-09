@@ -1,7 +1,7 @@
 ---
 title: "Die Schlacht bei Fulford 1066: Der vergessene Auftakt"
 description: "Die Schlacht bei Fulford 1066: Wie Harald Hardrada am 20. September die Grafen Edwin und Morcar schlug, warum York fiel und was das fuer Stamford Bridge bedeutete."
-pubDate: 2026-01-01
+pubDate: 2026-12-09
 category: "Krieger & Schlachten"
 tags: ["Fulford", "Harald Hardrada", "1066", "Angelsächsische Chronik", "Wikingerzeit", "England"]
 heroImage: "/images/library/schlachten/shieldwall.jpg"

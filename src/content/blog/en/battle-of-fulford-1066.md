@@ -1,7 +1,7 @@
 ---
 title: "The Battle of Fulford 1066: The Forgotten Prelude"
 description: "The Battle of Fulford 1066: how Harald Hardrada beat Earls Edwin and Morcar on 20 September, why York submitted, and how it set up the clash at Stamford Bridge."
-pubDate: 2026-01-01
+pubDate: 2026-12-09
 category: "Krieger & Schlachten"
 tags: ["Fulford", "Harald Hardrada", "1066", "Anglo-Saxon Chronicle", "Viking Age", "England"]
 heroImage: "/images/library/schlachten/shieldwall.jpg"
