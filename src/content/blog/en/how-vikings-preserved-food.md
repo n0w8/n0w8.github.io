@@ -1,7 +1,7 @@
 ---
 title: "How Vikings Preserved Food: Salt, Smoke and Stockfish"
 description: "How did Vikings preserve food? Arctic stockfish reaching Hedeby, smoke in the longhouse, scarce salt, sour whey and bog butter: what the evidence really shows."
-pubDate: 2026-01-01
+pubDate: 2026-12-10
 category: "Alltag & Kultur"
 tags: ["Viking food", "Diet", "Archaeology", "Hedeby", "Trade", "Daily life"]
 heroImage: "/images/library/alltag/harbor.jpg"

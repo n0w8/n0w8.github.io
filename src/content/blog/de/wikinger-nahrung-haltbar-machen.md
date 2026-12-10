@@ -1,7 +1,7 @@
 ---
 title: "Wikinger Nahrung haltbar machen: Stockfisch bis Rauch"
 description: "Wie machten Wikinger Nahrung haltbar? Trockenfisch aus der Arktis in Haithabu, Rauch im Langhaus, Salz als Mangelware, Sauermolke und Moorbutter im Überblick."
-pubDate: 2026-01-01
+pubDate: 2026-12-10
 category: "Alltag & Kultur"
 tags: ["Wikinger Essen", "Ernährung", "Archäologie", "Haithabu", "Handel", "Alltag"]
 heroImage: "/images/library/alltag/harbor.jpg"
