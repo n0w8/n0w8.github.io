@@ -2540,13 +2540,16 @@
     },
     {
       "translationKey": "schlacht-von-edington-878",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "schlacht von edington 878",
       "keyword_en": "battle of edington 878",
       "title_de": "Edington 878: Der Sieg, der Wessex rettete",
-      "title_en": "Edington 878: The Victory That Saved Wessex"
+      "title_en": "Edington 878: The Victory That Saved Wessex",
+      "queuedDate": "2026-12-10",
+      "slug_de": "schlacht-von-edington-878",
+      "slug_en": "battle-of-edington-878"
     },
     {
       "translationKey": "hel-goettin-totenreich-herrscherin",
