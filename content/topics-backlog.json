@@ -2500,13 +2500,16 @@
     },
     {
       "translationKey": "wikinger-winter-ueberleben",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger winter ueberleben",
       "keyword_en": "how vikings survived winter",
       "title_de": "Wie ueberlebten Wikinger den Winter? Vorrat, Kleidung, Feuer",
-      "title_en": "How Did Vikings Survive Winter? Stores, Clothing, Fire"
+      "title_en": "How Did Vikings Survive Winter? Stores, Clothing, Fire",
+      "queuedDate": "2026-12-10",
+      "slug_de": "wikinger-winter-ueberleben",
+      "slug_en": "how-vikings-survived-winter"
     },
     {
       "translationKey": "rune-thurisaz-thurs-riese",
