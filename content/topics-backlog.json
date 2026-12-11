@@ -2569,13 +2569,16 @@
     },
     {
       "translationKey": "mythos-wikinger-blutadler",
-      "status": "todo",
+      "status": "done",
       "category": "Geschichte",
       "artistKey": "domsgard",
       "keyword_de": "blutadler wikinger mythos",
       "keyword_en": "blood eagle viking myth",
       "title_de": "Der Blutadler: Mythos, Quellen und Forschungsstreit",
-      "title_en": "The Blood Eagle: Myth, Sources and Scholarly Debate"
+      "title_en": "The Blood Eagle: Myth, Sources and Scholarly Debate",
+      "queuedDate": "2026-12-11",
+      "slug_de": "blutadler-wikinger-mythos-quellen",
+      "slug_en": "viking-blood-eagle-myth-sources"
     },
     {
       "translationKey": "wikinger-bernstein-handel-ostsee",
