@@ -2533,13 +2533,16 @@
     },
     {
       "translationKey": "schlacht-von-ashdown-871",
-      "status": "todo",
+      "status": "done",
       "category": "Krieger & Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "schlacht von ashdown 871",
       "keyword_en": "battle of ashdown 871",
       "title_de": "Ashdown 871: Alfred und die Daenen am Berkshire-Hang",
-      "title_en": "Ashdown 871: Alfred and the Danes on the Berkshire Downs"
+      "title_en": "Ashdown 871: Alfred and the Danes on the Berkshire Downs",
+      "queuedDate": "2026-12-11",
+      "slug_de": "schlacht-von-ashdown-871",
+      "slug_en": "battle-of-ashdown-871"
     },
     {
       "translationKey": "schlacht-von-edington-878",
