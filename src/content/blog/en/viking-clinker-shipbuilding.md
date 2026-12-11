@@ -1,7 +1,7 @@
 ---
 title: "Clinker Build: How Vikings Built Ships Plank by Plank"
 description: "How were Viking ships built? Clinker construction explained: split oak planks, iron rivets, tarred seams and the evidence from Oseberg, Gokstad and Skuldelev."
-pubDate: 2026-01-01
+pubDate: 2026-12-11
 category: "Geschichte"
 tags: ["Longship", "Viking Ship", "Craftsmanship", "Technology", "Seafaring", "Archaeology"]
 heroImage: "/images/library/geschichte/longship-fleet.jpg"

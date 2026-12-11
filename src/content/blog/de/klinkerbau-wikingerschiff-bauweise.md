@@ -1,7 +1,7 @@
 ---
 title: "Klinkerbau: Wie Wikinger Schiffe Planke für Planke bauten"
 description: "Klinkerbau erklärt: Wie Wikinger Eichenstämme spalteten, Planken überlappend vernieteten und mit Teer abdichteten, belegt an Oseberg, Gokstad und Skuldelev."
-pubDate: 2026-01-01
+pubDate: 2026-12-11
 category: "Geschichte"
 tags: ["Langschiff", "Wikingerschiff", "Handwerk", "Technologie", "Seefahrt", "Archäologie"]
 heroImage: "/images/library/geschichte/longship-fleet.jpg"
