@@ -2470,13 +2470,16 @@
     },
     {
       "translationKey": "wikinger-gastfreundschaft-trinkgelage",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger trinkgelage sitten",
       "keyword_en": "viking drinking feast customs",
       "title_de": "Das Trinkgelage der Wikinger: Regeln, Hoerner und Trinkspruch",
-      "title_en": "The Viking Drinking Feast: Rules, Horns and Toasts"
+      "title_en": "The Viking Drinking Feast: Rules, Horns and Toasts",
+      "queuedDate": "2026-12-12",
+      "slug_de": "trinkgelage-wikinger-regeln-hoerner",
+      "slug_en": "viking-drinking-feast-rules-horns-toasts"
     },
     {
       "translationKey": "wikinger-schmuck-fibeln-perlen",
