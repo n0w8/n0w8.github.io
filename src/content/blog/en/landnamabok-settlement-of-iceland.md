@@ -1,7 +1,7 @@
 ---
 title: "The Landnamabok: How Iceland Was Settled, and How Much Is True"
 description: "The Landnamabok tells how Iceland was settled from 874: Ingolfr, Floki, Audr and over 400 settlers. What archaeology, tephra and DNA confirm."
-pubDate: 2026-01-01
+pubDate: 2026-12-12
 category: "Geschichte"
 tags: ["Iceland", "Landnamabok", "Sagas", "Settlement", "Althing", "Archaeology"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"

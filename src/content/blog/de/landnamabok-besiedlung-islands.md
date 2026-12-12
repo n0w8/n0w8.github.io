@@ -1,7 +1,7 @@
 ---
 title: "Die Landnámabók: Wie Island besiedelt wurde, und was davon stimmt"
 description: "Die Landnámabók erzählt die Besiedlung Islands ab 874: Ingólfr, Flóki, Auðr und über 400 Siedler. Was Archäologie, Tephra und DNA davon bestätigen."
-pubDate: 2026-01-01
+pubDate: 2026-12-12
 category: "Geschichte"
 tags: ["Island", "Landnámabók", "Sagas", "Besiedlung", "Althing", "Archäologie"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"
