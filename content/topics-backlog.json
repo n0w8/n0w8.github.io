@@ -2559,7 +2559,7 @@
     },
     {
       "translationKey": "hel-goettin-totenreich-herrscherin",
-      "status": "todo",
+      "status": "skipped",
       "category": "Mythologie",
       "artistKey": "eldruna",
       "keyword_de": "hel goettin loki tochter",
@@ -2582,13 +2582,16 @@
     },
     {
       "translationKey": "wikinger-bernstein-handel-ostsee",
-      "status": "todo",
+      "status": "done",
       "category": "Geschichte",
       "artistKey": "eldruna",
       "keyword_de": "bernstein wikinger handel",
       "keyword_en": "viking amber trade baltic",
       "title_de": "Bernstein der Wikinger: Handel, Schmuck und Fundorte",
-      "title_en": "Viking Amber: Trade, Jewelry and Find Sites"
+      "title_en": "Viking Amber: Trade, Jewelry and Find Sites",
+      "queuedDate": "2026-12-12",
+      "slug_de": "bernstein-wikinger-handel-schmuck",
+      "slug_en": "viking-amber-trade-jewelry"
     },
     {
       "translationKey": "hedeby-hafen-wikinger-fund",
