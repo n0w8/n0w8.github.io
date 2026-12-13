@@ -2519,13 +2519,16 @@
     },
     {
       "translationKey": "rune-thurisaz-thurs-riese",
-      "status": "todo",
+      "status": "done",
       "category": "Runen & Symbole",
       "artistKey": "domsgard",
       "keyword_de": "thurisaz rune bedeutung",
       "keyword_en": "thurisaz rune meaning",
       "title_de": "Die Thurisaz-Rune: Riese, Dorn und ihre Rolle in Inschriften",
-      "title_en": "The Thurisaz Rune: Giant, Thorn and Its Role in Inscriptions"
+      "title_en": "The Thurisaz Rune: Giant, Thorn and Its Role in Inscriptions",
+      "queuedDate": "2026-12-13",
+      "slug_de": "thurisaz-rune-bedeutung",
+      "slug_en": "thurisaz-rune-meaning"
     },
     {
       "translationKey": "rune-ansuz-odin-mund",
