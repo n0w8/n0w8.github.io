@@ -2460,13 +2460,16 @@
     },
     {
       "translationKey": "wikinger-schiffsnamen-und-taufe",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger schiffsnamen",
       "keyword_en": "viking ship names",
       "title_de": "Wie hiessen Wikingerschiffe? Namen, Kenninge und Aberglaube",
-      "title_en": "What Were Viking Ships Called? Names, Kennings and Superstition"
+      "title_en": "What Were Viking Ships Called? Names, Kennings and Superstition",
+      "queuedDate": "2026-12-13",
+      "slug_de": "wikinger-schiffsnamen-kenninge-aberglaube",
+      "slug_en": "viking-ship-names-kennings-superstition"
     },
     {
       "translationKey": "wikinger-gastfreundschaft-trinkgelage",
