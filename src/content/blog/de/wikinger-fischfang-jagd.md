@@ -1,7 +1,7 @@
 ---
 title: "Wikinger Fischfang und Jagd: Was auf den Tisch kam"
 description: "Wikinger Fischfang und Jagd: Hering, Dorsch, Robben und Rentiere. Was Knochenfunde und Isotopen über den Speiseplan verraten und was die Sagas übertreiben."
-pubDate: 2026-01-01
+pubDate: 2026-12-13
 category: "Alltag & Kultur"
 tags: ["Wikinger Essen", "Ernährung", "Alltag", "Archäologie", "Handel"]
 heroImage: "/images/library/alltag/harbor.jpg"

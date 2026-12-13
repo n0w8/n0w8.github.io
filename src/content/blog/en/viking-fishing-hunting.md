@@ -1,7 +1,7 @@
 ---
 title: "Viking Fishing and Hunting: What Reached the Table"
 description: "Viking fishing and hunting explained: herring, cod, seals and reindeer. What bones and isotopes reveal about the Norse diet, and what the sagas exaggerate."
-pubDate: 2026-01-01
+pubDate: 2026-12-13
 category: "Alltag & Kultur"
 tags: ["Viking Food", "Diet", "Daily Life", "Archaeology", "Trade"]
 heroImage: "/images/library/alltag/harbor.jpg"
