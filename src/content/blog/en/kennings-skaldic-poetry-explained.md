@@ -1,7 +1,7 @@
 ---
 title: "Kennings: The Picture Language of the Skalds Explained"
 description: "Kennings explained: why gold is Sif's hair, the sea is Ymir's blood and poetry is Odin's mead - the rules, real examples and puzzles of skaldic imagery."
-pubDate: 2026-01-01
+pubDate: 2026-12-14
 category: "Mythologie"
 tags: ["Skalds", "Edda", "Prose Edda", "Odin", "Norse Mythology", "Viking Music"]
 heroImage: "/images/library/mythologie/ravens.jpg"

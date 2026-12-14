@@ -1,7 +1,7 @@
 ---
 title: "Kenningar: Die Bildersprache der Skalden erklärt"
 description: "Kenningar erklärt: Warum Gold Sifs Haar heißt, die See Ymirs Blut und Dichtung Odins Met - Regeln, Beispiele und Rätsel der skaldischen Bildersprache."
-pubDate: 2026-01-01
+pubDate: 2026-12-14
 category: "Mythologie"
 tags: ["Skalden", "Edda", "Prosa-Edda", "Odin", "Nordische Mythologie", "Wikinger Musik"]
 heroImage: "/images/library/mythologie/ravens.jpg"
