@@ -2496,7 +2496,7 @@
     },
     {
       "translationKey": "wikinger-sklavenhandel-dublin",
-      "status": "todo",
+      "status": "skipped",
       "category": "Geschichte",
       "artistKey": "domsgard",
       "keyword_de": "wikinger sklavenhandel",
@@ -2532,7 +2532,10 @@
     },
     {
       "translationKey": "rune-ansuz-odin-mund",
-      "status": "todo",
+      "status": "done",
+      "queuedDate": "2026-12-14",
+      "slug_de": "ansuz-rune-bedeutung",
+      "slug_en": "ansuz-rune-meaning",
       "category": "Runen & Symbole",
       "artistKey": "domsgard",
       "keyword_de": "ansuz rune bedeutung",
