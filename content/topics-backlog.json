@@ -2486,13 +2486,16 @@
     },
     {
       "translationKey": "wikinger-schmuck-fibeln-perlen",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger schmuck fibeln",
       "keyword_en": "viking jewelry brooches beads",
       "title_de": "Wikingerschmuck: Ovalfibeln, Perlen und was sie verraten",
-      "title_en": "Viking Jewelry: Oval Brooches, Beads and What They Reveal"
+      "title_en": "Viking Jewelry: Oval Brooches, Beads and What They Reveal",
+      "queuedDate": "2026-12-14",
+      "slug_de": "wikinger-ovalfibeln-perlen-schmuck",
+      "slug_en": "viking-oval-brooches-beads-jewelry"
     },
     {
       "translationKey": "wikinger-sklavenhandel-dublin",
