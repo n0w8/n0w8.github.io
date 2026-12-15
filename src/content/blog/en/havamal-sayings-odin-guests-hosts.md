@@ -1,7 +1,7 @@
 ---
 title: "Havamal Sayings: Odin's Rules for Guests and Hosts"
 description: "Havamal sayings explained: 164 stanzas in the Codex Regius, Odin's advice on guests, friends and reputation, with a table of key stanzas and a myth check."
-pubDate: 2026-01-01
+pubDate: 2026-12-15
 category: "Mythologie"
 tags: ["Odin", "Poetic Edda", "Norse Mythology", "Mimir's Well", "Viking Daily Life", "Hospitality"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Hávamál Sprüche: Odins Regeln für Gäste"
 description: "Hávamál Sprüche erklärt: 164 Strophen im Codex Regius, Odins Regeln für Gäste, Freunde und Ruhm - mit Tabelle der bekanntesten Strophen und Mythos-Check."
-pubDate: 2026-01-01
+pubDate: 2026-12-15
 category: "Mythologie"
 tags: ["Odin", "Edda", "Lieder-Edda", "Nordische Mythologie", "Mimirs Brunnen", "Wikinger Alltag"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"
