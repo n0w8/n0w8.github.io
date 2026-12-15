@@ -4,6 +4,7 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
+import rehypeMedia from './src/lib/rehype-media.mjs';
 
 // Live-Adresse: blog.nordwaldrecords.com (easyname-Webspace, Deploy via FTP-Action).
 // Steuert Sitemap, Canonical-URLs und hreflang - bei Domain-Wechsel hier ändern.
@@ -83,5 +84,7 @@ export default defineConfig({
     shikiConfig: {
       theme: 'css-variables',
     },
+    // Bilder im Artikeltext als WebP-srcset, YouTube erst auf Klick (15.12.2026)
+    rehypePlugins: [rehypeMedia],
   },
 });

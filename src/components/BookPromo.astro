@@ -4,6 +4,7 @@
 // Alle Buch-Daten kommen zentral aus content/book.json.
 import book from '../../content/book.json';
 import { useTranslations } from '../i18n/utils';
+import { responsive } from '../lib/img.mjs';
 import type { Lang } from '../i18n/ui';
 
 interface Props {
@@ -17,13 +18,16 @@ const tagline = lang === 'de' ? book.tagline_de : book.tagline_en;
 const cover = lang === 'de' ? book.cover_de : book.cover_en;
 const amazonUrl = lang === 'de' ? book.amazonUrlDe : book.amazonUrlEn;
 const landingUrl = lang === 'de' ? '/kochbuch/' : '/en/cookbook/';
+const coverBild = responsive(cover);
 const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recipeCount} recipes`;
 ---
 
 <aside class="book-promo" aria-label={t('book.eyebrow')}>
   <span class="bp-hairline" aria-hidden="true"></span>
   <a href={landingUrl} class="bp-cover" tabindex="-1" aria-hidden="true">
-    <img src={cover} alt={title} width="800" height="1200" loading="lazy" />
+    {coverBild
+      ? <picture><source type="image/webp" srcset={coverBild.srcset} sizes="150px" /><img src={cover} alt={title} width={coverBild.w} height={coverBild.h} loading="lazy" decoding="async" /></picture>
+      : <img src={cover} alt={title} width="800" height="1200" loading="lazy" decoding="async" />}
   </a>
   <div class="bp-body">
     <p class="bp-eyebrow">{t('book.eyebrow')}</p>

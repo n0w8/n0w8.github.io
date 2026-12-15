@@ -462,3 +462,62 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce), (pointer: coarse) {
   .giant-word { display: none; }
 }
+
+/* ===========================================================
+   TEMPO (15.12.2026) - Bilder, Einbettungen, Handy
+   =========================================================== */
+
+/* <picture> (WebP-srcset) soll das Layout nicht veraendern: das <img> darin
+   verhaelt sich wie vorher als direktes Kind. */
+picture { display: contents; }
+
+/* Spotify/YouTube erst auf Klick (Klick-Handler in src/scripts/motion.js) */
+.embed-facade {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--color-border-strong);
+  background:
+    radial-gradient(ellipse 80% 120% at 0% 0%, rgba(201, 162, 90, 0.10), transparent 60%),
+    linear-gradient(180deg, var(--color-bg-raised), var(--color-void));
+}
+.embed-facade--spotify { height: var(--embed-h, 152px); }
+.embed-facade--yt { aspect-ratio: 16 / 9; margin: 2rem 0; }
+.embed-facade iframe { display: block; width: 100%; height: 100%; border: 0; }
+.embed-facade-btn {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.3rem;
+  cursor: pointer;
+  color: var(--color-parchment);
+}
+.embed-facade--yt .embed-facade-btn { flex-direction: column; justify-content: center; text-align: center; }
+.embed-facade-play {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--color-blood-bright), var(--color-blood));
+  color: #fff;
+  box-shadow: 0 8px 24px -8px rgba(160, 44, 28, 0.7);
+  transition: transform 0.2s ease;
+}
+.embed-facade-btn:hover .embed-facade-play,
+.embed-facade-btn:focus-visible .embed-facade-play { transform: scale(1.08); }
+.embed-facade-btn:focus-visible { outline: 2px solid var(--color-bronze); outline-offset: -4px; }
+.embed-facade-text { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.embed-facade-title { font-family: var(--font-title); font-size: 1.05rem; line-height: 1.3; }
+.embed-facade-hint { font-size: 0.82rem; line-height: 1.4; color: var(--color-text-dim); }
+
+/* Handy: keine fixierten Hintergrund-Ebenen (erzwingen Neuzeichnen beim Scrollen) */
+@media (max-width: 900px), (pointer: coarse) {
+  body { background-attachment: scroll; }
+}

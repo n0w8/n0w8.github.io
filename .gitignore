@@ -4,6 +4,8 @@ node_modules/
 # Build output
 dist/
 .astro/
+# Verkleinerte WebP-Bilder, erzeugt bei jedem Build (scripts/optimize-images.mjs)
+public/_img/
 
 # Environment / secrets
 .env

@@ -4,6 +4,7 @@
 import { artists, type ArtistKey } from '../data/artists';
 import { useTranslations } from '../i18n/utils';
 import type { Lang } from '../i18n/ui';
+import SpotifyEmbed from './SpotifyEmbed.astro';
 
 interface Props {
   artistKey: ArtistKey;
@@ -25,14 +26,7 @@ const t = useTranslations(lang);
   </div>
 
   <div class="mp-embed">
-    <iframe
-      src={artist.spotifyEmbed}
-      title={`Spotify: ${artist.name}`}
-      loading="lazy"
-      frameborder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      allowfullscreen
-    ></iframe>
+    <SpotifyEmbed name={artist.name} embedUrl={artist.spotifyEmbed} lang={lang} height={152} />
   </div>
 
   <div class="mp-links">
@@ -75,7 +69,6 @@ const t = useTranslations(lang);
   }
   .mp-title { font-family: var(--font-title); color: var(--color-parchment); font-size: 1.1rem; margin: 0.15rem 0 0; }
   .mp-embed { border-radius: var(--radius); overflow: hidden; }
-  .mp-embed iframe { height: 152px; width: 100%; }
   .mp-links { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; }
   .mp-link {
     font-family: var(--font-title);

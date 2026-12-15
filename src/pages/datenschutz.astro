@@ -41,12 +41,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     <h2>4. Eingebettete Inhalte (Spotify, YouTube)</h2>
     <p>
-      Auf einzelnen Seiten sind Inhalte von Drittanbietern eingebettet (z.&nbsp;B. Spotify-Player,
-      Links zu YouTube). Beim Laden solcher Inhalte können die jeweiligen Anbieter technische
-      Daten (z.&nbsp;B. deine IP-Adresse) verarbeiten und eigene Cookies setzen. Es gelten die
+      Auf einzelnen Seiten gibt es Spotify-Player und YouTube-Videos. Sie werden erst geladen,
+      wenn du auf den jeweiligen Knopf klickst. Vorher wird keine Verbindung zu Spotify oder
+      YouTube aufgebaut. Nach dem Klick können die Anbieter technische Daten (z.&nbsp;B. deine
+      IP-Adresse) verarbeiten und eigene Cookies setzen. Es gelten die
       Datenschutzbestimmungen der Anbieter:
       <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">Spotify</a>,
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">YouTube/Google</a>.
+    </p>
+
+    <p>
+      Schriftarten werden von diesem Server geladen, nicht von Google Fonts.
     </p>
 
     <h2>5. Externe Links</h2>
@@ -68,7 +73,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       Website angegebenen Kanäle.
     </p>
 
-    <p class="text-dim legal-date">Stand: August 2026</p>
+    <p class="text-dim legal-date">Stand: Dezember 2026</p>
   </section>
 </BaseLayout>
 

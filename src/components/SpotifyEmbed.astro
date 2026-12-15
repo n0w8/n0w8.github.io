@@ -1,0 +1,35 @@
+---
+// Spotify-Player erst auf Klick (Fassade). Der Klick-Handler sitzt in
+// src/scripts/motion.js ([data-embed-src]), das Aussehen in global.css
+// (.embed-facade). Vorher lud jeder Artikel sofort ca. 700 KB Spotify-Code.
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  name: string;
+  embedUrl: string;
+  lang: Lang;
+  height?: number;
+}
+const { name, embedUrl, lang, height = 152 } = Astro.props;
+const label = lang === 'de' ? `${name} hier anhören` : `Listen to ${name} here`;
+const hint = lang === 'de'
+  ? 'Lädt den Spotify-Player. Erst dann gehen Daten an Spotify.'
+  : 'Loads the Spotify player. Only then is data sent to Spotify.';
+---
+<div class="embed-facade embed-facade--spotify" style={`--embed-h:${height}px`}>
+  <button
+    type="button"
+    class="embed-facade-btn"
+    data-embed-src={embedUrl}
+    data-embed-title={`Spotify: ${name}`}
+    data-embed-allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+  >
+    <span class="embed-facade-play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+    </span>
+    <span class="embed-facade-text">
+      <span class="embed-facade-title">{label}</span>
+      <span class="embed-facade-hint">{hint}</span>
+    </span>
+  </button>
+</div>

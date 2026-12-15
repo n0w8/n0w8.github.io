@@ -8,6 +8,7 @@ import { slugify, catUrl, tagUrl, TAG_SCHWELLE } from '../i18n/taxonomy';
 import type { Lang } from '../i18n/ui';
 import type { CollectionEntry } from 'astro:content';
 import type { MarkdownHeading } from 'astro';
+import { responsive } from '../lib/img.mjs';
 
 interface Props {
   entry: CollectionEntry<'blog'>;
@@ -80,6 +81,10 @@ for (const p of allPosts) {
 
 // Über-uns-Seite (wird separat gepflegt).
 const aboutUrl = lang === 'de' ? '/ueber-uns/' : '/en/about/';
+
+// Titelbild als WebP-srcset; dieselben Angaben gehen als Preload in den <head>.
+const heroBild = responsive(data.heroImage);
+const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
 ---
 
 <BaseLayout
@@ -127,19 +132,19 @@ const aboutUrl = lang === 'de' ? '/ueber-uns/' : '/en/about/';
     </header>
 
     {data.heroImage && (
-      <figure class="article-hero parallax-frame reveal">
-        {/* width/height verhindern das Nachrutschen des Layouts (CLS), */}
-        {/* fetchpriority="high" laedt das LCP-Bild sofort statt in der Warteschlange. */}
-        <img
-          src={data.heroImage}
-          alt={data.heroImageAlt ?? data.title}
-          width="1280"
-          height="720"
-          fetchpriority="high"
-          decoding="async"
-          data-parallax="0.1"
-          data-parallax-scale="1.1"
-        />
+      <figure class="article-hero">
+        {/* Titelbild = LCP-Element. Seit 15.12.2026 ohne Parallax, ohne
+            Einblend-Animation und als WebP in passender Groesse: vorher wartete
+            das Bild auf JavaScript (opacity 0) und kam als 839-KB-JPG, mobil
+            LCP ca. 11 s. width/height verhindern Nachrutschen (CLS). */}
+        {heroBild ? (
+          <picture>
+            <source type="image/webp" srcset={heroBild.srcset} sizes={heroSizes} />
+            <img src={data.heroImage} alt={data.heroImageAlt ?? data.title} width={heroBild.w} height={heroBild.h} fetchpriority="high" decoding="async" />
+          </picture>
+        ) : (
+          <img src={data.heroImage} alt={data.heroImageAlt ?? data.title} width="1280" height="720" fetchpriority="high" decoding="async" />
+        )}
       </figure>
     )}
 
@@ -260,7 +265,7 @@ const aboutUrl = lang === 'de' ? '/ueber-uns/' : '/en/about/';
   }
   .article-hero { margin: 2.5rem auto; max-width: var(--maxw); padding-inline: 1.5rem; }
   .article-hero { border-radius: var(--radius); }
-  .article-hero img { width: 100%; border-radius: var(--radius); border: 1px solid var(--color-border); max-height: 520px; object-fit: cover; will-change: transform; }
+  .article-hero img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--color-border); max-height: 520px; object-fit: cover; }
 
   /* --- Inhaltsverzeichnis --- */
   .toc {

@@ -1,5 +1,6 @@
 ---
 import { localizeCategory, formatDate } from '../i18n/utils';
+import { responsive } from '../lib/img.mjs';
 import type { Lang } from '../i18n/ui';
 
 interface Props {
@@ -14,6 +15,11 @@ interface Props {
   featured?: boolean;
 }
 const { href, title, description, category, pubDate, lang, heroImage, readingTime, featured = false } = Astro.props;
+// WebP in passender Groesse statt des vollen JPGs (scripts/optimize-images.mjs)
+const bild = responsive(heroImage);
+const sizes = featured
+  ? '(max-width: 760px) 100vw, 680px'
+  : '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 380px';
 const dateStr = formatDate(pubDate, lang);
 const catLabel = localizeCategory(category, lang);
 const rtLabel = lang === 'en' ? 'min read' : 'Min. Lesezeit';
@@ -22,7 +28,9 @@ const rtLabel = lang === 'en' ? 'min read' : 'Min. Lesezeit';
 <article class:list={['card', { 'card--featured': featured }]}>
   <a href={href} class="card-link" aria-label={title}>
     <div class="card-media">
-      {heroImage
+      {heroImage && bild
+        ? <picture><source type="image/webp" srcset={bild.srcset} sizes={sizes} /><img src={heroImage} alt="" width={bild.w} height={bild.h} loading="lazy" decoding="async" /></picture>
+        : heroImage
         ? <img src={heroImage} alt="" width="640" height="420" loading="lazy" decoding="async" />
         : <div class="card-media-fallback" aria-hidden="true">
             <svg viewBox="0 0 60 60" width="52" height="52">

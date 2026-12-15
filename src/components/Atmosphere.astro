@@ -175,6 +175,18 @@ const embers = [
     100% { transform: translate3d(var(--drift), -104vh, 0);       opacity: 0; }
   }
 
+  /* ---- Handy (15.12.2026): Nebel/Aurora stehen still, keine Glut.
+     Dauer-Animationen ueber den ganzen Bildschirm (mit blur) kosten auf
+     schwachen Handys spuerbar Rechenzeit und Akku. ---- */
+  @media (max-width: 900px), (pointer: coarse) {
+    .atmosphere__aurora,
+    .atmosphere__fog {
+      animation: none;
+      will-change: auto;
+    }
+    .atmosphere__embers { display: none; }
+  }
+
   /* ---- Bewegungsreduktion: alles ruhig ---- */
   @media (prefers-reduced-motion: reduce) {
     .atmosphere__aurora,
