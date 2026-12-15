@@ -1,0 +1,13 @@
+Platzhalter fuer den FTP-Abgleich (15.12.2026). Bitte nicht loeschen.
+
+Der Artikel freyja-goettin-liebe-krieg-magie wurde am 4.10.2026 entfernt und per
+.htaccess (301) umgeleitet. Sein Ordner fehlt auf dem Server, stand aber noch in der
+Zustandsdatei der FTP-Action (.ftp-deploy-sync-state.json, Stand 3.10.2026). Jeder
+Deploy wollte den Ordner am Ende loeschen, brach mit "550 No such file or directory"
+ab und speicherte darum nie einen neuen Zustand: jeder Lauf hat alles seit dem
+3.10. neu hochgeladen, dreimal hintereinander.
+
+Dieser Unterordner ist neu, also legt die FTP-Action ihn samt Elternordner an.
+Danach muss nichts mehr geloescht werden, der Abgleich laeuft durch und der Zustand
+wird gespeichert. Im Browser ist die Datei nicht erreichbar (die 301-Umleitung
+greift fuer den ganzen Pfad).
