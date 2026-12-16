@@ -1,7 +1,7 @@
 ---
 title: "Ullr: Gott des Winters, der Skier und des Bogens"
 description: "Ullr in der nordischen Mythologie: Stiefsohn Thors, Skiläufer und Bogenschütze. Alle Quellen von Edda bis Saxo im Überblick, mit Tabelle und Mythos-Check."
-pubDate: 2026-01-01
+pubDate: 2026-12-16
 category: "Mythologie"
 tags: ["Ullr", "Nordische Götter", "Nordische Mythologie", "Edda", "Thor", "Skadi"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Ullr: Norse God of Skis, Bow and Winter Duels"
 description: "Ullr in Norse mythology: Thor's stepson, skier and archer. Every source from the Eddas to Saxo compared in one table, plus a myth check and FAQ."
-pubDate: 2026-01-01
+pubDate: 2026-12-16
 category: "Mythologie"
 tags: ["Ullr", "Norse Gods", "Norse Mythology", "Poetic Edda", "Thor", "Skadi"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"
