@@ -1,7 +1,7 @@
 ---
 title: "Holmgang: Der Wikinger-Zweikampf nach festen Regeln"
 description: "Holmgang bei den Wikingern: Mantel, Schilde, Blutpreis und Regeln laut Kormáks saga, dazu berühmte Duelle, Verbot um 1006 und ein Mythos-Check."
-pubDate: 2026-01-01
+pubDate: 2026-12-17
 category: "Krieger & Schlachten"
 tags: ["Holmgang", "Wikinger", "Krieger", "Sagas", "Berserker", "Thing"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"

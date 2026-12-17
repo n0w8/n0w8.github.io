@@ -1,7 +1,7 @@
 ---
 title: "Holmgang: How a Viking Duel Worked"
 description: "Holmgang explained: the cloak, three shields, blood price and rules from Kormak's saga, famous saga duels, the ban around 1006 and a myth check."
-pubDate: 2026-01-01
+pubDate: 2026-12-17
 category: "Krieger & Schlachten"
 tags: ["Holmgang", "Vikings", "Warriors", "Sagas", "Berserkers", "Thing"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"
