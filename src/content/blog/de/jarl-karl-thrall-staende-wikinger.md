@@ -1,7 +1,7 @@
 ---
 title: "Jarl, Karl, Thrall: Die Stände der Wikinger im Check"
 description: "Jarl, Karl, Thrall: Die Dreiteilung stammt aus einem einzigen Gedicht. Was Rígsþula, Gesetze und Sagas über die Stände der Wikinger wirklich verraten."
-pubDate: 2026-01-01
+pubDate: 2026-12-18
 category: "Alltag & Kultur"
 tags: ["Nordische Gesellschaft", "Wikingerzeit", "Alltag", "Rígsþula", "Sagas", "Thralls"]
 heroImage: "/images/library/alltag/longhouse.jpg"

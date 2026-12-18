@@ -1,7 +1,7 @@
 ---
 title: "Jarl, Karl, Thrall: Viking Social Classes Under the Microscope"
 description: "Jarl, karl, thrall: the famous three classes come from a single poem. What the Rígsþula, law codes and sagas really say about Viking social classes."
-pubDate: 2026-01-01
+pubDate: 2026-12-18
 category: "Alltag & Kultur"
 tags: ["Norse Society", "Viking Age", "Daily Life", "Rígsþula", "Sagas", "Thralls"]
 heroImage: "/images/library/alltag/longhouse.jpg"
