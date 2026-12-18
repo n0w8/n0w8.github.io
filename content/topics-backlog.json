@@ -2640,6 +2640,163 @@
       "title_de": "Sutton Hoo: Das Schiffsgrab und die Nordsee-Verbindung",
       "title_en": "Sutton Hoo: The Ship Burial and the North Sea Connection",
       "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "viking-sail-wool-making",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "domsgard",
+      "keyword_de": "wikinger segel herstellen",
+      "keyword_en": "viking sail making",
+      "title_de": "Wikinger-Segel: Wie aus Wolle ein Schiffssegel wurde",
+      "title_en": "Viking Sails: How Wool Became a Ship Sail"
+    },
+    {
+      "translationKey": "viking-beds-sleeping",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "wikinger schlafen betten",
+      "keyword_en": "how did vikings sleep",
+      "title_de": "Wie schliefen die Wikinger? Betten, Bänke und Wärme im Langhaus",
+      "title_en": "How Did Vikings Sleep? Beds and Benches in the Longhouse"
+    },
+    {
+      "translationKey": "bragi-god-of-poetry",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "eldruna",
+      "keyword_de": "bragi nordischer gott",
+      "keyword_en": "bragi norse god",
+      "title_de": "Bragi: Der Gott der Dichtkunst und seine Frau Idun",
+      "title_en": "Bragi: The Norse God of Poetry"
+    },
+    {
+      "translationKey": "eir-goettin-heilung",
+      "status": "todo",
+      "category": "Mythologie",
+      "artistKey": "eldruna",
+      "keyword_de": "eir göttin heilung",
+      "keyword_en": "eir norse goddess healing",
+      "title_de": "Eir: Die Göttin der Heilung in der nordischen Mythologie",
+      "title_en": "Eir: The Norse Goddess of Healing"
+    },
+    {
+      "translationKey": "uruz-rune-auerochse",
+      "status": "todo",
+      "category": "Runen",
+      "artistKey": "domsgard",
+      "keyword_de": "uruz rune bedeutung",
+      "keyword_en": "uruz rune meaning",
+      "title_de": "Uruz-Rune: Bedeutung, Lautwert und Auerochse",
+      "title_en": "Uruz Rune: Meaning, Sound Value and the Aurochs"
+    },
+    {
+      "translationKey": "schlacht-von-nesjar-1016",
+      "status": "todo",
+      "category": "Schlachten",
+      "artistKey": "domsgard",
+      "keyword_de": "schlacht von nesjar 1016",
+      "keyword_en": "battle of nesjar 1016",
+      "title_de": "Die Schlacht von Nesjar 1016: Olaf gegen Svein Jarl",
+      "title_en": "The Battle of Nesjar 1016: Olaf Haraldsson vs Svein Jarl"
+    },
+    {
+      "translationKey": "wikinger-gefeilte-zaehne",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "domsgard",
+      "keyword_de": "wikinger gefeilte zähne",
+      "keyword_en": "viking filed teeth",
+      "title_de": "Gefeilte Zähne der Wikinger: Was die Furchen verraten",
+      "title_en": "Viking Filed Teeth: What the Grooves Reveal"
+    },
+    {
+      "translationKey": "rollo-normandie-911",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "eldruna",
+      "keyword_de": "rollo normandie 911",
+      "keyword_en": "rollo normandy 911",
+      "title_de": "Rollo und die Normandie: Wie Wikinger 911 Herzöge wurden",
+      "title_en": "Rollo and Normandy: How Vikings Became Dukes in 911"
+    },
+    {
+      "translationKey": "ramsund-sigurd-ritzung",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "eldruna",
+      "keyword_de": "ramsund sigurd ritzung",
+      "keyword_en": "ramsund carving sigurd",
+      "title_de": "Der Ramsund-Felsen: Sigurds Geschichte in Stein geritzt",
+      "title_en": "The Ramsund Carving: Sigurd's Story Cut in Stone",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "eggja-stein-norwegen",
+      "status": "todo",
+      "category": "Runen",
+      "artistKey": "domsgard",
+      "keyword_de": "eggja stein runen",
+      "keyword_en": "eggja stone runes",
+      "title_de": "Der Eggja-Stein: Eine der längsten Runeninschriften Norwegens",
+      "title_en": "The Eggja Stone: One of Norway's Longest Rune Inscriptions",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "kensington-runenstein-mythos",
+      "status": "todo",
+      "category": "Runen",
+      "artistKey": "domsgard",
+      "keyword_de": "kensington runenstein",
+      "keyword_en": "kensington runestone",
+      "title_de": "Der Kensington-Runenstein: Echt oder Fälschung?",
+      "title_en": "The Kensington Runestone: Genuine or Forgery?",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "overhogdal-wandteppiche",
+      "status": "todo",
+      "category": "Alltag & Kultur",
+      "artistKey": "eldruna",
+      "keyword_de": "överhogdal wandteppiche",
+      "keyword_en": "overhogdal tapestries",
+      "title_de": "Die Överhogdal-Wandteppiche: Textilien aus der Wikingerzeit",
+      "title_en": "The Overhogdal Tapestries: Viking Age Textiles",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "kirkjubour-faeroeer",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "eldruna",
+      "keyword_de": "kirkjubøur färöer wikinger",
+      "keyword_en": "kirkjubour faroe islands viking",
+      "title_de": "Kirkjubøur auf den Färöern: Wikingerhof am Atlantik",
+      "title_en": "Kirkjubour on the Faroe Islands: A Viking Farm on the Atlantic",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "hogback-steine-england",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "domsgard",
+      "keyword_de": "hogback steine england",
+      "keyword_en": "hogback stones england",
+      "title_de": "Hogback-Steine: Wikinger-Grabsteine in Nordengland",
+      "title_en": "Hogback Stones: Viking Grave Markers in Northern England",
+      "imagePolicy": "real-photo"
+    },
+    {
+      "translationKey": "kvalsund-boot-fund",
+      "status": "todo",
+      "category": "Geschichte",
+      "artistKey": "domsgard",
+      "keyword_de": "kvalsund boot fund",
+      "keyword_en": "kvalsund boat find",
+      "title_de": "Die Kvalsund-Boote: Vorläufer des Wikingerschiffs",
+      "title_en": "The Kvalsund Boats: Forerunners of the Viking Ship",
+      "imagePolicy": "real-photo"
     }
   ]
 }
