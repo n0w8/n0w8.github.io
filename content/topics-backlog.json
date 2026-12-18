@@ -2713,13 +2713,16 @@
     },
     {
       "translationKey": "rollo-normandie-911",
-      "status": "todo",
+      "status": "done",
       "category": "Geschichte",
       "artistKey": "eldruna",
       "keyword_de": "rollo normandie 911",
       "keyword_en": "rollo normandy 911",
       "title_de": "Rollo und die Normandie: Wie Wikinger 911 Herzöge wurden",
-      "title_en": "Rollo and Normandy: How Vikings Became Dukes in 911"
+      "title_en": "Rollo and Normandy: How Vikings Became Dukes in 911",
+      "queuedDate": "2026-12-18",
+      "slug_de": "rollo-normandie-911-wikinger-herzog",
+      "slug_en": "rollo-normandy-911-viking-duke"
     },
     {
       "translationKey": "ramsund-sigurd-ritzung",
