@@ -1,7 +1,7 @@
 ---
 title: "Schlacht von Svolder: Wie Olaf Tryggvason 1000 fiel"
 description: "Schlacht von Svolder im Jahr 1000: Wie Olaf Tryggvason gegen Dänen, Schweden und Eirik von Lade unterging, was die Quellen sagen und was Legende ist."
-pubDate: 2026-01-01
+pubDate: 2026-12-19
 category: "Krieger & Schlachten"
 tags: ["Schlacht von Svolder", "Olaf Tryggvason", "Wikingerzeit", "Norwegen", "Heimskringla", "Langschiff"]
 heroImage: "/images/library/schlachten/raid.jpg"

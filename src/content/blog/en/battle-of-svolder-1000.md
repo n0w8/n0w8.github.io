@@ -1,7 +1,7 @@
 ---
 title: "Battle of Svolder 1000: How Olaf Tryggvason Fell"
 description: "The Battle of Svolder in 1000: how Olaf Tryggvason lost Norway to Danes, Swedes and Eirik of Lade, what the sources say and which parts are legend."
-pubDate: 2026-01-01
+pubDate: 2026-12-19
 category: "Krieger & Schlachten"
 tags: ["Battle of Svolder", "Olaf Tryggvason", "Viking Age", "Norway", "Heimskringla", "Longship"]
 heroImage: "/images/library/schlachten/raid.jpg"
