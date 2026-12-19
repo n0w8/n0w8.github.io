@@ -2663,13 +2663,16 @@
     },
     {
       "translationKey": "bragi-god-of-poetry",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "eldruna",
       "keyword_de": "bragi nordischer gott",
       "keyword_en": "bragi norse god",
       "title_de": "Bragi: Der Gott der Dichtkunst und seine Frau Idun",
-      "title_en": "Bragi: The Norse God of Poetry"
+      "title_en": "Bragi: The Norse God of Poetry",
+      "queuedDate": "2026-12-19",
+      "slug_de": "bragi-gott-der-dichtkunst",
+      "slug_en": "bragi-norse-god-of-poetry"
     },
     {
       "translationKey": "eir-goettin-heilung",
