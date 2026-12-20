@@ -2676,13 +2676,16 @@
     },
     {
       "translationKey": "eir-goettin-heilung",
-      "status": "todo",
+      "status": "done",
       "category": "Mythologie",
       "artistKey": "eldruna",
       "keyword_de": "eir göttin heilung",
       "keyword_en": "eir norse goddess healing",
       "title_de": "Eir: Die Göttin der Heilung in der nordischen Mythologie",
-      "title_en": "Eir: The Norse Goddess of Healing"
+      "title_en": "Eir: The Norse Goddess of Healing",
+      "queuedDate": "2026-12-20",
+      "slug_de": "eir-goettin-heilung-nordische-mythologie",
+      "slug_en": "eir-norse-goddess-of-healing"
     },
     {
       "translationKey": "uruz-rune-auerochse",
