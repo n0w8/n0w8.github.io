@@ -1,7 +1,7 @@
 ---
 title: "Forseti: The Norse God Who Settled Every Dispute"
 description: "Forseti, the Norse god of justice: Baldr's son, master of the hall Glitnir and possibly a Frisian import. Every source compared, plus a myth check and FAQ."
-pubDate: 2026-01-01
+pubDate: 2026-12-20
 category: "Mythologie"
 tags: ["Forseti", "Norse Gods", "Norse Mythology", "Poetic Edda", "Thing", "Baldr"]
 heroImage: "/images/library/mythologie/aurora-temple.jpg"

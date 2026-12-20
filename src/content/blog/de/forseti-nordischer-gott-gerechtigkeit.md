@@ -1,7 +1,7 @@
 ---
 title: "Forseti: Der Gott, der jeden Streit schlichtet"
 description: "Forseti, der nordische Gott der Gerechtigkeit: Sohn Balders, Hausherr von Glitnir und vielleicht ein friesischer Import. Alle Quellen im Vergleich."
-pubDate: 2026-01-01
+pubDate: 2026-12-20
 category: "Mythologie"
 tags: ["Forseti", "Nordische Götter", "Nordische Mythologie", "Edda", "Thing", "Balder"]
 heroImage: "/images/library/mythologie/aurora-temple.jpg"
