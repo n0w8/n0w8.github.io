@@ -2686,13 +2686,16 @@
     },
     {
       "translationKey": "uruz-rune-auerochse",
-      "status": "todo",
+      "status": "done",
       "category": "Runen",
       "artistKey": "domsgard",
       "keyword_de": "uruz rune bedeutung",
       "keyword_en": "uruz rune meaning",
       "title_de": "Uruz-Rune: Bedeutung, Lautwert und Auerochse",
-      "title_en": "Uruz Rune: Meaning, Sound Value and the Aurochs"
+      "title_en": "Uruz Rune: Meaning, Sound Value and the Aurochs",
+      "queuedDate": "2026-12-20",
+      "slug_de": "uruz-rune-bedeutung",
+      "slug_en": "uruz-rune-meaning"
     },
     {
       "translationKey": "schlacht-von-nesjar-1016",
