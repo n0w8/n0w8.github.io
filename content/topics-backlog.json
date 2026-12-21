@@ -2653,13 +2653,16 @@
     },
     {
       "translationKey": "viking-beds-sleeping",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "eldruna",
       "keyword_de": "wikinger schlafen betten",
       "keyword_en": "how did vikings sleep",
       "title_de": "Wie schliefen die Wikinger? Betten, Bänke und Wärme im Langhaus",
-      "title_en": "How Did Vikings Sleep? Beds and Benches in the Longhouse"
+      "title_en": "How Did Vikings Sleep? Beds and Benches in the Longhouse",
+      "queuedDate": "2026-12-21",
+      "slug_de": "wie-schliefen-die-wikinger-betten-baenke",
+      "slug_en": "how-did-vikings-sleep-beds-benches"
     },
     {
       "translationKey": "bragi-god-of-poetry",
