@@ -1,7 +1,7 @@
 ---
 title: "Vidar: The Silent Avenger of Ragnarok"
 description: "Vidar, the Norse god of vengeance: he survives Ragnarok, tears apart the wolf Fenrir and hardly speaks. Sources, the thick shoe and the Gosforth Cross."
-pubDate: 2026-01-01
+pubDate: 2026-12-21
 category: "Mythologie"
 tags: ["Vidar", "Ragnarok", "Fenrir", "Norse Gods", "Norse Mythology", "Edda"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"

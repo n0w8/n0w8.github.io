@@ -1,7 +1,7 @@
 ---
 title: "Vidar: Der schweigende Rächer von Ragnarök"
 description: "Vidar, der nordische Gott der Rache: Er überlebt Ragnarök, zerreißt den Fenriswolf und spricht fast nie. Alle Quellen, der dicke Schuh und das Gosforth-Kreuz."
-pubDate: 2026-01-01
+pubDate: 2026-12-21
 category: "Mythologie"
 tags: ["Vidar", "Ragnarök", "Fenrir", "Nordische Götter", "Nordische Mythologie", "Edda"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"
