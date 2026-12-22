@@ -1,5 +1,5 @@
 {
-  "_comment": "Zentrale Buch-Daten. Sobald das Buch auf Amazon live ist: amazonUrlDe/amazonUrlEn eintragen (eine Stelle, wirkt überall: BookPromo-Box, /kochbuch-Landingpage). Leerer String = Buttons zeigen 'Bald erhältlich'.",
+  "_comment": "Zentrale Buch-Daten. Sobald das Buch auf Amazon live ist: amazonUrlDe/amazonUrlEn eintragen (eine Stelle, wirkt überall: BookPromo-Box, /kochbuch-Landingpage). Leerer String = Buttons zeigen 'Bald erhältlich'. amazonUrl = Taschenbuch, kindleUrl = Kindle-Ausgabe (22.12.2026); ist kindleUrl gesetzt, zeigt die BookPromo-Box zwei Knöpfe.",
   "title_de": "Wikinger Festmahl - Das große Wikinger-Kochbuch",
   "title_en": "Viking Feast - The Great Viking Cookbook",
   "tagline_de": "141 Rezepte aus der Welt der Nordmänner - von Fladenbrot über Met bis zum Festmahl wie in Walhall.",
@@ -10,5 +10,7 @@
   "cover_de": "/images/book-cover-de-v2.jpg",
   "cover_en": "/images/book-cover-en.jpg",
   "amazonUrlDe": "https://www.amazon.de/dp/B0H8MWRRTF",
-  "amazonUrlEn": "https://www.amazon.com/dp/B0H8N26PF4"
+  "amazonUrlEn": "https://www.amazon.com/dp/B0H8N26PF4",
+  "kindleUrlDe": "https://www.amazon.de/dp/B0H8MBQSTK",
+  "kindleUrlEn": "https://www.amazon.com/dp/B0H8MZQZJP"
 }

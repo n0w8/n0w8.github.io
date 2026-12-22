@@ -1,6 +1,8 @@
 ---
-// Kochbuch-Promo. Erscheint in Rezept-Artikeln an der Stelle des MusicPlayers
-// und verlinkt auf Amazon (sobald live) bzw. auf die Kochbuch-Landingpage.
+// Kochbuch-Promo. Erscheint in Rezept-Artikeln nach der Zutatenliste (Stelle:
+// src/lib/rezept-kasten.mjs) und verlinkt auf Amazon (sobald live) bzw. auf die
+// Kochbuch-Landingpage. Mit kindleUrl in book.json gibt es zwei Knoepfe
+// (Taschenbuch + Kindle), ohne sie wie bisher nur einen.
 // Alle Buch-Daten kommen zentral aus content/book.json.
 import book from '../../content/book.json';
 import { useTranslations } from '../i18n/utils';
@@ -17,6 +19,7 @@ const title = lang === 'de' ? book.title_de : book.title_en;
 const tagline = lang === 'de' ? book.tagline_de : book.tagline_en;
 const cover = lang === 'de' ? book.cover_de : book.cover_en;
 const amazonUrl = lang === 'de' ? book.amazonUrlDe : book.amazonUrlEn;
+const kindleUrl = lang === 'de' ? book.kindleUrlDe : book.kindleUrlEn;
 const landingUrl = lang === 'de' ? '/kochbuch/' : '/en/cookbook/';
 const coverBild = responsive(cover);
 const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recipeCount} recipes`;
@@ -42,9 +45,12 @@ const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recip
     </span>
     <div class="bp-actions">
       {amazonUrl ? (
-        <a href={amazonUrl} target="_blank" rel="noopener sponsored" class="bp-buy">{t('book.buy')}</a>
+        <a href={amazonUrl} target="_blank" rel="noopener sponsored" class="bp-buy">{kindleUrl ? t('book.paperback') : t('book.buy')}</a>
       ) : (
         <span class="bp-soon">{t('book.soon')}</span>
+      )}
+      {kindleUrl && (
+        <a href={kindleUrl} target="_blank" rel="noopener sponsored" class="bp-buy bp-buy--kindle">{t('book.kindle')}</a>
       )}
       <a href={landingUrl} class="bp-more">{t('book.cta')} →</a>
     </div>
@@ -163,6 +169,17 @@ const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recip
     color: var(--color-ink);
     text-shadow: none;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45), 0 0 30px rgba(201, 162, 90, 0.4);
+  }
+  /* Zweiter Knopf (Kindle): gleiche Form, nur als Umriss */
+  .bp-buy--kindle {
+    background: transparent;
+    color: var(--color-bronze-bright);
+    box-shadow: none;
+  }
+  .bp-buy--kindle:hover {
+    background: rgba(201, 162, 90, 0.12);
+    color: var(--color-bronze-bright);
+    box-shadow: 0 0 20px rgba(201, 162, 90, 0.2);
   }
   .bp-soon {
     display: inline-flex;

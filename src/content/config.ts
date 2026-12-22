@@ -12,6 +12,8 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     heroImage: z.string().optional(),
     heroImageAlt: z.string().optional(),
+    // Sichtbare Zeile unter dem Titelbild, z. B. "KI-generiertes Bild" (22.12.2026)
+    heroImageCaption: z.string().optional(),
     category: z.enum(['Geschichte', 'Mythologie', 'Runen & Symbole', 'Alltag & Kultur', 'Krieger & Schlachten', 'Rezepte', 'Musik']),
     tags: z.array(z.string()).default([]),
     author: z.string().default('Die Nordweg-Redaktion'),

@@ -9,6 +9,7 @@ import type { Lang } from '../i18n/ui';
 import type { CollectionEntry } from 'astro:content';
 import type { MarkdownHeading } from 'astro';
 import { responsive } from '../lib/img.mjs';
+import { teileFuerKasten } from '../lib/rezept-kasten.mjs';
 
 interface Props {
   entry: CollectionEntry<'blog'>;
@@ -85,6 +86,11 @@ const aboutUrl = lang === 'de' ? '/ueber-uns/' : '/en/about/';
 // Titelbild als WebP-srcset; dieselben Angaben gehen als Preload in den <head>.
 const heroBild = responsive(data.heroImage);
 const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
+
+// Rezepte: Kochbuch-Kasten nach der Zutatenliste statt ganz oben (22.12.2026).
+// Laesst sich der Text nicht teilen, steht der Kasten wie frueher vor dem Text.
+const istRezept = data.category === 'Rezepte';
+const rezeptTeile = istRezept ? teileFuerKasten(await Astro.slots.render('default')) : null;
 ---
 
 <BaseLayout
@@ -145,6 +151,7 @@ const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
         ) : (
           <img src={data.heroImage} alt={data.heroImageAlt ?? data.title} width="1280" height="720" fetchpriority="high" decoding="async" />
         )}
+        {data.heroImageCaption && <figcaption class="hero-caption">{data.heroImageCaption}</figcaption>}
       </figure>
     )}
 
@@ -163,15 +170,23 @@ const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
         </details>
       )}
 
-      {data.category === 'Rezepte' ? (
-        <BookPromo lang={lang} />
+      {istRezept ? (
+        !rezeptTeile && <BookPromo lang={lang} />
       ) : (
         data.artistKey && <MusicPlayer artistKey={data.artistKey} lang={lang} label={data.trackTitle} />
       )}
 
-      <div class="prose">
-        <slot />
-      </div>
+      {rezeptTeile ? (
+        <>
+          <div class="prose"><Fragment set:html={rezeptTeile[0]} /></div>
+          <BookPromo lang={lang} />
+          <div class="prose"><Fragment set:html={rezeptTeile[1]} /></div>
+        </>
+      ) : (
+        <div class="prose">
+          <slot />
+        </div>
+      )}
 
       <div class="divider" aria-hidden="true">✦</div>
 
@@ -266,6 +281,8 @@ const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
   .article-hero { margin: 2.5rem auto; max-width: var(--maxw); padding-inline: 1.5rem; }
   .article-hero { border-radius: var(--radius); }
   .article-hero img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--color-border); max-height: 520px; object-fit: cover; }
+
+  .hero-caption { margin-top: 0.6rem; font-size: 0.88rem; font-style: italic; text-align: center; color: var(--color-text-dim); }
 
   /* --- Inhaltsverzeichnis --- */
   .toc {
