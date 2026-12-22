@@ -91,7 +91,7 @@ Sagen lässt sich, dass ein lockerer Blattkohl die altertümlichere Pflanze ist.
 | Hafer | wuchs im Norden neben Gerste und Roggen | grob geschnitten, als Bindung |
 | Senf | bekannt, aber kein Fund belegt, dass er so serviert wurde | grob, erst am Tisch |
 
-Wie viel Arbeit im Winterfutter für Mensch und Tier steckte, zeigt unser Artikel über das [Jahr auf dem Wikinger-Bauernhof](/blog/wikinger-bauernhof-jahresablauf/).
+Wie die Haushalte ihr Fleisch durch Trocknen, Räuchern und Salzen über den Winter brachten, ist ein Thema für sich. Dazu haben wir einen eigenen Artikel: [So machten die Wikinger Nahrung haltbar](/blog/wikinger-nahrung-haltbar-machen/).
 
 ## Ein Topf für den Monat Þorri
 

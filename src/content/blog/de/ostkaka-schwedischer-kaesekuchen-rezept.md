@@ -1,6 +1,6 @@
 ---
 title: "Ostkaka: schwedischer Käsekuchen ohne Boden (Rezept)"
-description: "Ostkaka, der schwedische Käsekuchen ohne Boden, Mehl und Zucker: körniger Frischkäse, Eier, Rahm, Honig und Haselnüsse, 45 Minuten gebacken, mit Himbeeren."
+description: "Ostkaka, der schwedische Käsekuchen ohne Boden und Mehl: körniger Frischkäse, Eier, Rahm, Honig statt Zucker und Haselnüsse, 45 Minuten gebacken."
 pubDate: 2026-12-22
 category: "Rezepte"
 tags: ["Wikinger-Küche", "Honig", "Dessert", "Kuchen", "Backen"]
@@ -15,7 +15,7 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-**Ostkaka**, der schwedische Käsekuchen, hat keinen Boden, braucht kein Mehl und kommt in dieser Version ganz ohne Zucker aus: Körniger Frischkäse, Eier, Rahm, Honig und Haselnüsse wandern in eine Form und backen rund 45 Minuten bei 175 °C. Gegessen wird er lauwarm, direkt aus der Form, mit warmen Himbeeren.
+**Ostkaka**, der schwedische Käsekuchen, hat keinen Boden, braucht kein Mehl und wird in dieser Version nur mit Honig gesüßt: Körniger Frischkäse, Eier, Rahm, Honig und Haselnüsse wandern in eine Form und backen rund 45 Minuten bei 175 °C. Gegessen wird er lauwarm, direkt aus der Form, mit warmen Himbeeren.
 
 Wer ihn noch nie gegessen hat, stellt sich am besten etwas zwischen gebackenem Eierrahm und sehr weichem, körnigem Käse vor. Optisch ist er bescheiden: oben goldbraun, ein bisschen rissig, innen hell. Dann kommen warme Himbeeren darauf, der Saft läuft zwischen die Körner, und man versteht, warum zwei schwedische Regionen auf ihre eigene Version schwören.
 
@@ -32,7 +32,7 @@ Wer ihn noch nie gegessen hat, stellt sich am besten etwas zwischen gebackenem E
 
 - 1 EL Butter für die Form
 - 500 g körniger Frischkäse (Hüttenkäse, Cottage Cheese), Vollfettstufe
-- 4 Eier, Größe L
+- 4 Eier, Größe M
 - 150 ml Schlagobers (Schlagsahne)
 - 85 g Honig (etwa 4 EL)
 - 1/4 TL Salz
@@ -165,7 +165,7 @@ Kein Boden, keine Springform, kein Wasserbad, kein Warten über Nacht. Nur eine 
   "recipeIngredient": [
     "1 EL Butter für die Form",
     "500 g körniger Frischkäse (Hüttenkäse, Cottage Cheese), Vollfettstufe",
-    "4 Eier, Größe L",
+    "4 Eier, Größe M",
     "150 ml Schlagobers (Schlagsahne)",
     "85 g Honig (etwa 4 EL)",
     "1/4 TL Salz",

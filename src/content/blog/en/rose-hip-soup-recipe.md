@@ -61,14 +61,14 @@ One step is not optional: the straining. Rose hips are full of tiny stiff hairs 
 
 **The cream.** Rose hip tastes somewhere between tomato, apricot and tea. A spoon of cream takes the edge off and makes the color glow. Traditionally, small almond biscuits called *mandelbiskvier* go in as well. We use hazelnuts, because they are the nut of the North.
 
-![Bright orange-red rose hip soup with cream and hazelnuts in a handmade bowl](/images/rose-hip-soup-2.jpg)
+![Bright orange rose hip soup with cream in a carved wooden bowl, rose hips behind it](/images/rose-hip-soup-2.jpg)
 
 *AI-generated image*
 
 ## Tips & Variations
 
 - **As a hot drink:** skip the starch, thin the soup with 1 cup (250 ml) of water and serve it in cups. It fills a thermos nicely for a winter walk.
-- **With fresh hips:** use 1 lb 2 oz (500 g) of ripe fresh rose hips, trimmed and halved, and skip the soaking. Pick them away from roads and from plants that have not been sprayed. Wear gloves when you handle the insides, because the hairs itch on skin too.
+- **With fresh hips:** use 1 lb 2 oz (500 g) of ripe fresh rose hips, trimmed and halved, and skip the soaking. Pick them well away from roads and only from unsprayed plants. Wear gloves when you handle the insides, because the hairs itch on skin too.
 - **Cold:** in summer it works chilled, with a spoonful of thick yogurt or skyr.
 - **Without nuts:** toasted oats with a little butter give you the crunch without hazelnuts.
 - **Dairy free:** oat cream does the job well.
@@ -78,13 +78,13 @@ Because it contains honey, this soup is not for babies under 12 months, even tho
 
 ## How Old Is Swedish Rose Hip Soup?
 
-Younger than its rustic look suggests. Swedish food writers trace *nyponsoppa* back to at least 1749, which puts it in the eighteenth century and not in the Viking Age. We have not seen the original source for that year ourselves. In the 1800s it is said to have been served as a dessert with raisins and syrup, and by the 1950s it had become an everyday favorite across Sweden. Today it comes in cartons and as a powder, and a lot of Swedes grew up on that version.
+Younger than its rustic look suggests. The earliest year we have seen named for *nyponsoppa* is 1749, which puts it in the eighteenth century and not in the Viking Age. That date comes from a single online article, and we have not found the original source behind it. The same article says the soup was served as a dessert with raisins and syrup in the 1800s and was popular all over Sweden by the 1950s. Today it comes in cartons and as a powder, and a lot of Swedes grew up on that version.
 
 The fruit is a different matter. Wild roses grow all over the North, and people have gathered their hips for a very long time. A survey of plant remains from archaeological sites in the British Isles lists rose hips in every period it covers, from prehistory to the early modern age. For a direct find from a Scandinavian Viking town we have no reliable source, so we do not claim one.
 
 | Claim | Where it stands |
 |---|---|
-| Rose hip soup is a Viking recipe | No. The dish is traced back to the eighteenth century. |
+| Rose hip soup is a Viking recipe | No. The earliest year we have seen named is 1749. |
 | People ate rose hips long before that | Yes, they turn up in archaeological plant remains from the British Isles in many periods. |
 | Potato starch is traditional | It is today, but potatoes only reached the North in modern times. |
 | Honey belongs in it | Modern recipes use sugar. Honey is our choice, and it was the North's main sweetener before sugar. |

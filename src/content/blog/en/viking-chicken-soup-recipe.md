@@ -63,7 +63,7 @@ There is no cream, no potato and no noodle in it, and it does not miss them. Wha
 
 One kitchen habit is worth repeating: do not rinse raw chicken. Washing spreads bacteria around the sink and kills none of them. Heat does that. Wash your hands, board and knife instead.
 
-![Viking chicken soup with barley, parsnip and fresh dill in a rustic bowl](/images/viking-chicken-soup-2.jpg)
+![Viking chicken soup with barley, parsnip and fresh dill in a clay bowl](/images/viking-chicken-soup-2.jpg)
 
 *AI-generated image*
 
@@ -91,7 +91,7 @@ Which leads straight to this soup. A hen that has laid for years is not a roasti
 | Chicken was a staple | No. At Borgund it made up only a small share of the animal bones. |
 | They kept them mostly for meat | Unlikely. The lack of young birds points to eggs and feathers. |
 | This soup is an original recipe | No. No cookbooks survive from the Viking Age. The ingredients fit, the recipe is modern. |
-| Dill was available | Yes, dill is among the garden plants found at Viking-age trading towns. |
+| Dill was available | Yes, dill is among the plant remains from Viking-age York. |
 
 What people in the North ate on ordinary days, with a lot more porridge and a lot less meat than you might think, is the subject of our overview of [Viking food](/en/blog/viking-food-diet/).
 

@@ -63,7 +63,7 @@ Rahm, Kartoffeln und Nudeln kommen nicht vor, und sie fehlen auch nicht. Nordisc
 
 Eine Küchenregel sei noch wiederholt: Rohes Huhn nicht abwaschen. Dabei verteilen sich Keime im Spülbecken, und kein einziger stirbt. Das erledigt erst die Hitze. Gründlich waschen solltest du Hände, Brett und Messer.
 
-![Wikinger-Hühnersuppe mit Gerste, Pastinake und frischem Dill in einer rustikalen Schale](/images/viking-chicken-soup-2.jpg)
+![Wikinger-Hühnersuppe mit Gerste, Pastinake und frischem Dill in einer Tonschale](/images/viking-chicken-soup-2.jpg)
 
 *KI-generiertes Bild*
 
@@ -91,7 +91,7 @@ Damit sind wir direkt bei dieser Suppe. Eine Henne, die jahrelang gelegt hat, is
 | Huhn war ein Grundnahrungsmittel | Nein. In Borgund machte es nur einen kleinen Teil der Tierknochen aus. |
 | Gehalten wurden sie vor allem für Fleisch | Unwahrscheinlich. Das Fehlen junger Tiere spricht für Eier und Federn. |
 | Diese Suppe ist ein Originalrezept | Nein. Aus der Wikingerzeit ist kein Kochbuch erhalten. Die Zutaten passen, das Rezept ist modern. |
-| Dill war vorhanden | Ja, Dill gehört zu den Gartenpflanzen, die an wikingerzeitlichen Handelsplätzen gefunden wurden. |
+| Dill war vorhanden | Ja, Dill ist unter den Pflanzenresten aus dem wikingerzeitlichen York. |
 
 Was an gewöhnlichen Tagen auf den Tisch kam, nämlich viel mehr Brei und viel weniger Fleisch als gedacht, steht in unserem Überblick darüber, [was die Wikinger wirklich aßen](/blog/wikinger-ernaehrung-essen/).
 

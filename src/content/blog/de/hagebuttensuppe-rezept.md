@@ -61,7 +61,7 @@ Ein Schritt ist nicht verhandelbar: das Sieben. Rund um die Kerne sitzen in der 
 
 **Der Rahm.** Hagebutte schmeckt irgendwo zwischen Tomate, Marille und Tee. Ein Löffel Rahm nimmt die Kante und bringt die Farbe zum Leuchten. Klassisch gehören noch kleine Mandelkekse hinein, die *mandelbiskvier*. Wir nehmen Haselnüsse, weil sie die Nuss des Nordens sind.
 
-![Leuchtend orangerote Hagebuttensuppe mit Rahm und Haselnüssen in einer handgemachten Schale](/images/rose-hip-soup-2.jpg)
+![Leuchtend orange Hagebuttensuppe mit Rahm in einer Holzschale, dahinter ein Hagebuttenzweig](/images/rose-hip-soup-2.jpg)
 
 *KI-generiertes Bild*
 
@@ -78,13 +78,13 @@ Wegen des Honigs ist die Suppe nichts für Babys unter 12 Monaten, auch nicht wa
 
 ## Wie alt ist die schwedische Hagebuttensuppe?
 
-Jünger, als sie aussieht. Für *nyponsoppa* wird in Texten zur schwedischen Küche mindestens das Jahr 1749 genannt, also das 18. Jahrhundert und nicht die Wikingerzeit. Die Originalquelle zu dieser Jahreszahl haben wir selbst nicht gesehen. Im 19. Jahrhundert soll sie als Nachtisch mit Rosinen und Sirup serviert worden sein, in den 1950er-Jahren war sie in ganz Schweden ein beliebtes Alltagsgericht. Heute gibt es sie im Karton und als Pulver, und viele Schweden sind genau damit aufgewachsen.
+Jünger, als sie aussieht. Die früheste Jahreszahl, die wir für *nyponsoppa* gefunden haben, ist 1749, also das 18. Jahrhundert und nicht die Wikingerzeit. Sie stammt aus einem einzigen Artikel im Netz, die Originalquelle dahinter haben wir nicht gefunden. Derselbe Artikel schreibt, die Suppe sei im 19. Jahrhundert als Nachtisch mit Rosinen und Sirup serviert worden und in den 1950er-Jahren in ganz Schweden beliebt gewesen. Heute gibt es sie im Karton und als Pulver, und viele Schweden sind genau damit aufgewachsen.
 
 Bei der Frucht sieht es anders aus. Wilde Rosen wachsen im ganzen Norden, und Menschen sammeln ihre Früchte seit sehr langer Zeit. Eine Übersicht über Pflanzenreste aus archäologischen Fundplätzen der Britischen Inseln führt Hagebutten in jeder erfassten Epoche auf, von der Vorgeschichte bis in die frühe Neuzeit. Für einen direkten Fund aus einer skandinavischen Wikingerstadt haben wir keine verlässliche Quelle, also behaupten wir auch keinen.
 
 | Behauptung | Was dran ist |
 |---|---|
-| Hagebuttensuppe ist ein Wikinger-Rezept | Nein. Das Gericht wird bis ins 18. Jahrhundert zurückverfolgt. |
+| Hagebuttensuppe ist ein Wikinger-Rezept | Nein. Die früheste Jahreszahl, die wir gefunden haben, ist 1749. |
 | Hagebutten wurden schon viel früher gegessen | Ja, sie tauchen in Pflanzenresten von den Britischen Inseln in vielen Epochen auf. |
 | Kartoffelstärke ist traditionell | Heute ja, aber Kartoffeln kamen erst in der Neuzeit in den Norden. |
 | Honig gehört hinein | Heutige Rezepte nehmen Zucker. Honig ist unsere Wahl, er war im Norden das wichtigste Süßmittel vor dem Zucker. |

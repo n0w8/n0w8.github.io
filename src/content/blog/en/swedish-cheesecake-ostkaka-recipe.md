@@ -1,6 +1,6 @@
 ---
 title: "Swedish Cheesecake: Ostkaka Recipe with Honey"
-description: "Swedish cheesecake (ostkaka) without crust, flour or sugar: cottage cheese, eggs, cream, honey and hazelnuts, baked 45 minutes and served with warm berries."
+description: "Swedish cheesecake (ostkaka) without crust, flour or refined sugar: cottage cheese, eggs, cream, honey and hazelnuts, baked for 45 minutes, with berries."
 pubDate: 2026-12-22
 category: "Rezepte"
 tags: ["Viking Kitchen", "Honey", "Dessert", "Cake", "Baking"]
