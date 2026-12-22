@@ -1,7 +1,7 @@
 ---
 title: "Nidhöggr: Der Drache an den Wurzeln Yggdrasils"
 description: "Nidhöggr, der Drache an Yggdrasils Wurzeln: Was Völuspá, Grímnismál und Snorri wirklich über ihn sagen, was Mythos ist und warum er Leichen frisst."
-pubDate: 2026-01-01
+pubDate: 2026-12-22
 category: "Mythologie"
 tags: ["Nidhöggr", "Yggdrasil", "Weltenbaum", "Ragnarök", "Edda", "Nordische Mythologie"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Nidhogg: The Dragon at the Roots of Yggdrasil"
 description: "Nidhogg, the dragon at the roots of Yggdrasil: what the Voluspa, Grimnismal and Snorri really say, what is myth, and why he feeds on the dead."
-pubDate: 2026-01-01
+pubDate: 2026-12-22
 category: "Mythologie"
 tags: ["Nidhogg", "Yggdrasil", "World Tree", "Ragnarok", "Edda", "Norse Mythology"]
 heroImage: "/images/library/mythologie/yggdrasil.jpg"
