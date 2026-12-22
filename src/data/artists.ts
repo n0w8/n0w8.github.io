@@ -10,6 +10,8 @@ export interface Artist {
   spotifyUrl: string;   // Profil-Backlink
   youtubeUrl: string;   // Kanal-Backlink
   website: string;      // offizielle Artist-Website (eigenes Oekosystem)
+  portrait: string;     // quadratisches Portraet fuer den Musik-Kasten im Artikel
+  portraitAlt: { de: string; en: string };
 }
 
 export const artists = {
@@ -24,6 +26,11 @@ export const artists = {
     spotifyUrl: 'https://open.spotify.com/artist/4bw38ajepdedya70ivRX35',
     youtubeUrl: 'https://www.youtube.com/@Domsgard',
     website: 'https://domsgard.com/',
+    portrait: '/images/artists/domsgard-portrait.jpg',
+    portraitAlt: {
+      de: 'Domsgard: Portraet eines Mannes mit Vollbart und Runen-Taetowierungen auf Kopf und Hals',
+      en: 'Domsgard: portrait of a bearded man with rune tattoos across his head and neck',
+    },
   },
   eldruna: {
     name: 'Eldruna',
@@ -36,6 +43,11 @@ export const artists = {
     spotifyUrl: 'https://open.spotify.com/artist/0PrMrTqRGT4rQanBp2mlco',
     youtubeUrl: 'https://www.youtube.com/@Eldruna1337',
     website: 'https://eldruna.com/',
+    portrait: '/images/artists/eldruna-portrait.jpg',
+    portraitAlt: {
+      de: 'Eldruna: Portraet einer Frau mit silbernen Zoepfen und Runen-Taetowierungen im Gesicht',
+      en: 'Eldruna: portrait of a woman with silver braids and rune tattoos on her face',
+    },
   },
 } satisfies Record<string, Artist>;
 
