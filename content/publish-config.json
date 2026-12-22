@@ -1,6 +1,6 @@
 {
-  "_hinweis": "Steuert den Veroeffentlichungs-Rhythmus des Nordweg-Blogs. Wird von .github/workflows/daily-publish.yml gelesen und im Agentic OS angezeigt. postsPerDay: wie viele Artikel pro Tag live gehen (verteilt auf die Cron-Slots ~06:07 / ~10:23 / ~14:41 Wien). restDayWeekday: 0=Sonntag, 1=Montag, ... 6=Samstag (nach UTC-Tag). restDayEnabled:false => an JEDEM Tag posten (kein Ruhetag). Mike-Vorgabe 2.10.2026: JEDEN Tag genau 1 Artikel.",
-  "postsPerDay": 1,
+  "_hinweis": "Steuert den Veroeffentlichungs-Rhythmus des Nordweg-Blogs. Wird von .github/workflows/daily-publish.yml gelesen und im Agentic OS angezeigt. postsPerDay: wie viele Artikel pro Tag live gehen (verteilt auf die Cron-Slots ~06:07 / ~10:23 / ~14:41 Wien). restDayWeekday: 0=Sonntag, 1=Montag, ... 6=Samstag (nach UTC-Tag). restDayEnabled:false => an JEDEM Tag posten (kein Ruhetag). Mike-Vorgabe 2.10.2026: JEDEN Tag genau 1 Artikel. Neu Mike-Vorgabe 22.12.2026: 2 Artikel pro Tag (davon moeglichst 1 Rezept, Rezepte als <nnn>r-Eintraege von der Pinterest-Sitzung). Nach 4 Wochen Search Console pruefen, erst dann 3.",
+  "postsPerDay": 2,
   "restDayEnabled": false,
   "restDayWeekday": 0
 }
