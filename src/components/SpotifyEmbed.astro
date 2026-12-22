@@ -9,9 +9,12 @@ interface Props {
   embedUrl: string;
   lang: Lang;
   height?: number;
+  /** Eigene Beschriftung. Steht der Artist-Name schon darueber (Musik-Kasten
+   *  im Artikel), waere "Eldruna hier anhoeren" doppelt. */
+  label?: string;
 }
-const { name, embedUrl, lang, height = 152 } = Astro.props;
-const label = lang === 'de' ? `${name} hier anhören` : `Listen to ${name} here`;
+const { name, embedUrl, lang, height = 152, label: labelProp } = Astro.props;
+const label = labelProp ?? (lang === 'de' ? `${name} hier anhören` : `Listen to ${name} here`);
 const hint = lang === 'de'
   ? 'Lädt den Spotify-Player. Erst dann gehen Daten an Spotify.'
   : 'Loads the Spotify player. Only then is data sent to Spotify.';

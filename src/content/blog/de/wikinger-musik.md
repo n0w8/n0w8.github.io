@@ -118,7 +118,7 @@ Moderne Wikinger-Musik begann im Proberaum, nicht im Museum. Die schwedische Ban
 
 Auf diesen Bühnen mischen sich die Epochen: Rahmentrommeln aus Hirschhaut ohne wikingerzeitlichen Fund, Leiern nach dem Muster der frühneuzeitlichen Kravik-Leier, Luren vom Typ der Bronzezeit. Das ist kein Vorwurf, sondern Kunst, die sich quer durch zweieinhalb Jahrtausende bedient und oft großartig klingt. Eine Tonaufnahme aus dem 9. Jahrhundert ist es nicht.
 
-Welche Bands es außerdem gibt und wo man einsteigt, zeigt unser Überblick [Nordic Folk: Bands wie Wardruna und Heilung](/blog/nordic-folk-musik-wardruna-heilung/).
+Welche Bands es außerdem gibt und wo man einsteigt, zeigt unser Überblick [Wikinger-Musik-Bands von heute: Nordic Folk wie Wardruna und Heilung, dazu Viking Metal](/blog/nordic-folk-musik-wardruna-heilung/).
 
 In diesem Feld arbeiten auch die Projekte des Labels Nordwald Records. Offenlegung: Nordwald Records gehört zum selben Haus wie dieser Blog. [Eldruna](https://eldruna.com/), vom Label als "Glutstimme des Nordens" vorgestellt, singt epische Viking-Folk-Songs. [Domsgard](https://domsgard.com/), dort "die Kriegstrommel der Fjorde" genannt, veröffentlicht Alben mit altnordischen Titeln wie Skaldheim oder Blóð ok Rúnir. Beides ist moderne Musik mit nordischen Themen, keine Rekonstruktion, und will auch nichts anderes sein. Alle Projekte stellt die Seite von [Nordwald Records](https://www.nordwaldrecords.com/) vor. Ein Beispiel ist Eldrunas "Grim":
 

@@ -2,11 +2,12 @@
 title: "Nordic Folk Musik: 10 Bands wie Wardruna und Heilung"
 description: "Nordic Folk erklärt: Wardruna, Heilung, Danheim, Eivør und weitere Acts mit Land, Stil und Einstiegsalbum, dazu Genre-Unterschiede und eine Hörreihenfolge."
 pubDate: 2026-11-11
+updatedDate: 2026-12-22
 category: "Musik"
 tags: ["Wikinger Musik", "Nordic Folk", "Wardruna", "Heilung", "Nordische Mythologie", "Popkultur"]
 heroImage: "/images/nordic-folk-music.jpg"
 heroImageAlt: "Heilung live beim Wacken Open Air 2018: Silhouetten mit Rundschilden, Speeren und Geweihschmuck im blauen Bühnenlicht"
-readingTime: 11
+readingTime: 14
 translationKey: "nordic-folk-music"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Wellerman (Brutal Sea Shanty)"
@@ -75,7 +76,7 @@ Gegründet wurde Heilung 2014 in Kopenhagen, die Mitglieder kommen aus Dänemark
 
 Die Band beansprucht ausdrücklich nicht, die Praktiken der Vorfahren exakt nachzustellen, sondern bietet nach eigener Aussage eine Interpretation davon, wie es sich angefühlt haben könnte. Auf **Ofnir** (2015, zuerst im Eigenverlag) folgten das Livealbum **Lifa** (2017), **Futha** (2019) und **Drif** (2022). Unser Rat: Heilung möglichst live erleben, das Album liefert nur die halbe Wirkung.
 
-## Bands wie Wardruna: 10 Acts im Überblick
+## Wikinger-Musik-Bands wie Wardruna: 10 Acts im Überblick
 
 Wer Wardruna oder Heilung mag, findet hier die nächsten Schritte, vom stillen Ritual bis zum Folk mit Metalwurzeln.
 
@@ -111,13 +112,56 @@ Wer Wardruna oder Heilung mag, findet hier die nächsten Schritte, vom stillen R
 
 **Nytt Land** ist ein Duo aus Kalatschinsk in Sibirien, 2013 vom Ehepaar Anatoly und Natalya Pakhalenko gegründet. Albumtitel wie Havamal (2015) und Scopun: Songs from the Elder Edda (2016) zeigen die Richtung, der Stil wird mit Wardruna und Danheim verglichen. Das Album Ritual (2021) erschien bei Napalm Records.
 
+## Weitere Wikinger-Musik-Bands: Klassiker und Grenzgänger
+
+Die zehn Acts oben sind die naheliegenden nächsten Schritte. Wer weitersuchen will, findet in Skandinavien eine ältere Folkszene, die schon in den 1990er-Jahren alte Lieder mit Rock und Elektronik verband, dazu ein paar Projekte zwischen Folk und Metal.
+
+| Act | Land | Stil | Einstiegs-Album |
+|---|---|---|---|
+| Hedningarna | Schweden | Folk Rock, schwedisch und finnisch | Kaksi! (1992) |
+| Garmarna | Schweden | Folk Rock | Guds spelemän (1996) |
+| Gåte | Norwegen | Folk Rock, mittelalterliche Balladen | Jygri (2002) |
+| Valravn | Dänemark | Folk und Elektronik | Koder på snor (2009) |
+| Forndom | Schweden | ritueller Nordic Folk | Dauðra Dura (2016) |
+| Ivar Bjørnson & Einar Selvik | Norwegen | Folk zwischen Wardruna und Enslaved | Skuggsjá (2016) |
+
+**Hedningarna** ("die Heiden") gehört zu den Wegbereitern der skandinavischen Folkwelle. Die schwedische Folk-Rock-Gruppe arbeitete Anfang der 1990er-Jahre mit den finnischen Sängerinnen Sanna Kurki-Suonio und Tellu Paulasto zusammen. Daraus entstand Kaksi! (1992, finnisch für "zwei"), das in Schweden rund 35.000 Mal verkauft wurde, für ein Folkalbum sehr viel, und 1993 einen Grammis als bestes Folkalbum gewann.
+
+**Garmarna** wurde laut Wikipedia 1990 in Schweden gegründet. Das zweite Album Guds spelemän ("Die Spielleute Gottes", 1996) erhielt einen Grammis, danach folgten unter anderem Vedergällningen (1999) und 6 (2016).
+
+**Gåte** stammt aus Trøndelag in Norwegen. Das Debüt Jygri (2002) gewann den norwegischen Musikpreis Spellemannprisen und kam wie der Nachfolger Iselilja (2004) in die Top 3 der norwegischen Charts. 2024 vertrat die Band Norwegen beim Eurovision Song Contest mit "Ulveham", einer modernen Fassung der mittelalterlichen Ballade von der Jungfrau im Wolfspelz.
+
+**Valravn** mischte nordische Folklieder mit Elektronik, die Kritik nannte das Folktronica. Schon das Debüt von 2007 war für drei dänische Musikpreise nominiert, das zweite Album Koder på snor (2009, etwa "Codes auf einer Schnur") ist der beste Einstieg.
+
+**Forndom** ist das Projekt des schwedischen Multiinstrumentalisten Ludvig Swärd. Sein Debüt Dauðra Dura (altnordisch für "Türen des Todes") erschien im Januar 2016 beim Label Nordvis und kreist um den Tod, wie man ihn im alten Norden sah. Zu hören sind unter anderem Tagelharpe, Näverlur (ein Horn aus Birkenrinde) und Drehleier. Wer Wardrunas ruhige Seite mag, ist hier richtig.
+
+**Ivar Bjørnson & Einar Selvik** verbinden zwei Welten: Bjørnson ist Gründer der Metalband Enslaved, Selvik der Kopf von Wardruna. Ihr gemeinsames Werk Skuggsjá entstand als Auftragsarbeit zum 200. Jahrestag der norwegischen Verfassung und erschien 2016 bei Season of Mist. 2018 folgte das ruhigere Album Hugsjá.
+
+## Und Viking Metal? Fünf Bands für den Einstieg
+
+Viele, die nach Wikinger-Musik suchen, meinen eigentlich die laute Seite. Wie sich Viking Metal vom Nordic Folk unterscheidet, erklären wir weiter unten. Hier die Namen, mit denen man anfangen kann:
+
+| Band | Land | Stil | Einstiegs-Album |
+|---|---|---|---|
+| Bathory | Schweden | Begründer des Viking Metal | Hammerheart (1990) |
+| Enslaved | Norwegen | Viking und Black Metal | Vikingligr Veldi (1994) |
+| Einherjer | Norwegen | Viking Metal | Dragons of the North (1996) |
+| Týr | Färöer | Folk Metal | Eric the Red (2003) |
+| Amon Amarth | Schweden | Melodic Death Metal mit Wikinger-Texten | Twilight of the Thunder God (2008) |
+
+**Enslaved** gründeten Ivar Bjørnson und Grutle Kjellson 1991 in Haugesund an der norwegischen Westküste, das Debüt Vikingligr Veldi erschien 1994. Aus derselben Stadt kommt **Einherjer**: 1993 gegründet, erstes Album Dragons of the North (1996, Napalm Records), 2004 aufgelöst und 2010 wiedervereint.
+
+**Týr** wurde 1998 gegründet und stammt von den Färöern. Das zweite Album Eric the Red (2003) erschien zuerst beim färöischen Label TUTL und wurde durch die Neuauflage bei Napalm Records international bekannt.
+
+**Amon Amarth** kommt aus Tumba bei Stockholm und heißt seit 1992 so, benannt nach dem Schicksalsberg aus Tolkiens Mittelerde. Den Durchbruch brachte Twilight of the Thunder God (2008, Metal Blade Records), das in Deutschland Platz 6 der Albumcharts erreichte.
+
 ## Nordwald Records: Eldruna, Domsgard, Skaedra und Rúnvyr
 
 Zur Offenlegung vorweg: Nordwald Records gehört zum selben Haus wie dieser Blog. Wir beschreiben die vier Projekte deshalb nur sachlich: Stil, Sprachen, Songs. Laut Label werden alle vier in Österreich produziert und mit modernen digitalen Werkzeugen umgesetzt. Steckbriefe zu allen vier stehen auf der Seite von [Nordwald Records](https://www.nordwaldrecords.com/).
 
 ### Eldruna
 
-[Eldruna](https://eldruna.com/) führt das Label unter Viking und Nordic Folk: eine raue, rauchige Frauenstimme über Kriegstrommeln, mit Texten über Wölfe, Schwüre und das Meer in einer Mischung aus alten und neuen Sprachen. Das Debütalbum Mørke erschien im Februar 2026, danach unter anderem Ulvens Pagt sowie das Albumpaar The Good. und The Bad. Zu den meistgesehenen Videos zählen Mama, Don't Cry, Brother Hold Me und Stay Strong.
+[Eldruna](https://eldruna.com/) führt das Label unter Viking und Nordic Folk: eine raue, rauchige Frauenstimme über Kriegstrommeln, mit Texten über Wölfe, Schwüre und das Meer in einer Mischung aus alten und neuen Sprachen. Das Debütalbum Mørke erschien im Februar 2026, danach unter anderem Ulvens Pagt sowie das Albumpaar The Good. und The Bad. Zu den meistgesehenen Videos zählen Mama, Don't Cry, Brother Hold Me und Stay Strong. Alle Songs von Eldruna gibt es [auf Spotify](https://open.spotify.com/artist/0PrMrTqRGT4rQanBp2mlco).
 
 Hier läuft Eldrunas Version von Wellerman. Streng genommen ist das kein nordisches Lied, sondern ein neuseeländisches Walfängerlied, das Anfang 2021 über TikTok als Seemannslied weltweit bekannt wurde.
 
@@ -125,7 +169,7 @@ Hier läuft Eldrunas Version von Wellerman. Streng genommen ist das kein nordisc
 
 ### Domsgard
 
-[Domsgard](https://domsgard.com/) ist das älteste Projekt im Katalog, die erste Veröffentlichung Ulfar i skugga erschien im Juli 2025. Als Markenzeichen nennt das Label donnernde Ritualtrommeln und tiefe Gesänge, die Songs handeln von Wölfen, Riesen und dem Urteil der Götter. Alben wie Víkingr, Blóð ok Rúnir und Krigsmerke tragen altnordische oder skandinavische Titel; zu den meistgesehenen Videos gehören Dans Valkyrjanna, Jotunn Vaknar und Bjorn Jarnsida. Hier das komplette Album Víkingr:
+[Domsgard](https://domsgard.com/) ist das älteste Projekt im Katalog, die erste Veröffentlichung Ulfar i skugga erschien im Juli 2025. Als Markenzeichen nennt das Label donnernde Ritualtrommeln und tiefe Gesänge, die Songs handeln von Wölfen, Riesen und dem Urteil der Götter. Alben wie Víkingr, Blóð ok Rúnir und Krigsmerke tragen altnordische oder skandinavische Titel; zu den meistgesehenen Videos gehören Dans Valkyrjanna, Jotunn Vaknar und Bjorn Jarnsida. Hier das komplette Album Víkingr: Alle Songs von Domsgard gibt es [auf Spotify](https://open.spotify.com/artist/4bw38ajepdedya70ivRX35).
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/vDr3M4UDeE4" title="Domsgard - Víkingr (Full Album)" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
@@ -162,6 +206,10 @@ Wer danach noch Lust auf Gitarren hat, macht mit Bathory und Enslaved den Schrit
 
 ## Häufige Fragen
 
+### Welche Bands machen Wikinger-Musik?
+
+Die bekanntesten Wikinger-Musik-Bands im Nordic Folk sind Wardruna, Heilung, Danheim, SKÁLD und Forndom. Wer es lauter mag, landet beim Viking Metal mit Bathory, Enslaved, Amon Amarth, Einherjer und Týr. Zu den älteren skandinavischen Folkbands gehören Hedningarna, Garmarna und Gåte. Echte Musik aus der Wikingerzeit spielt keine von ihnen, denn davon ist keine Melodie erhalten.
+
 ### Welche Bands klingen wie Wardruna?
 
 Am nächsten an Wardruna liegen Heilung, Danheim, SKÁLD, Kati Rán und Nytt Land, die alle mit historischen Instrumenten und alten nordischen Sprachen arbeiten. Eivør und Myrkur sind liedhafter, Faun klingt mittelalterlicher und elektronischer.
@@ -188,4 +236,4 @@ Nordic Folk verdankt seinen Erfolg zum Teil einem Missverständnis, das die best
 
 Gerade das macht sie spannend. Wardruna und Heilung zeigen, dass man mit Respekt vor den Quellen etwas Eigenes schaffen kann, ohne sich als Zeitreisende auszugeben. Wer tiefer graben will, findet die historische Seite in unseren Artikeln zur [Wikinger-Musik](/blog/wikinger-musik/) und zu den [Wikinger-Instrumenten](/blog/wikinger-instrumente/). Für den Rest gilt: Kopfhörer auf, mit Skald anfangen und sich von dort in den Norden treiben lassen.
 
-*Hero-Foto: Markus Felix (PushingPixels), CC BY-SA 4.0, via Wikimedia Commons. Quellen: offizielle Seite [wardruna.com](https://www.wardruna.com/), englische Wikipedia zu den genannten Bands, Imogen West-Knights: "The sound of the Vikings, with a heavy metal twist", The New York Times, September 2022.*
+*Hero-Foto: Markus Felix (PushingPixels), CC BY-SA 4.0, via Wikimedia Commons. Quellen: offizielle Seite [wardruna.com](https://www.wardruna.com/), englische Wikipedia zu den genannten Bands, Store norske leksikon (Gåte), Imogen West-Knights: "The sound of the Vikings, with a heavy metal twist", The New York Times, September 2022.*

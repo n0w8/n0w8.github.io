@@ -118,7 +118,7 @@ Modern Viking music started in the rehearsal room, not the museum. The Swedish b
 
 On those stages the centuries blur: deer-hide frame drums with no Viking-Age find behind them, lyres modelled on the early modern Kravik lyre, lurs of the Bronze Age type. That is not a criticism. It is art drawing on two and a half millennia of northern history, often magnificent, but not a field recording from the ninth century.
 
-For more bands and where to start, see our guide to [Nordic folk music and bands like Wardruna and Heilung](/en/blog/nordic-folk-music-wardruna-heilung/).
+For more bands and where to start, see our guide to [Nordic folk bands of today, from Wardruna and Heilung to Viking metal](/en/blog/nordic-folk-music-wardruna-heilung/).
 
 The artists of the label Nordwald Records work in the same territory. Disclosure: Nordwald Records belongs to the same company as this blog. [Eldruna](https://eldruna.com/), billed by the label as "the ember voice of the North", sings epic Viking folk songs, while [Domsgard](https://domsgard.com/), "the war drum of the fjords", releases albums with Old Norse titles such as Skaldheim and Blóð ok Rúnir. Both make modern music on Norse themes, not reconstructions, and neither claims otherwise. The [Nordwald Records](https://www.nordwaldrecords.com/) site introduces every project. Here is Eldruna's "Grim":
 

@@ -1,8 +1,15 @@
 ---
 // Artist-Backlink + Musik-Embed. Erscheint in Artikeln als "Soundtrack zum Kapitel".
-// Der Spotify-Artist-Embed spielt die Top-Tracks (= diverse Songs) direkt ab.
+//
+// Umgebaut am 22.12.2026 (Mike: "man soll schon sehen, wem man hoert"):
+// Vorher war das ein dunkler Kasten mit Notenzeichen und einem grauen
+// Platzhalter - man sah nirgends, welcher Artist da eigentlich spielt.
+// Jetzt steht das Artist-Portraet gross vorne, daneben Name, Titel und
+// Kurzbeschreibung. Der Spotify-Player laedt weiterhin erst auf Klick und
+// erscheint UNTER dem Portraet, damit das Gesicht sichtbar bleibt.
 import { artists, type ArtistKey } from '../data/artists';
 import { useTranslations } from '../i18n/utils';
+import { responsive } from '../lib/img.mjs';
 import type { Lang } from '../i18n/ui';
 import SpotifyEmbed from './SpotifyEmbed.astro';
 
@@ -14,71 +21,192 @@ interface Props {
 const { artistKey, lang, label } = Astro.props;
 const artist = artists[artistKey];
 const t = useTranslations(lang);
+
+const bild = responsive(artist.portrait);
+const alt = artist.portraitAlt[lang];
+// Steht im Artikel ein Songtitel, wird er als Zeile unter dem Namen gezeigt.
+// Sonst tritt die Kurzbeschreibung des Artists an diese Stelle.
+// Viele Artikel schreiben den Titel als "Eldruna - Wellerman"; der Name steht
+// hier aber schon gross darueber, also vorne abschneiden.
+const titel = label
+  ?.replace(new RegExp(`^\\s*${artist.name}\\s*[-–—:|]\\s*`, 'i'), '')
+  .trim();
+const zeile2 = titel && titel.toLowerCase() !== artist.name.toLowerCase()
+  ? titel
+  : artist.tagline[lang];
+const spielLabel = lang === 'de' ? 'Top-Songs abspielen' : 'Play top songs';
 ---
 
-<aside class="music-player" aria-label={`${t('article.soundtrack')}: ${artist.name}`}>
-  <div class="mp-head">
-    <span class="mp-rune" aria-hidden="true">♬</span>
-    <div>
-      <p class="mp-eyebrow">{t('article.soundtrack')}</p>
-      <p class="mp-title">{label ?? artist.name}</p>
+<aside class="mp" aria-label={`${t('article.soundtrack')}: ${artist.name}`}>
+  <p class="mp-eyebrow">{t('article.soundtrack')}</p>
+
+  <div class="mp-artist">
+    <div class="mp-portrait">
+      {bild
+        ? <picture>
+            <source type="image/webp" srcset={bild.srcset} sizes="(max-width: 560px) 84px, 116px" />
+            <img src={artist.portrait} alt={alt} width={bild.w} height={bild.h} loading="lazy" decoding="async" />
+          </picture>
+        : <img src={artist.portrait} alt={alt} width="560" height="560" loading="lazy" decoding="async" />}
+    </div>
+
+    <div class="mp-meta">
+      <p class="mp-kind">{lang === 'de' ? 'Artist' : 'Artist'}</p>
+      <p class="mp-name">{artist.name}</p>
+      <p class="mp-line2">{zeile2}</p>
     </div>
   </div>
 
-  <div class="mp-embed">
-    <SpotifyEmbed name={artist.name} embedUrl={artist.spotifyEmbed} lang={lang} height={152} />
+  <div class="mp-embed" style={`--mp-bg:url(${JSON.stringify(artist.portrait)})`}>
+    <SpotifyEmbed
+      name={artist.name}
+      embedUrl={artist.spotifyEmbed}
+      lang={lang}
+      height={152}
+      label={spielLabel}
+    />
   </div>
 
   <div class="mp-links">
     <a href={artist.spotifyUrl} target="_blank" rel="noopener" class="mp-link mp-link--spotify">
-      ▶ {artist.name} {t('artists.spotify')}
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.44 14.47a.75.75 0 0 1-1.03.26c-2.82-1.72-6.37-2.11-10.56-1.15a.75.75 0 1 1-.33-1.46c4.56-1.05 8.49-.6 11.65 1.33.35.21.47.67.27 1.02Zm1.2-2.74a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.96-1.4a.94.94 0 0 1-.55-1.8c4.36-1.33 9.78-.69 13.49 1.6.44.27.58.85.31 1.29Zm.1-2.85C13.86 8.58 7.7 8.37 4.2 9.43a1.12 1.12 0 1 1-.65-2.15c4.02-1.22 10.82-.98 15.1 1.57a1.12 1.12 0 1 1-1.14 1.93Z"/>
+      </svg>
+      {/* Ohne den Namen: der steht jetzt gross darueber, und "Eldruna Listen on
+          Spotify" war auf Englisch schlicht falsch. */}
+      {t('artists.spotify')}
     </a>
     <a href={artist.youtubeUrl} target="_blank" rel="noopener" class="mp-link mp-link--youtube">
-      ▶ {t('artists.youtube')}
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M23 12s0-3.33-.42-4.93a2.56 2.56 0 0 0-1.8-1.82C19.17 4.83 12 4.83 12 4.83s-7.17 0-8.78.42a2.56 2.56 0 0 0-1.8 1.82C1 8.67 1 12 1 12s0 3.33.42 4.93c.23.88.92 1.58 1.8 1.82 1.61.42 8.78.42 8.78.42s7.17 0 8.78-.42a2.56 2.56 0 0 0 1.8-1.82C23 15.33 23 12 23 12ZM9.75 15.3V8.7L15.5 12l-5.75 3.3Z"/>
+      </svg>
+      {t('artists.youtube')}
     </a>
   </div>
 </aside>
 
 <style>
-  .music-player {
+  .mp {
     margin: 2.5rem 0;
-    padding: 1.4rem;
+    padding: 1.35rem 1.4rem 1.25rem;
     border: 1px solid var(--color-border-strong);
     border-radius: var(--radius);
-    background: linear-gradient(180deg, rgba(160, 44, 28, 0.06), transparent), var(--color-bg-raised);
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(160, 44, 28, 0.14), transparent 62%),
+      var(--color-bg-raised);
     box-shadow: var(--shadow);
-    position: relative;
   }
-  .mp-head { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1rem; }
-  .mp-rune {
-    font-size: 1.6rem;
-    color: var(--color-bronze);
-    width: 44px; height: 44px;
-    display: grid; place-items: center;
-    border: 1px solid var(--color-border-strong);
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
+
   .mp-eyebrow {
     font-family: var(--font-title);
     text-transform: uppercase;
     letter-spacing: 0.2em;
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     color: var(--color-bronze);
+    margin: 0 0 0.9rem;
+  }
+
+  /* --- Wer spielt da: Portraet + Name --- */
+  .mp-artist { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 1.1rem; }
+
+  .mp-portrait {
+    position: relative;
+    flex-shrink: 0;
+    width: 116px;
+    height: 116px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--color-bronze-dim);
+    box-shadow: 0 0 0 4px rgba(201, 162, 90, 0.08), var(--glow-bronze);
+  }
+  .mp-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  .mp-meta { min-width: 0; }
+  .mp-kind {
+    font-family: var(--font-title);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.64rem;
+    color: var(--color-text-faint);
+    margin: 0 0 0.15rem;
+  }
+  .mp-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 4.5vw, 2rem);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    color: var(--color-parchment);
     margin: 0;
   }
-  .mp-title { font-family: var(--font-title); color: var(--color-parchment); font-size: 1.1rem; margin: 0.15rem 0 0; }
+  .mp-line2 {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--color-text-dim);
+    margin: 0.4rem 0 0;
+  }
+
   .mp-embed { border-radius: var(--radius); overflow: hidden; }
-  .mp-links { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; }
+
+  /* Der Platzhalter vor dem Klick war ein leerer grauer Kasten. Jetzt liegt das
+     Artist-Bild stark abgedunkelt dahinter - man sieht auch hier, wer spielt.
+     Sobald der echte Player geladen ist (.is-loaded), deckt das iframe alles ab. */
+  .mp-embed :global(.embed-facade--spotify) {
+    border: 1px solid var(--color-border-strong);
+    background-image:
+      linear-gradient(90deg, var(--color-bg-raised) 56%, rgba(29, 25, 19, 0.88) 100%),
+      var(--mp-bg);
+    /* Das Bild liegt bewusst weit rechts und nur als Schimmer darunter. Mittig
+       und heller war ein angeschnittenes Auge zu erkennen, das wie ein Fleck
+       wirkte statt wie Atmosphaere. */
+    background-size: cover, auto 210%;
+    background-position: center, right -40px top -30%;
+    background-repeat: no-repeat, no-repeat;
+  }
+  .mp-embed :global(.embed-facade--spotify.is-loaded) { background-image: none; border-color: transparent; }
+
+  /* --- Wohin es geht --- */
+  .mp-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.95rem; }
   .mp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     font-family: var(--font-title);
     font-size: 0.85rem;
     padding: 0.5rem 1rem;
     border-radius: 999px;
     border: 1px solid var(--color-border-strong);
     color: var(--color-parchment);
-    transition: all 0.2s ease;
+    text-decoration: none;
+    /* Nur Farben animieren - "all" wuerde auch Layout-Eigenschaften mitnehmen */
+    transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
   }
-  .mp-link--spotify:hover { border-color: #1db954; color: #1db954; }
-  .mp-link--youtube:hover { border-color: #ff0000; color: #ff4d4d; }
+  .mp-link svg { flex-shrink: 0; }
+  .mp-link--spotify svg { color: #1ed760; }
+  .mp-link--youtube svg { color: #ff0033; }
+  .mp-link:hover,
+  .mp-link:focus-visible {
+    border-color: var(--color-bronze);
+    background: rgba(201, 162, 90, 0.1);
+    color: var(--color-bronze-bright);
+  }
+
+  @media (max-width: 560px) {
+    .mp { padding: 1.1rem 1rem 1rem; }
+    .mp-artist { gap: 0.85rem; margin-bottom: 0.95rem; }
+    .mp-portrait { width: 84px; height: 84px; border-width: 1.5px; }
+    .mp-line2 {
+      font-size: 0.88rem;
+      /* Auf dem Handy hoechstens zwei Zeilen, sonst schiebt die Beschreibung
+         den Player weit nach unten. */
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .mp-link { font-size: 0.8rem; padding: 0.45rem 0.85rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mp-link { transition: none; }
+  }
 </style>
