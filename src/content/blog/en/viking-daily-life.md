@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-daily-life"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Songs of the Hearth Fire"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

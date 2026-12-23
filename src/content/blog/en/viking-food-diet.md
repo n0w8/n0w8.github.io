@@ -10,6 +10,7 @@ readingTime: 8
 translationKey: "viking-food"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Songs by the Hearth Fire"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

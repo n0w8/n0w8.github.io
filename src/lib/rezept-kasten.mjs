@@ -5,6 +5,9 @@
 // Warum (22.12.2026): Der Kasten stand ganz oben vor dem ersten Satz. Wer ueber
 // Pinterest kommt, scrollt sofort zu den Zutaten und sah ihn nicht mehr.
 //
+// Seit 23.12.2026 auch fuer Artikel mit "kochbuch: true" im Frontmatter. Sie haben
+// keine Zutatenliste, dort greift die Teilung vor der mittleren H2.
+//
 // Rueckgabe [davor, danach]. Ohne Zutaten-Ueberschrift wird vor der mittleren
 // H2 geteilt. Ohne jede H2 kommt null zurueck, dann bleibt der Kasten oben.
 const ZUTATEN = /<h2\b[^>]*\bid="(?:zutaten|ingredients)(?:-[^"]*)?"[^>]*>/i;

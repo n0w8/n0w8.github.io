@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "borg-lofoten-chieftain-hall"
 artistKey: "domsgard"
 trackTitle: "Domsgard - Koma Jarlsins (The Jarl's Return)"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

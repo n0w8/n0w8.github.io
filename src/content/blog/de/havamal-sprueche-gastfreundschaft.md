@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "havamal-gastfreundschaft-regeln"
 artistKey: "eldruna"
 trackTitle: "Voor Odin (ft. Domsgard)"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

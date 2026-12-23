@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-calendar-months"
 artistKey: "eldruna"
 trackTitle: "Grim - Epic Viking Folk Song"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

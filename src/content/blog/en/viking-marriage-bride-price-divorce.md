@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-marriage"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

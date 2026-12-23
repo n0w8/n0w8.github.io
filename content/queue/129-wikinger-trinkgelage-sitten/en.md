@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "wikinger-gastfreundschaft-trinkgelage"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

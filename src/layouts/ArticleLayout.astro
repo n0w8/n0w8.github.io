@@ -89,8 +89,10 @@ const heroSizes = '(max-width: 1180px) calc(100vw - 3rem), 1132px';
 
 // Rezepte: Kochbuch-Kasten nach der Zutatenliste statt ganz oben (22.12.2026).
 // Laesst sich der Text nicht teilen, steht der Kasten wie frueher vor dem Text.
+// Artikel mit "kochbuch: true" im Frontmatter bekommen denselben Kasten zusaetzlich
+// zum Musik-Player, mangels Zutatenliste vor der mittleren H2 (23.12.2026).
 const istRezept = data.category === 'Rezepte';
-const rezeptTeile = istRezept ? teileFuerKasten(await Astro.slots.render('default')) : null;
+const kastenTeile = istRezept || data.kochbuch ? teileFuerKasten(await Astro.slots.render('default')) : null;
 ---
 
 <BaseLayout
@@ -171,16 +173,16 @@ const rezeptTeile = istRezept ? teileFuerKasten(await Astro.slots.render('defaul
       )}
 
       {istRezept ? (
-        !rezeptTeile && <BookPromo lang={lang} />
+        !kastenTeile && <BookPromo lang={lang} />
       ) : (
         data.artistKey && <MusicPlayer artistKey={data.artistKey} lang={lang} label={data.trackTitle} />
       )}
 
-      {rezeptTeile ? (
+      {kastenTeile ? (
         <>
-          <div class="prose"><Fragment set:html={rezeptTeile[0]} /></div>
-          <BookPromo lang={lang} />
-          <div class="prose"><Fragment set:html={rezeptTeile[1]} /></div>
+          <div class="prose"><Fragment set:html={kastenTeile[0]} /></div>
+          <BookPromo lang={lang} imArtikel={!istRezept} />
+          <div class="prose"><Fragment set:html={kastenTeile[1]} /></div>
         </>
       ) : (
         <div class="prose">

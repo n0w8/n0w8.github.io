@@ -22,6 +22,10 @@ const blog = defineCollection({
     // Verknüpfter Artist (Backlink-Ziel + Musik-Embed). Details in src/data/artists.ts
     artistKey: z.enum(['domsgard', 'eldruna']).optional(),
     trackTitle: z.string().optional(), // optionale Beschriftung ("Stimmung: episch")
+    // Kochbuch-Kasten zusaetzlich im Artikel zeigen, vor der mittleren H2 (23.12.2026).
+    // Nur fuer Artikel mit Essensbezug und mindestens einer H2. Rezepte haben den
+    // Kasten immer, dort nicht noetig.
+    kochbuch: z.boolean().default(false),
     draft: z.boolean().default(false),
     readingTime: z.number().optional(),
   }),

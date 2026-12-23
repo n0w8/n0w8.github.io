@@ -11,6 +11,7 @@ readingTime: 8
 translationKey: "viking-longhouse"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

@@ -10,6 +10,7 @@ readingTime: 8
 translationKey: "viking-farm-year"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Grim - Epic Viking Folk Song"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

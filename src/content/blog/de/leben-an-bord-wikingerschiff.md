@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-ship-crew-life"
 artistKey: "eldruna"
 trackTitle: "Wellerman - Brutal Sea Shanty"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

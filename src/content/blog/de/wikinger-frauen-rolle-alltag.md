@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-women"
 artistKey: "domsgard"
 trackTitle: "Domsgard - Skjaldmaer - Shieldmaiden Song"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-salt-preserving"
 artistKey: "eldruna"
 trackTitle: "Drunken Viking"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

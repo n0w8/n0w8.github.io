@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "wikinger-winter-ueberleben"
 artistKey: "eldruna"
 trackTitle: "Grim - Epic Viking Folk Song"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

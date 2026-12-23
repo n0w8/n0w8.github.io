@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "hnefatafl"
 artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

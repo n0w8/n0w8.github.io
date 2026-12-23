@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "viking-fishing-hunting"
 artistKey: "eldruna"
 trackTitle: "Drunken Viking"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

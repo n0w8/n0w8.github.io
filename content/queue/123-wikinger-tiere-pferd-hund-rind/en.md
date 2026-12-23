@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "wikinger-tiere-pferd-hund-rind"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Grim - Epic Viking Folk Song"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

@@ -10,6 +10,7 @@ readingTime: 8
 translationKey: "viking-food"
 artistKey: "eldruna"
 trackTitle: "Eldruna - Lieder vom Herdfeuer"
+kochbuch: true
 author: "Die Nordweg-Redaktion"
 draft: false
 ---

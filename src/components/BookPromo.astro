@@ -3,6 +3,9 @@
 // src/lib/rezept-kasten.mjs) und verlinkt auf Amazon (sobald live) bzw. auf die
 // Kochbuch-Landingpage. Mit kindleUrl in book.json gibt es zwei Knoepfe
 // (Taschenbuch + Kindle), ohne sie wie bisher nur einen.
+// Artikel mit "kochbuch: true" im Frontmatter zeigen denselben Kasten (23.12.2026).
+// Dort steht kein Rezept auf der Seite, deshalb wechselt mit imArtikel nur die
+// kleine Zeile ueber dem Titel ("Aus unserer Kueche" passt nur zum Rezept).
 // Alle Buch-Daten kommen zentral aus content/book.json.
 import book from '../../content/book.json';
 import { useTranslations } from '../i18n/utils';
@@ -11,9 +14,11 @@ import type { Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
+  imArtikel?: boolean;
 }
-const { lang } = Astro.props;
+const { lang, imArtikel = false } = Astro.props;
 const t = useTranslations(lang);
+const eyebrow = t(imArtikel ? 'book.eyebrow.article' : 'book.eyebrow');
 
 const title = lang === 'de' ? book.title_de : book.title_en;
 const tagline = lang === 'de' ? book.tagline_de : book.tagline_en;
@@ -25,7 +30,7 @@ const coverBild = responsive(cover);
 const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recipeCount} recipes`;
 ---
 
-<aside class="book-promo" aria-label={t('book.eyebrow')}>
+<aside class="book-promo" aria-label={eyebrow}>
   <span class="bp-hairline" aria-hidden="true"></span>
   <a href={landingUrl} class="bp-cover" tabindex="-1" aria-hidden="true">
     {coverBild
@@ -33,7 +38,7 @@ const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recip
       : <img src={cover} alt={title} width="800" height="1200" loading="lazy" decoding="async" />}
   </a>
   <div class="bp-body">
-    <p class="bp-eyebrow">{t('book.eyebrow')}</p>
+    <p class="bp-eyebrow">{eyebrow}</p>
     <p class="bp-title">{title}</p>
     <p class="bp-tagline">{tagline}</p>
     <span class="bp-badge">

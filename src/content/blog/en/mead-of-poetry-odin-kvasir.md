@@ -10,6 +10,7 @@ readingTime: 9
 translationKey: "bragi-skaldenmet-poesie"
 artistKey: "eldruna"
 trackTitle: "Voor Odin (ft. Domsgard)"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---

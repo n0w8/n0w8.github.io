@@ -10,6 +10,7 @@ readingTime: 10
 translationKey: "idun-aepfel-der-jugend"
 artistKey: "domsgard"
 trackTitle: "Loki - The Mischief God Awakens"
+kochbuch: true
 author: "The Nordweg Editorial Team"
 draft: false
 ---
