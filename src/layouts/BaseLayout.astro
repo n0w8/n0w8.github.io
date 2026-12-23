@@ -19,6 +19,13 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Atmosphere from '../components/Atmosphere.astro';
 import { getLangFromUrl } from '../i18n/utils';
+import book from '../../content/book.json';
+
+// Kindle-ASINs fuer den Amazon-Klickzaehler (alles andere mit amazon. gilt als Taschenbuch)
+const kindleAsins = [book.kindleUrlDe, book.kindleUrlEn]
+  .filter(Boolean)
+  .map((u) => (String(u).match(/\/dp\/([A-Z0-9]{10})/) || [])[1])
+  .filter(Boolean);
 import type { Lang } from '../i18n/ui';
 
 interface Props {
@@ -200,6 +207,34 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
             new Image().src = u + '?s=blog&p=' + encodeURIComponent(d.p) + '&r=' + encodeURIComponent(d.r);
           }
         } catch (e) {}
+      })();
+    </script>
+    <!-- Amazon-Klickzaehler (seit 23.12.2026): zaehlt Klicks auf Amazon-Knoepfe ueber denselben
+         cookie-freien Zaehler. Erfasst nur Seite, Sprache und Ausgabe, nichts Personenbezogenes.
+         Daten: Kennung "blogkauf", Pfad = Seite, utm_source = taschenbuch/kindle, utm_campaign = de/en. -->
+    <script is:inline define:vars={{ kindleAsins }}>
+      (function () {
+        var u = 'https://www.nordwaldrecords.com/a/track.php';
+        function zaehle(e) {
+          try {
+            if (e.type === 'auxclick' && e.button !== 1) return;
+            var a = e.target && e.target.closest && e.target.closest('a[href*="amazon."]');
+            if (!a) return;
+            if (!/nordwaldrecords\.com$/.test(location.hostname) && !window.__nwKaufTest) return;
+            var href = a.getAttribute('href') || '';
+            var ausgabe = kindleAsins.some(function (k) { return href.indexOf(k) !== -1; }) ? 'kindle' : 'taschenbuch';
+            var sprache = /^\/en(\/|$)/.test(location.pathname) ? 'en' : 'de';
+            var d = { s: 'blogkauf', p: location.pathname + '?utm_source=' + ausgabe + '&utm_campaign=' + sprache, r: '' };
+            if (window.__nwKaufTest) { (window.__nwKaufLog = window.__nwKaufLog || []).push(d); return; }
+            if (navigator.sendBeacon) {
+              navigator.sendBeacon(u, new Blob([JSON.stringify(d)], { type: 'text/plain' }));
+            } else {
+              new Image().src = u + '?s=blogkauf&p=' + encodeURIComponent(d.p);
+            }
+          } catch (err) {}
+        }
+        document.addEventListener('click', zaehle, true);
+        document.addEventListener('auxclick', zaehle, true);
       })();
     </script>
   </head>
