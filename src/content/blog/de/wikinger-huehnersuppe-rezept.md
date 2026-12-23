@@ -1,7 +1,7 @@
 ---
 title: "Wikinger-Hühnersuppe: Rezept mit Gerste und Dill"
 description: "Wikinger-Hühnersuppe mit Gerste, Pastinake und viel Dill: ein Topf, 20 Minuten Arbeit, 1 Stunde 35 Minuten gesamt. Mit Kerntemperatur und Geschichte."
-pubDate: 2026-12-22
+pubDate: 2026-12-23
 category: "Rezepte"
 tags: ["Wikinger Rezept", "Suppe", "Gerste", "Huhn", "Wikinger-Küche"]
 heroImage: "/images/viking-chicken-soup.jpg"
@@ -149,7 +149,7 @@ Eine alte Henne, eine Faust voll Gerste, dazu das, was der Wurzelkeller im Jänn
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-23",
   "prepTime": "PT20M",
   "cookTime": "PT1H15M",
   "totalTime": "PT1H35M",

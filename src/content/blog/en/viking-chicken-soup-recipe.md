@@ -1,7 +1,7 @@
 ---
 title: "Viking Chicken Soup Recipe with Barley and Dill"
 description: "Viking chicken soup with barley, parsnip and plenty of dill: one pot, 20 minutes of work, 1 hour 35 minutes in total. With safe temperatures and history."
-pubDate: 2026-12-22
+pubDate: 2026-12-23
 category: "Rezepte"
 tags: ["Viking Recipe", "Soup", "Barley", "Chicken", "Viking Kitchen"]
 heroImage: "/images/viking-chicken-soup.jpg"
@@ -149,7 +149,7 @@ An old hen, a fistful of barley, whatever the root cellar still has in January. 
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-23",
   "prepTime": "PT20M",
   "cookTime": "PT1H15M",
   "totalTime": "PT1H35M",
