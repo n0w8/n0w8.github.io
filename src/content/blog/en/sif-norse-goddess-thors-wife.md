@@ -1,7 +1,7 @@
 ---
 title: "Sif, Norse Goddess: Thor's Wife and Her Golden Hair"
 description: "Sif, the Norse goddess with golden hair: why Loki cut it off, who her children are and what the Eddas really say about Thor's wife. Includes a source table."
-pubDate: 2026-01-01
+pubDate: 2026-12-23
 category: "Mythologie"
 tags: ["Sif", "Norse Gods", "Norse Mythology", "Thor", "Loki", "Poetic Edda"]
 heroImage: "/images/library/mythologie/asgard.jpg"

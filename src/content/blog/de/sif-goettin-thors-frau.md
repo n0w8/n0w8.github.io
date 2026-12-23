@@ -1,7 +1,7 @@
 ---
 title: "Sif: Thors Frau, goldenes Haar und was die Quellen wissen"
 description: "Sif, die Göttin mit dem goldenen Haar: Warum Loki es abschnitt, wer ihre Kinder sind und was die Edda wirklich über Thors Frau sagt. Mit Quellentabelle."
-pubDate: 2026-01-01
+pubDate: 2026-12-23
 category: "Mythologie"
 tags: ["Sif", "Nordische Götter", "Nordische Mythologie", "Thor", "Loki", "Edda"]
 heroImage: "/images/library/mythologie/asgard.jpg"
