@@ -1,7 +1,7 @@
 ---
 title: "Non-Alcoholic Mead Recipe: Honey Drink in 20 Minutes"
 description: "Non-alcoholic mead without yeast: honey, apple juice, juniper and a splash of cider vinegar. Ready in 20 minutes, served hot or cold, ideal for Dry January."
-pubDate: 2026-12-22
+pubDate: 2026-12-24
 category: "Rezepte"
 tags: ["Viking Recipe", "Drinks", "Honey", "Mead", "Juniper"]
 heroImage: "/images/nonalcoholic-mead.jpg"
@@ -146,7 +146,7 @@ A cup of warm honey water will not make anyone a skald. But it is golden, it sme
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-24",
   "prepTime": "PT10M",
   "cookTime": "PT10M",
   "totalTime": "PT20M",

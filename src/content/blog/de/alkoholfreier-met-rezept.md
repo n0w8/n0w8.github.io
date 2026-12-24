@@ -1,7 +1,7 @@
 ---
 title: "Alkoholfreier Met: Rezept ohne Hefe in 20 Minuten"
 description: "Alkoholfreier Met ohne Hefe: Honig, Apfelsaft, Wacholder und ein Schuss Apfelessig. In 20 Minuten fertig, heiß oder kalt, ideal für den Dry January."
-pubDate: 2026-12-22
+pubDate: 2026-12-24
 category: "Rezepte"
 tags: ["Wikinger Rezept", "Getränke", "Honig", "Met", "Wacholder"]
 heroImage: "/images/nonalcoholic-mead.jpg"
@@ -146,7 +146,7 @@ Ein Becher warmes Honigwasser macht niemanden zum Skalden. Aber er ist goldgelb,
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-24",
   "prepTime": "PT10M",
   "cookTime": "PT10M",
   "totalTime": "PT20M",
