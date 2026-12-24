@@ -1,7 +1,7 @@
 ---
 title: "Aegir and Ran: The Sea Gods and Their Golden Net"
 description: "Aegir brews the gods' ale and Ran drags the drowned out of the sea with a net: what the Eddas really say about the Norse sea gods Aegir and Ran, with a source table."
-pubDate: 2026-01-01
+pubDate: 2026-12-24
 category: "Mythologie"
 tags: ["Aegir", "Ran", "Norse Mythology", "Norse Gods", "Seafaring", "Edda"]
 heroImage: "/images/library/geschichte/fjord-vista.jpg"

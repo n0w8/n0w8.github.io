@@ -1,7 +1,7 @@
 ---
 title: "Ägir und Rán: Die Meeresgötter und ihr Goldnetz"
 description: "Ägir braut das Bier der Götter, Rán fischt Ertrunkene mit einem Netz: Was die Edda über die nordischen Meeresgötter Ägir und Rán wirklich sagt, mit Quellenübersicht."
-pubDate: 2026-01-01
+pubDate: 2026-12-24
 category: "Mythologie"
 tags: ["Ägir", "Rán", "Nordische Mythologie", "Nordische Götter", "Seefahrt", "Edda"]
 heroImage: "/images/library/geschichte/fjord-vista.jpg"
