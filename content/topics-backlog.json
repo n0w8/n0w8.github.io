@@ -2643,13 +2643,16 @@
     },
     {
       "translationKey": "viking-sail-wool-making",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "domsgard",
       "keyword_de": "wikinger segel herstellen",
       "keyword_en": "viking sail making",
       "title_de": "Wikinger-Segel: Wie aus Wolle ein Schiffssegel wurde",
-      "title_en": "Viking Sails: How Wool Became a Ship Sail"
+      "title_en": "Viking Sails: How Wool Became a Ship Sail",
+      "queuedDate": "2026-12-24",
+      "slug_de": "wikinger-segel-wolle-herstellung",
+      "slug_en": "viking-sail-wool-making"
     },
     {
       "translationKey": "viking-beds-sleeping",
