@@ -2705,13 +2705,16 @@
     },
     {
       "translationKey": "schlacht-von-nesjar-1016",
-      "status": "todo",
+      "status": "done",
       "category": "Schlachten",
       "artistKey": "domsgard",
       "keyword_de": "schlacht von nesjar 1016",
       "keyword_en": "battle of nesjar 1016",
       "title_de": "Die Schlacht von Nesjar 1016: Olaf gegen Svein Jarl",
-      "title_en": "The Battle of Nesjar 1016: Olaf Haraldsson vs Svein Jarl"
+      "title_en": "The Battle of Nesjar 1016: Olaf Haraldsson vs Svein Jarl",
+      "queuedDate": "2026-12-24",
+      "slug_de": "schlacht-von-nesjar-1016",
+      "slug_en": "battle-of-nesjar-1016"
     },
     {
       "translationKey": "wikinger-gefeilte-zaehne",
