@@ -14,11 +14,11 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-In den norwegischen Landschaftsrechten des Mittelalters konnte ein Bauer sein Erbland nicht einfach an den Meistbietenden verkaufen, denn die Verwandten hatten ein Recht, es zurückzukaufen. Das **Wikinger Erbrecht** ruhte auf einem Begriff, der bis heute im Norden lebt: **Odal**, das über Generationen gehaltene Familienland. Wer verstehen will, warum Wikinger Höfe verteidigten, Fehden führten oder nach Island auswanderten, kommt an diesem Begriff nicht vorbei. Dieser Artikel zeigt, was wir über Odal sicher wissen, was spätere Texte hineinlesen und wo die Quellen schweigen.
+In den norwegischen Landschaftsrechten des Mittelalters konnte ein Bauer sein Erbland nicht einfach an den Meistbietenden verkaufen, denn die Verwandten hatten ein Recht, es zurückzukaufen. Dieses über Generationen gehaltene Familienland hieß **Odal**, und in Norwegen gibt es das Recht daran bis heute. Beim **Wikinger Erbrecht** selbst ist die Lage schwieriger: Die Gesetze wurden erst nach der Wikingerzeit aufgeschrieben. Einige Runensteine aus dem 11. Jahrhundert zeigen aber, dass Odal und Erbfolge schon damals festgehalten wurden, in Stein.
 
 ## Was bedeutet Odal überhaupt?
 
-Das altnordische Wort *óðal* (norwegisch *odel*) bezeichnet ererbtes Land im Besitz einer Familie. Die Wurzel ist alt: Sie taucht auch im Namen der Rune ᛟ auf, die im [älteren Futhark](/blog/runen-das-aeltere-futhark/) für Erbbesitz und Heimat steht (urnordisch rekonstruiert als *ōþalan*). Dass ein Schriftzeichen nach dem Familienland benannt wurde, zeigt, wie zentral dieser Gedanke war.
+Das altnordische Wort *óðal* (norwegisch *odel*) bezeichnet ererbtes Land im Besitz einer Familie. Verwandt ist der Name der Rune ᛟ aus dem [älteren Futhark](/blog/runen-das-aeltere-futhark/). Überliefert ist er nur altenglisch, als *ēþel*, "Erbbesitz, Heimat". Die ältere Form *\*ōþala* oder *\*ōþila* ist aus den verwandten Sprachen erschlossen.
 
 Wichtig ist die Abgrenzung: Odal war nicht einfach „Privateigentum" im modernen Sinn. Das Land gehörte der Linie, nicht allein dem Mann, der es gerade bewirtschaftete. Der Inhaber war eher Verwalter eines Erbes, das er mehren und unversehrt weitergeben sollte. Daneben gab es Land, das man gekauft, gepachtet oder als Gabe erhalten hatte. Dieses Land war freier handelbar, hatte aber nicht denselben Rang.
 
@@ -26,76 +26,87 @@ Hinter dem Begriff steht eine nüchterne Rechnung. Ein Hof war ein Betrieb, der 
 
 ## Quellenlage: Was wir wirklich wissen
 
-Zuerst eine unbequeme Wahrheit: Aus der eigentlichen Wikingerzeit (grob 800 bis 1050) ist kein einziges geschriebenes Erbgesetz erhalten. Die Quellen sind jünger.
+Aus der eigentlichen Wikingerzeit (grob 800 bis 1050) ist kein geschriebenes Erbgesetz erhalten. Die Gesetzestexte sind jünger.
 
-- **Die norwegischen Landschaftsrechte** wie das Gulathingsrecht und das Frostathingsrecht wurden im 12. und 13. Jahrhundert aufgezeichnet. Sie geben ältere Gewohnheiten wieder, aber in christlich-mittelalterlicher Form.
-- **Die isländische Grágás** ist eine Rechtssammlung des Freistaats, die in Handschriften des 13. Jahrhunderts überliefert ist. Sie beschreibt Erbregeln und Verwandtschaftsgrade sehr detailliert.
-- **Die Sagas**, etwa die Njáls saga oder die Egils saga, entstanden ebenfalls erst im 13. Jahrhundert und erzählen von Landstreit, Erbschaft und Rache. Sie sind literarisch gestaltet, geben aber das Rechtsempfinden der Zeit gut wieder.
-- **Runensteine** nennen manchmal Erben ausdrücklich. Auf schwedischen Steinen heißt es häufig, ein Sohn oder Bruder habe den Stein für den Verstorbenen errichtet, und gelegentlich wird der Erbe als solcher benannt.
+- **Die norwegischen Landschaftsrechte:** Das Gulathingsrecht wurde vermutlich zwischen dem späten 11. und der Mitte des 12. Jahrhunderts aufgezeichnet. Die einzige vollständige Handschrift stammt aus der Mitte des 13. Jahrhunderts, und gerade der Abschnitt über das Odal wurde wohl noch nach 1200 überarbeitet. Das Frostathingsrecht wurde im 13. Jahrhundert zusammengestellt.
+- **Die isländische Grágás** geht auf einen Beschluss des Althings von 1117 zurück, die Gesetze aufzuschreiben. Die beiden Haupthandschriften entstanden um 1260 und um 1280 und widersprechen einander stellenweise.
+- **Die Sagas**, etwa die Njáls saga oder die Egils saga, entstanden ebenfalls erst im 13. Jahrhundert und erzählen von Landstreit, Erbschaft und Rache. Sie sind literarisch gestaltet und zeigen eher das Rechtsempfinden ihrer eigenen Zeit.
+- **Runensteine** sind die zeitnächsten Zeugnisse, aber knapp. Zwei schwedische sind für das Erbrecht besonders wertvoll.
 
-Wer also über Wikinger Erbrecht schreibt, rekonstruiert aus späteren Texten. Das ist legitim, muss aber gesagt werden. Wo dieser Artikel Einzelheiten nennt, stützen sie sich auf diese Rechtssammlungen und Sagas, nicht auf wikingerzeitliche Urkunden.
+### Zwei Runensteine, die vom Erben erzählen
+
+In Nora in Danderyd bei Stockholm (U 130) ließ ein Björn für seinen verratenen Bruder Óleifr eine Inschrift in den Fels hauen. Sie erklärt einen Hof in Älgesta zum Odal und Familienerbe der Söhne Finnviðs. Das Wort steht dort wirklich, in Runen als *uþal*. Der Runenmeister, dem die Inschrift zugeschrieben wird, arbeitete in der ersten Hälfte des 11. Jahrhunderts.
+
+Der Stein von Hillersjö (U 29), ebenfalls aus dem 11. Jahrhundert, schildert eine ganze Erbkette. Inga erbte den Hof Snottsta, nachdem ihr Mann Ragnfast und der gemeinsame Sohn gestorben waren. Als auch sie ohne lebende Kinder starb, erbte ihre Mutter Gerlög. Besitz konnte also von der Tochter zurück an die Mutter gehen, was zu den Regeln passt, die das Upplandsrecht 1296 festhielt.
 
 ## Wer erbte? Die Linie der Verwandten
 
-Das Erbrecht der norwegischen und isländischen Rechte war **verwandtschaftsbasiert**. Erbberechtigt waren zunächst die direkten Nachkommen. Kinder erbten, Söhne in der Regel vor Töchtern, wobei Töchter nicht rechtlos waren. Gab es keine Kinder, fiel das Erbe an Geschwister, dann an weitere Verwandte. Die Grágás kennt dafür ein abgestuftes System von Erbklassen, das sich nach der Nähe der Verwandtschaft richtet.
+Das Erbrecht der norwegischen und isländischen Rechte war **verwandtschaftsbasiert**. Es zählte die Nähe zum Verstorbenen. In Island galt nach dem Rechtshistoriker William Ian Miller: Bei gleichem Verwandtschaftsgrad kamen Männer vor Frauen. Ein Sohn ging also der Tochter vor.
 
-Wie viel Frauen erben konnten, hing vom Rechtsraum und vom Zeitpunkt ab. In der Grágás konnten Frauen Besitz erben und halten, und Witwen verfügten über eigenes Gut. Das passt zum Bild, das der Beitrag über die [Rolle der Frauen im Wikinger-Alltag](/blog/wikinger-frauen-rolle-alltag/) zeichnet. Dass Odal-Land dagegen bevorzugt in der männlichen Linie weitergegeben wurde, ist für die norwegischen Rechte plausibel, im Detail aber nach Landschaft verschieden.
+Rechtlos waren Töchter damit nicht. In Teilen Norwegens konnte eine Frau um 1100 alles erben, wenn sie keine Brüder hatte. Das Landrecht König Magnus Lagabøtes von 1274 gab Töchtern dann auch neben Brüdern ein Erbe, allerdings nur halb so viel. Beim Odal waren die älteren Landschaftsrechte strenger: Sie sprachen das Odalsrecht nur männlichen Erben zu. Erst 1274 wurden auch Töchter, Enkelinnen über den Sohn, Schwestern des Vaters und Nichten über den Bruder ausdrücklich genannt. Mehr zu ihrer Stellung steht im Beitrag über die [Rolle der Frauen im Wikinger-Alltag](/blog/wikinger-frauen-rolle-alltag/).
 
-Ein Grundsatz verband alle Rechte: **Uneheliche Kinder und Kinder von Unfreien** standen beim Erbe schlechter da als eheliche Nachkommen. Wer Näheres über die gesellschaftlichen Stufen wissen will, findet es im Artikel zu [Thralls und Unfreien](/blog/wikinger-sklaven-thralls/).
+Eine Besonderheit betraf Freigelassene in Island. Starb ein Freigelassener kinderlos, erbte derjenige, der ihn freigelassen hatte. Wie Unfreie lebten und freikamen, erklärt der Artikel zu [Thralls und Unfreien](/blog/wikinger-sklaven-thralls/).
 
 ## Das Rückkaufsrecht: Land bleibt in der Familie
 
-Das auffälligste Element des Odal-Rechts ist das **Rückkaufsrecht der Verwandten**. Verkaufte jemand Erbland, konnten nahe Verwandte unter bestimmten Bedingungen verlangen, es gegen Rückzahlung des Kaufpreises zurückzubekommen. Das Gulathingsrecht regelt diese Möglichkeit ausführlich, einschließlich der Frage, wer den Anspruch zuerst hat. Auf Fristen und Einzelregeln gehe ich bewusst nicht ein, denn sie variieren je nach Rechtsfassung und sind in der Forschung diskutiert.
+Das auffälligste Element des Odal-Rechts ist das **Rückkaufsrecht der Verwandten**. Verkaufte jemand Erbland, konnten nahe Verwandte unter bestimmten Bedingungen verlangen, es gegen Rückzahlung des Kaufpreises zurückzubekommen. Das Gulathingsrecht widmet dem Odal einen eigenen Abschnitt.
 
-Der Sinn ist klar. Das Recht sollte verhindern, dass Familienland durch Not, Schulden oder Leichtsinn für immer aus der Linie verschwindet. Es machte den Verkauf von Odal-Land schwierig, und das ist beabsichtigt.
+**Ab wann war Land Odal?** Nach dem Historiker Arnfinn Kjelland verlangte das Gulathingsrecht sechs Generationen im Besitz derselben Familie. Das Landrecht von 1274 senkte die Hürde auf 60 Jahre oder vier Generationen in Folge.
+
+**Wie lief ein Verkauf ab?** Nach dem Landrecht musste der Verkauf auf dem Thing angekündigt werden, damit die nächstberechtigten Verwandten zuerst zugreifen konnten. Wer gerade kein Geld hatte, konnte seinen Anspruch immer wieder verlängern lassen, insgesamt bis zu 60 Jahre.
+
+So sollte Familienland nicht durch Not, Schulden oder Leichtsinn für immer aus der Linie verschwinden.
 
 | Landart | Verfügbarkeit | Bedeutung |
 |---|---|---|
 | Odal (Erbland) | Verkauf nur mit Rücksicht auf Verwandte, Rückkaufsrecht | Sicherheit der Familie, sozialer Rang |
 | Gekauftes Land | freier handelbar | wirtschaftliche Erweiterung |
 | Gepachtetes Land | Nutzungsrecht, kein Eigentum | Lebensgrundlage ohne Erbland |
-| Neu erschlossenes Land (Landnahme) | Anspruch durch Besiedlung | Grundlage neuer Odal-Linien |
 
 ## Odal und Ansehen: Warum Land mehr war als Besitz
 
-Land war in dieser Gesellschaft ein **Statusbeweis**. Wer Odal besaß, war ein freier Mann mit Stimme auf dem [Thing](/blog/thing-versammlung-wikinger-recht/) und gehörte zu den Menschen, deren Wort zählte. Wer sein Land verlor, rutschte sozial ab, auch wenn er weiter arbeitete und kämpfte. Die Sagas kennen viele Gestalten, die ihr Land wegen Schulden, Fehden oder Verbannung verlassen müssen und damit ihren Platz im Gefüge einbüßen.
+Land war in dieser Gesellschaft ein **Statusbeweis**. Auf dem [Thing](/blog/thing-versammlung-wikinger-recht/) trafen sich die freien Männer, und wer Odal besaß, hatte unter ihnen einen besseren Stand als ein Pächter. Wer sein Land verlor, rutschte sozial ab. Die Sagas kennen viele Gestalten, die ihr Land wegen Schulden, Fehden oder Verbannung verlassen müssen und damit ihren Platz im Gefüge einbüßen.
 
-Hier liegt ein Grund, warum Streit um Land in den Sagas so oft in Gewalt endet. Ein Konflikt um Weiderechte, Grenzen oder eine verweigerte Erbschaft war selten eine Geldfrage. Es ging um Ehre, um den Platz der Familie. Die Familie gilt in den Quellen als Rechtsgemeinschaft: Wer einen Verwandten tötete oder beleidigte, traf die ganze Sippe, und die Sippe verteidigte ihn.
-
-> Redaktionell gesagt: Wenn man sich fragt, warum Wikinger so schnell zum Schwert griffen, lohnt der Blick in die Grundbesitzverhältnisse. Wer sein Land nicht verkaufen konnte, ohne die Verwandten zu fragen, musste es im Ernstfall verteidigen. Das erklärt manche Fehde besser als der Hang zur Gewalt.
+Hier liegt ein Grund, warum Streit um Land in den Sagas so oft in Gewalt endet. Ein Konflikt um Weiderechte, Grenzen oder eine verweigerte Erbschaft war selten eine reine Geldfrage. Es ging um den Platz der Familie. Wer einen Verwandten tötete oder beleidigte, traf die ganze Sippe. Unserer Ansicht nach erklärt das manche Sagafehde besser als ein angeblicher Hang zur Gewalt.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/3XA6Lyp8dag" title="Eldruna - Grim - Epic Viking Folk Song" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
 ## Harald Schönhaar und das Odal: Mythos oder Fakt?
 
-Eine berühmte Erzählung stammt von Snorri Sturluson. In der Heimskringla, entstanden im frühen 13. Jahrhundert, berichtet er, König Harald Schönhaar habe bei der Einigung Norwegens alles Odal-Land für sich beansprucht. Bauern seien zu Pächtern des Königs geworden und hätten Abgaben zahlen müssen. Später habe Håkon der Gute den Bauern das Odal zurückgegeben.
+Eine berühmte Erzählung stammt von Snorri Sturluson. In der Heimskringla, entstanden im frühen 13. Jahrhundert, berichtet er, König Harald Schönhaar habe bei der Einigung Norwegens alles Odal-Land für sich beansprucht. Große wie kleine Bauern hätten ihm für ihren Besitz Abgaben zahlen müssen. Sein Sohn Håkon der Gute habe den Bauern später versprochen, ihnen das Odal zurückzugeben, und sei auch deshalb zum König gewählt worden.
 
-Ist das historisch? Hier ist Vorsicht angebracht. Snorri schrieb rund drei Jahrhunderte nach den Ereignissen, und sein Bild des tyrannischen Königs diente auch der Erklärung, warum sich viele Norweger nach Island absetzten. Die Forschung sieht darin eher eine literarische Deutung als einen belegten Verwaltungsakt. Der Kern, dass Königsmacht und Bauernrecht aneinandergerieten, ist plausibel. Die Einzelheiten, etwa ein flächendeckender Einzug allen Landes, sind es nicht.
+Ist das historisch? Snorri schrieb rund drei Jahrhunderte nach den Ereignissen, und sein Bild des tyrannischen Königs erklärte zugleich, warum so viele Norweger nach Island gingen. Der Historiker Jesse Byock fasst den Stand so zusammen: Die meisten Fachleute halten Haralds Tyrannei in den Sagas für übertrieben, und seine Odal-Politik gehört zu den umstrittensten Fragen der norwegischen Mittelalterforschung. Dass Königsmacht und Bauernrecht aneinandergerieten, ist plausibel. Ein flächendeckender Einzug allen Landes ist nicht belegt.
 
 | Aussage | Quelle | Einschätzung |
 |---|---|---|
-| Harald beanspruchte alles Odal | Heimskringla (13. Jh.) | spätere Deutung, nicht belegt |
-| Håkon gab das Odal zurück | Heimskringla | literarisch, historisch unsicher |
-| Spannung zwischen König und Bauern | Sagas, Rechtstexte | gut plausibel |
-| Landnahme Islands wegen Königsmacht | Íslendingabók, Landnámabók | Teilmotiv, nicht alleiniger Grund |
+| Harald beanspruchte alles Odal | Heimskringla (13. Jh.) | spätere Deutung, stark umstritten |
+| Håkon versprach das Odal zurück | Heimskringla (13. Jh.) | historisch unsicher |
+| Spannung zwischen König und Bauern | Heimskringla, Sagas | plausibel |
+| Auswanderung nach Island wegen Harald | Heimskringla, isländische Sagas | mögliches Teilmotiv, nicht alleiniger Grund |
 
 ## Island: Land ohne Vorbesitzer
 
-Für Island gelten andere Regeln, weil die Insel ab etwa 870 praktisch unbesiedelt war. Die **Landnámabók**, das „Buch der Landnahme", verzeichnet über Hunderte von Siedlern die Gebiete, die sie in Besitz nahmen. Ein gängiges Motiv ist die Landnahme mit Feuer oder Rindern: Wer Land beanspruchen wollte, umschritt es zeremoniell. Die Landnámabók berichtet etwa, eine Frau habe so viel Land bekommen, wie sie an einem Tag mit einer zweijährigen Färse umgehen konnte. Ob solche Szenen wörtlich zu nehmen sind, ist offen, sie zeigen aber das Prinzip: Anspruch entstand durch Besiedlung und Anerkennung durch die Nachbarn.
+In Island war die Ausgangslage anders, denn bis etwa 870 war die Insel fast menschenleer. Uraltes Familienland konnte es dort nicht geben. Die [Landnámabók](/blog/landnamabok-besiedlung-islands/), das "Buch der Landnahme", verzeichnet, wer sich wo niederließ, und überliefert auch Regeln dafür. Ein Mann sollte demnach nicht mehr Land nehmen, als er mit seiner Mannschaft an einem Tag mit Feuer umschreiten konnte: Das erste Feuer brannte, wenn die Sonne im Osten stand, das letzte, wenn sie im Westen stand. Eine Frau durfte so viel nehmen, wie sie an einem Frühlingstag von Sonnenaufgang bis Sonnenuntergang umrunden konnte, eine zweijährige, gut genährte Färse am Strick. Ob das je so geschah, ist offen.
 
-Aus dieser Landnahme entstanden die ersten isländischen Odal-Linien. Das Land wurde in der Familie vererbt, und die Grágás regelt Erbschaft, Schulden und Landverkauf. Spannend ist, dass der Freistaat ohne König auskam. Rechtsfragen gingen an das Thing, und das Odal-Land bildete das Rückgrat der Gesellschaft. Eine ausführlichere Darstellung des Rechtssystems bietet der Artikel zum [Thing](/blog/thing-versammlung-wikinger-recht/).
+Das norwegische Odalsrecht mit seinen Generationenfristen sollte man deshalb nicht einfach auf Island übertragen. Erbfolge und Besitz regelte dort die Grágás, bis Island 1262 bis 1264 unter die norwegische Krone kam und in den Jahren danach neue, am norwegischen Recht orientierte Gesetze erhielt.
 
 ## Wer ohne Land blieb
 
-Nicht jeder besaß Odal. Jüngere Söhne gingen häufig leer aus, weil ein Hof nicht beliebig teilbar war. Sie hatten mehrere Wege: Sie konnten als Knecht arbeiten, sich einer Gefolgschaft anschließen, Handel treiben, auf Fahrt gehen oder neues Land erschließen. Die Forschung diskutiert seit Langem, ob dieser Druck zur Expansion der Wikingerzeit beitrug. Land war knapp, besonders im bergigen Westnorwegen, und die Nachgeborenen suchten ihr Glück in der Ferne. Belegen lässt sich das nur indirekt, plausibel ist es aber.
+Nicht jeder besaß Odal, und nicht jeder Hof ließ sich unter allen Erben aufteilen. Wer leer ausging, konnte pachten, auf einem fremden Hof arbeiten, sich einer Gefolgschaft anschließen, Handel treiben oder anderswo neues Land suchen. Pacht war unsicher: Nach dem Gulathingsrecht lief sie nur ein Jahr, nach dem jüngeren Frostathingsrecht drei.
 
-So gesehen ist Odal nicht nur eine Rechtsfigur, sondern ein Erklärungsansatz für Auswanderung, Plünderung und Siedlung. Wer kein Erbland bekam, musste es sich schaffen, und das gelang auf den Britischen Inseln, in Island und Grönland. Das Odal der einen Generation war oft das Ergebnis der Landnahme der vorherigen.
+Oft liest man, landlose jüngere Söhne hätten die Wikingerzüge ausgelöst. Als alleinige Erklärung trägt das nicht. Für die Besiedlung Islands wird knappes Ackerland zwar als ein Grund diskutiert, daneben aber auch freies Land in recht mildem Klima, Handelsgüter wie Walrosselfenbein und Haralds Steuern. Ein echter Bevölkerungsdruck ist schwach belegt.
 
 ## Was bleibt vom Odal?
 
-Das Odalsrecht hat überlebt. In Norwegen gibt es bis heute das **Odelsrecht** (Odelsloven), das Familien unter bestimmten Bedingungen das Vorrecht auf den Erwerb landwirtschaftlicher Betriebe einräumt. Es wurde mehrfach reformiert und ist politisch umstritten, geht aber auf die mittelalterlichen Rechte zurück. Ein Gedanke aus dem Wikingerzeitalter wirkt hier bis ins 21. Jahrhundert fort.
+In Norwegen gibt es bis heute das **Odelsrecht** (*odelsrett*). Paragraf 117 der Verfassung verbietet, es abzuschaffen, die Einzelheiten regelt das Odelsgesetz von 1974:
 
-Wer das Odal-Prinzip auf den heutigen Alltag überträgt, muss vorsichtig sein. Der Begriff wurde im 20. Jahrhundert ideologisch missbraucht, etwa mit der „Odal-Rune" in extremistischen Kreisen. Das historische Odal ist ein nüchterner Rechts- und Wirtschaftsbegriff, kein Blutmythos. Wer die Rune ᛟ im historischen Zusammenhang einordnen will, liest besser im Beitrag zum [älteren Futhark](/blog/runen-das-aeltere-futhark/).
+- Es gilt nur für größere Höfe: mehr als 35 Dekar (3,5 Hektar) Acker- und Kulturland oder mehr als 500 Dekar (50 Hektar) produktiver Wald.
+- Odel entsteht, wenn der Hof 20 Jahre lang voll im Eigentum derselben Person war. Besitzzeiten in der Familie können zusammengerechnet werden.
+- Wird an Außenstehende verkauft, können Berechtigte den Hof innerhalb von sechs Monaten nach Eintragung des neuen Eigentümers einlösen. Den Preis bestimmt eine Schätzung.
+- Wer einlöst, muss binnen eines Jahres einziehen und fünf Jahre dort wohnen.
+- Frauen und Männer sind gleichgestellt, das ältere Geschwister geht vor. Seit 2014 gehören Nichten und Neffen nicht mehr zum Kreis der Berechtigten.
+
+Die Rune ᛟ wurde dagegen im 20. Jahrhundert missbraucht. Die SS verwendete sie als Zeichen für Blutsbande, und rechtsextreme Gruppen nutzen sie bis heute. In vormodernen Quellen ist diese Bedeutung nirgends belegt. Das historische Odal ist ein Rechtsbegriff, kein Blutmythos.
 
 ## Häufige Fragen
 
@@ -103,24 +114,20 @@ Wer das Odal-Prinzip auf den heutigen Alltag überträgt, muss vorsichtig sein. 
 
 Odal bezeichnet Erbland, das über Generationen im Besitz einer Familie blieb. Es unterlag besonderen Regeln, vor allem einem Rückkaufsrecht der Verwandten.
 
-### Durften Frauen im Wikingerreich erben?
+### Durften Frauen in der Wikingerzeit erben?
 
-Ja, in vielen Fällen. Die isländische Grágás kennt Erbrechte für Frauen und Besitz von Witwen. Beim Odal-Land waren die Regeln regional verschieden und bevorzugten oft die männliche Linie.
+Ja. Der Runenstein von Hillersjö nennt zwei Frauen, die im 11. Jahrhundert erbten. In den späteren Gesetzen standen Frauen aber hinter gleich nahen männlichen Verwandten zurück, und das Odalsrecht gaben die älteren norwegischen Rechte nur Männern.
 
 ### Gibt es wikingerzeitliche Erbgesetze?
 
-Nein, schriftliche Gesetze sind erst aus dem 12. und 13. Jahrhundert erhalten. Sie spiegeln ältere Gewohnheiten, sind aber keine Urkunden der Wikingerzeit.
+Nein. Die erhaltenen Handschriften stammen aus der Zeit nach der Wikingerzeit, die ältesten aus dem 12. Jahrhundert. Sie können ältere Gewohnheiten bewahren, im Einzelnen lässt sich das selten beweisen.
 
 ### Hat Harald Schönhaar das Odal wirklich eingezogen?
 
-Das berichtet Snorri im 13. Jahrhundert. Historisch ist es nicht belegt und gilt in der Forschung als literarische Deutung.
+Das berichtet Snorri im 13. Jahrhundert. Ein zeitgenössischer Beleg fehlt, und viele Fachleute halten die Darstellung für übertrieben.
 
 ### Gilt das Odelsrecht heute noch?
 
-In Norwegen besteht ein Odelsrecht fort, mit modernen Regeln. Es ist mit dem mittelalterlichen Recht verwandt, aber nicht identisch.
+Ja, in Norwegen. Es ist durch die Verfassung geschützt und im Odelsgesetz von 1974 geregelt. Die heutigen Bedingungen unterscheiden sich aber deutlich von den mittelalterlichen.
 
-## Fazit
-
-Das Wikinger Erbrecht war ein System, das Land, Familie und Ehre zusammenband. Odal sicherte den Hof über Generationen, begrenzte den Verkauf und machte den Landbesitz zum Prüfstein für Ansehen. Was wir darüber wissen, stammt aus späteren Rechtstexten und Sagas und ist mit der gebotenen Vorsicht zu lesen. Wer Wikinger verstehen will, sollte daher nicht nur auf Schiffe und Schwerter schauen, sondern auf den Hof, der die Familie ernährte.
-
-*Quellen: Landnámabók, Íslendingabók, Grágás, Gulathingsrecht, Snorri Sturluson (Heimskringla), Runeninschriften des Älteren Futhark. Bild: Bibliotheksbild der Nordweg-Redaktion.*
+*Quellen: [Store norske leksikon zum Odelsrett](https://snl.no/odelsrett) und zum [Gulathingsrecht](https://snl.no/Gulatingsloven); [Universität Bergen zum Odal im Landrecht von 1274](https://landslovjubileet.uib.no/en/odelsbolken/introduksjon); Jesse Byock, Viking Age Iceland ([Auszug zu Harald und dem Odal](https://oldnorse.org/2022/04/08/viking-age-iceland-2/)); William Ian Miller, Bloodtaking and Peacemaking; Snorri Sturluson, Heimskringla; Landnámabók; Runeninschriften U 29 und U 130. Titelbild: Symbolbild.*

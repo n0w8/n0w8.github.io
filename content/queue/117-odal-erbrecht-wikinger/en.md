@@ -14,11 +14,11 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-Under the medieval Norwegian provincial laws, a farmer could not simply sell his inherited land to the highest bidder, because his relatives had the right to buy it back. **Viking inheritance law** rested on a concept that still lives in the North: **odal**, family land held across generations. If you want to understand why Vikings defended farms, fought feuds or sailed for Iceland, you cannot avoid it. This article sets out what we know about odal, what later texts read into it, and where the sources fall silent.
+Under the medieval Norwegian provincial laws, a farmer could not simply sell his inherited land to the highest bidder, because his relatives had the right to buy it back. Family land held across generations was called **odal**, and Norway still has a legal right attached to it. **Viking inheritance law** itself is harder to pin down, because the law codes were only written after the Viking Age. A few 11th-century runestones do show that people were already putting odal and lines of inheritance on record, in stone.
 
 ## What does odal actually mean?
 
-The Old Norse word *óðal* (Norwegian *odel*) means inherited land belonging to a family. The root is ancient: it also names the rune ᛟ in the [Elder Futhark](/en/blog/elder-futhark-runes/), the sign for inherited property and homeland (reconstructed in Proto-Norse as *ōþalan*). A writing sign named after family land tells you how central the idea was.
+The Old Norse word *óðal* (Norwegian *odel*) means inherited land belonging to a family. The name of the rune ᛟ in the [Elder Futhark](/en/blog/elder-futhark-runes/) is related. It survives only in Old English, as *ēþel*, "inherited property, homeland". The older form *\*ōþala* or *\*ōþila* has been reconstructed from the related languages.
 
 Odal was not simply "private property" in the modern sense. The land belonged to the line, not only to the man who happened to work it. The holder was closer to a steward of an inheritance he was expected to keep intact and pass on. Alongside it existed land that had been bought, leased or received as a gift. That land could be traded more freely, but it did not carry the same standing.
 
@@ -26,76 +26,87 @@ There was a hard-headed logic behind this. A farm was an operation that tied fie
 
 ## The sources: what we actually know
 
-First, an uncomfortable fact: no written inheritance law survives from the Viking Age itself (roughly 800 to 1050). The sources are later.
+No written inheritance law survives from the Viking Age itself (roughly 800 to 1050). The law codes are later.
 
-- **The Norwegian provincial laws**, such as the Gulathing law and the Frostathing law, were written down in the 12th and 13th centuries. They preserve older custom, but in a Christian medieval form.
-- **The Icelandic Grágás** is a law collection of the Commonwealth, preserved in 13th century manuscripts. It describes inheritance rules and degrees of kinship in great detail.
-- **The sagas**, such as Njáls saga or Egils saga, also date from the 13th century and tell of land disputes, inheritance and revenge. They are literary works, but they capture the legal feeling of the age well.
-- **Runestones** sometimes name heirs. Swedish stones often say that a son or brother raised the stone for the deceased, and occasionally the heir is named as such.
+- **The Norwegian provincial laws:** the Gulathing law was probably written down between the late 11th and the mid-12th century. Its only complete manuscript dates from the mid-13th century, and the section on odal in particular seems to have been revised after 1200. The Frostathing law was compiled in the 13th century.
+- **The Icelandic Grágás** goes back to a decision by the Althing in 1117 to put the laws in writing. The two main manuscripts date from around 1260 and 1280, and in places they contradict each other.
+- **The sagas**, such as Njáls saga or Egils saga, also date from the 13th century and tell of land disputes, inheritance and revenge. They are literary works and tell us more about the legal thinking of their own day.
+- **Runestones** are the evidence closest in time, but they are terse. Two Swedish ones are especially valuable for inheritance.
 
-Anyone who writes about Viking inheritance is therefore reconstructing from later texts. That is legitimate, but it has to be said. Where this article gives details, they rest on these law codes and sagas, not on Viking Age charters.
+### Two runestones that talk about inheritance
+
+At Nora in Danderyd, near Stockholm (U 130), a man named Björn had an inscription cut into the rock for his brother Óleifr, who had been betrayed. It declares an estate at Älgesta to be the odal and family inheritance of Finnviðr's sons. The word really is there, spelled *uþal* in runes. The carver credited with the work was active in the first half of the 11th century.
+
+The Hillersjö stone (U 29), also 11th century, records a whole chain of inheritance. Inga inherited the estate of Snottsta after her husband Ragnfast and their son had died. When she too died without living children, her mother Gerlög inherited from her. Property could pass from a daughter back to her mother, which fits the rules written into the Uppland Law in 1296.
 
 ## Who inherited? The line of kin
 
-Inheritance in the Norwegian and Icelandic laws was **kinship based**. First in line were direct descendants. Children inherited, sons usually before daughters, though daughters were not without rights. If there were no children, the estate went to siblings, then to more distant relatives. The Grágás sets out a graded system of inheritance classes that follows closeness of kinship.
+Inheritance in the Norwegian and Icelandic laws was **kinship based**. What counted was closeness to the deceased. In Iceland, according to the legal historian William Ian Miller, men came before women related in the same degree. A son therefore ranked ahead of a daughter.
 
-How much women could inherit depended on region and period. Under the Grágás women could inherit and hold property, and widows controlled their own goods. That fits the picture drawn in our article on [women's role in Viking society](/en/blog/viking-women-role-society/). That odal land passed preferentially down the male line is plausible for the Norwegian laws, though the details differ from district to district.
+That did not leave daughters without rights. In parts of Norway around 1100, a woman could inherit everything if she had no brothers. King Magnus the Lawmender's national law of 1274 then gave daughters a share even alongside brothers, though only half as much. The older provincial laws were stricter about odal: they granted the odal right to male heirs only. Not until 1274 were daughters, sons' daughters, father's sisters and brothers' daughters expressly included. There is more on their position in our article on [women's role in Viking society](/en/blog/viking-women-role-society/).
 
-One principle ran through all the laws: **illegitimate children and children of unfree parents** fared worse in inheritance than legitimate offspring. For the social ranks involved, see our article on [thralls and the unfree](/en/blog/viking-slaves-thralls/).
+Freed slaves in Iceland were a special case. If a freedman died childless, the man who had freed him was his heir. Our article on [thralls and the unfree](/en/blog/viking-slaves-thralls/) explains how they lived and how they gained their freedom.
 
 ## The buy-back right: keeping land in the family
 
-The most striking feature of odal law is the **kin's right of redemption**. If someone sold inherited land, close relatives could under certain conditions demand it back against repayment of the purchase price. The Gulathing law regulates this at length, including who holds the claim first. I deliberately leave out deadlines and fine print, since they vary between versions of the law and are debated in research.
+The most striking feature of odal law is the **kin's right of redemption**. If someone sold inherited land, close relatives could under certain conditions demand it back against repayment of the purchase price. The Gulathing law gives odal a section of its own.
 
-The purpose is plain. The rule was meant to stop family land vanishing from the line for good through hardship, debt or recklessness. It made selling odal land difficult, and that was the point.
+**When did land become odal?** According to the historian Arnfinn Kjelland, the Gulathing law required six generations of ownership by the same family. The national law of 1274 lowered the bar to 60 years or four successive generations.
+
+**How did a sale work?** Under the national law, a sale had to be announced at the assembly so that the relatives with the strongest claim could buy first. Anyone short of money could keep renewing the claim, for up to 60 years in all.
+
+The aim was to stop family land vanishing from the line for good through hardship, debt or recklessness.
 
 | Type of land | Availability | Meaning |
 |---|---|---|
 | Odal (inherited land) | sale subject to kin's rights, buy-back possible | family security, social rank |
 | Purchased land | tradable more freely | economic expansion |
 | Leased land | right of use, not ownership | livelihood without inherited land |
-| Newly settled land (land-taking) | claim by settlement | basis of new odal lines |
 
 ## Odal and standing: why land was more than property
 
-In this society land was **proof of status**. A man with odal was a free man with a voice at the [thing](/en/blog/viking-thing-assembly-law/), one of those whose word counted. A man who lost his land slid down the social ladder, even if he kept working and fighting. The sagas know many figures who must leave their land because of debt, feud or banishment, and lose their place in the order of things as a result.
+In this society land was **proof of status**. Free men met at the [thing](/en/blog/viking-thing-assembly-law/), and among them a man with odal stood higher than a tenant. A man who lost his land slid down the social ladder. The sagas know many figures who must leave their land because of debt, feud or banishment, and lose their place in the order of things as a result.
 
-Here lies one reason why land disputes in the sagas so often end in violence. A conflict over grazing rights, boundaries or a denied inheritance was rarely a question of money. It was about honor and the place of the family. The sources treat the family as a legal community: whoever killed or insulted a relative struck the whole kin, and the kin defended him.
-
-> Editorial view: when you ask why Vikings reached for the sword so quickly, look at who held the land. A man who could not sell his land without consulting his relatives had to defend it when it came to it. That explains many a feud better than any supposed love of violence.
+Here lies one reason why land disputes in the sagas so often end in violence. A conflict over grazing rights, boundaries or a denied inheritance was rarely just a question of money. It was about the family's place. Whoever killed or insulted one relative struck the whole kin. In our view, that explains many a saga feud better than any supposed love of violence.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/3XA6Lyp8dag" title="Eldruna - Grim - Epic Viking Folk Song" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
 ## Harald Fairhair and the odal: myth or fact?
 
-A famous story comes from Snorri Sturluson. In the Heimskringla, written in the early 13th century, he reports that King Harald Fairhair claimed all odal land for himself while unifying Norway. Farmers became the king's tenants and had to pay dues. Later, Håkon the Good is said to have given the odal back to the farmers.
+A famous story comes from Snorri Sturluson. In the Heimskringla, written in the early 13th century, he reports that King Harald Fairhair claimed all odal land for himself while unifying Norway. Farmers great and small had to pay him dues for what they held. His son Håkon the Good, the story goes, later promised to give the farmers their odal back, and won the kingship partly on the strength of it.
 
-Is that historical? Caution is in order. Snorri wrote roughly three centuries after the events, and his picture of the tyrannical king also served to explain why so many Norwegians left for Iceland. Scholars tend to see a literary interpretation rather than a documented administrative act. The core, that royal power and farmers' rights collided, is plausible. The details, such as a blanket seizure of all land, are not.
+Is that historical? Snorri wrote roughly three centuries after the events, and his picture of the tyrannical king also explained why so many Norwegians left for Iceland. The historian Jesse Byock sums up the state of play: most scholars think the sagas exaggerate Harald's tyranny, and his odal policy is among the most disputed questions in the study of medieval Norway. That royal power and farmers' rights collided is plausible. A blanket seizure of all land is not documented.
 
 | Claim | Source | Assessment |
 |---|---|---|
-| Harald claimed all odal | Heimskringla (13th c.) | later interpretation, unproven |
-| Håkon returned the odal | Heimskringla | literary, historically uncertain |
-| Tension between king and farmers | sagas, law texts | quite plausible |
-| Settlement of Iceland due to royal power | Íslendingabók, Landnámabók | partial motive, not the only one |
+| Harald claimed all odal | Heimskringla (13th c.) | later interpretation, highly disputed |
+| Håkon promised the odal back | Heimskringla (13th c.) | historically uncertain |
+| Tension between king and farmers | Heimskringla, sagas | plausible |
+| Emigration to Iceland because of Harald | Heimskringla, Icelandic sagas | possibly one motive, not the only one |
 
 ## Iceland: land with no previous owner
 
-Iceland followed different rules, because the island was practically empty from about 870. The **Landnámabók**, the "Book of Settlements", lists hundreds of settlers and the areas they took. A common motif is claiming land by fire or by cattle: whoever wanted land walked its bounds in a ceremony. The Landnámabók says, for instance, that a woman received as much land as she could walk around in a day with a two-year-old heifer. Whether such scenes are literal is open, but they show the principle: a claim arose through settlement and recognition by the neighbors.
+Iceland started from a different position, because the island was almost empty until about 870. There could be no ancient family land there. The [Landnámabók](/en/blog/landnamabok-settlement-of-iceland/), the "Book of Settlements", records who settled where, and it also passes on rules for doing so. A man was not to take more land than he and his crew could carry fire around in one day, lighting the first fire with the sun in the east and the last with the sun in the west. A woman could take as much as she could walk around between dawn and sunset on a spring day, leading a well-fed two-year-old heifer. Whether it ever happened that way is an open question.
 
-From this land-taking the first Icelandic odal lines arose. Land was inherited within the family, and the Grágás regulates inheritance, debt and the sale of land. It is striking that the Commonwealth managed without a king. Legal questions went to the thing, and odal land formed the backbone of society.
+So the Norwegian odal rules, with their required generations, should not simply be transferred to Iceland. Inheritance and property there came under the Grágás, until Iceland passed to the Norwegian crown in 1262 to 1264 and, in the years that followed, received new laws based on Norwegian ones.
 
 ## Those who stayed landless
 
-Not everyone held odal. Younger sons often came away empty-handed, because a farm could not be divided at will. They had several paths: work as a farmhand, join a retinue, trade, go raiding or open up new land. Scholars have long discussed whether this pressure contributed to Viking Age expansion. Land was scarce, especially in mountainous western Norway, and younger sons tried their luck abroad. This can only be shown indirectly, but it is plausible.
+Not everyone held odal, and not every farm could be split among all the heirs. Those who came away empty-handed could rent land, work on someone else's farm, join a retinue, trade, or look for new land elsewhere. Renting was insecure: a tenancy ran for just one year under the Gulathing law and three under the younger Frostathing law.
 
-Seen this way, odal is not just a legal figure but a way of explaining emigration, raiding and settlement. Those who got no inherited land had to create it, and some managed in the British Isles, Iceland and Greenland. One generation's odal was often the product of the previous generation's land-taking.
+You will often read that landless younger sons set off the Viking raids. As a single explanation, that does not hold up. For the settlement of Iceland, scarce farmland is discussed as one reason, but so are open land in a fairly mild climate, trade goods such as walrus ivory, and Harald's taxes. Evidence for real population pressure is weak.
 
 ## What remains of odal?
 
-Odal law survived. Norway still has the **odel right** (Odelsloven), which gives families under certain conditions a preferential claim to buy agricultural holdings. It has been reformed several times and remains politically contested, but it traces back to the medieval laws. An idea from the Viking Age reaches into the 21st century here.
+Norway still has the **odel right** (*odelsrett*). Article 117 of the constitution forbids abolishing it, and the Odel Act of 1974 sets out the details:
 
-Be careful when carrying the odal idea into modern life. The term was ideologically abused in the 20th century, for example through the "odal rune" in extremist circles. Historical odal is a sober legal and economic term, not a blood myth. To place the rune ᛟ in its historical setting, read our article on the [Elder Futhark](/en/blog/elder-futhark-runes/).
+- It only covers larger farms: more than 35 decares (3.5 hectares, about 8.6 acres) of cultivated land, or more than 500 decares (50 hectares, about 124 acres) of productive forest.
+- Odel arises once the same person has held full ownership for 20 years. Periods of ownership within the family can be added together.
+- If the farm is sold to an outsider, those entitled can redeem it within six months of the new owner's title being registered. The price is set by valuation.
+- Whoever redeems it must move in within a year and live there for five.
+- Women and men have equal rights, and the older sibling goes first. Since 2014, nieces and nephews are no longer among those entitled.
+
+The rune ᛟ, by contrast, was abused in the 20th century. The SS used it as a symbol of blood ties, and far-right groups still use it today. No premodern source gives it that meaning. Historical odal is a legal term, not a blood myth.
 
 ## Frequently asked questions
 
@@ -105,22 +116,18 @@ Odal is inherited land that stayed in one family across generations. It was subj
 
 ### Could women inherit in the Viking world?
 
-In many cases, yes. The Icelandic Grágás knows inheritance rights for women and property held by widows. For odal land the rules differed by region and often favored the male line.
+Yes. The Hillersjö runestone names two women who inherited in the 11th century. In the later laws, though, women ranked behind equally close male relatives, and the older Norwegian codes gave the odal right to men only.
 
 ### Do Viking Age inheritance laws survive?
 
-No. Written laws survive only from the 12th and 13th centuries. They reflect older custom but are not charters of the Viking Age.
+No. The surviving manuscripts were all written after the Viking Age, the oldest of them in the 12th century. They may preserve older custom, but that can seldom be proved in detail.
 
 ### Did Harald Fairhair really seize the odal?
 
-Snorri reports it in the 13th century. It is not documented and is treated by scholars as a literary interpretation.
+Snorri reports it in the 13th century. There is no contemporary evidence, and many scholars think the account is exaggerated.
 
 ### Does odal law still apply today?
 
-Norway still has an odel right with modern rules. It is related to the medieval law but not identical.
+Yes, in Norway. It is protected by the constitution and governed by the Odel Act of 1974. Today's conditions are very different from the medieval ones, though.
 
-## Conclusion
-
-Viking inheritance law was a system that bound land, family and honor together. Odal secured the farm across generations, limited sales and made landholding a test of standing. What we know comes from later law texts and sagas and should be read with due care. Anyone who wants to understand Vikings should look not only at ships and swords, but at the farm that fed the family.
-
-*Sources: Landnámabók, Íslendingabók, Grágás, Gulathing law, Snorri Sturluson (Heimskringla), Elder Futhark inscriptions. Image: library image of the Nordweg editorial team.*
+*Sources: [Store norske leksikon on odelsrett](https://snl.no/odelsrett) and on the [Gulathing law](https://snl.no/Gulatingsloven); [University of Bergen on odal in the 1274 law](https://landslovjubileet.uib.no/en/odelsbolken/introduksjon); Jesse Byock, Viking Age Iceland ([excerpt on Harald and odal](https://oldnorse.org/2022/04/08/viking-age-iceland-2/)); William Ian Miller, Bloodtaking and Peacemaking; Snorri Sturluson, Heimskringla; Landnámabók; runic inscriptions U 29 and U 130. Cover: illustrative image.*

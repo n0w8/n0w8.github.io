@@ -79,7 +79,7 @@ If you prefer white cabbage, bacon and barley with a splash of beer, that is a d
 
 They grew cabbages of some kind. Which kind is the honest question, and it cannot be answered with certainty.
 
-The word is there. Old Norse *kál* covers the whole family, and a *kálgarðr* was the enclosed plot where it stood. Headed cabbage and curly kale are the same species, *Brassica oleracea*, bred in different directions. And the seeds are little help: a 2012 review in the *Danish Journal of Archaeology* looked at plant finds from fourteen investigations in southern Scandinavia, dated between 775 and 1050, and pointed out how difficult it is to pin charred or waterlogged *Brassica* seeds down to an exact species. Wild relatives of the cabbage also like to grow on the disturbed soil around houses, so a seed near a farm is not automatically a vegetable.
+The word is there. Old Norse *kál* covers the whole family, and a *kálgarðr* was the enclosed plot where it stood. The Norwegian provincial laws, written down in the 12th century, expressly protected cabbage gardens against theft and damage. Headed cabbage and curly kale are the same species, *Brassica oleracea*, bred in different directions. And the seeds are little help: a 2012 review in the *Danish Journal of Archaeology* looked at plant finds from fourteen investigations in southern Scandinavia, dated between 775 and 1050, and pointed out how difficult it is to pin *Brassica* seeds from the ground down to an exact species. Wild relatives of the cabbage also like to grow on the disturbed soil around houses, so a seed near a farm is not automatically a vegetable.
 
 What can be said is that a loose-leaved cabbage is the more old-fashioned plant. Tight, heavy heads are the result of long breeding. A leafy, frost-hardy kál that could be picked leaf by leaf through the winter fits a northern farmyard very well. It fits. That is not the same as proof, and we would rather leave the gap visible.
 
@@ -97,7 +97,7 @@ How households kept meat through the winter by drying, smoking and salting is a 
 
 In the old Icelandic calendar the month of *Þorri* begins on a Friday in the second half of January. In 2027 that is January 22. It is the time of the *Þorrablót*, the midwinter feasts at which Icelanders eat cured, smoked and soured foods and make a point of enjoying it.
 
-The feast sounds ancient and is partly a revival. The name appears in medieval texts, but the festival in its present form goes back to the nineteenth century: Icelandic students in Copenhagen celebrated one in 1873, and it became widely popular in the twentieth century. Kale stew is not part of the traditional spread, and we are not going to pretend otherwise. It just happens to be what a sensible person wants in that week. It is dark, everything outside is grey, and here is a pot of something loudly green that smells of smoke.
+The feast sounds ancient and is partly a revival. Medieval texts know Þorri as a legendary king who was given a sacrifice at midwinter. The festival in its present form goes back to the nineteenth century: Icelandic students in Copenhagen are said to have held the first Þorrablót in 1873. The typical platter of old country foods was put on the menu by the Reykjavík restaurant Naustið in 1958. Kale stew is not part of the traditional spread, and we are not going to pretend otherwise. It just happens to be what a sensible person wants in that week. It is dark, everything outside is grey, and here is a pot of something loudly green that smells of smoke.
 
 Serve it with dark bread. Our [Viking rye bread](/en/blog/viking-rye-bread-recipe/) is dense enough to stand up to it.
 
@@ -117,7 +117,7 @@ German Grünkohl is usually cooked with sausages, often including *Pinkel*, a sm
 
 ### Is kale stew gluten free?
 
-Oats contain no wheat gluten but are often processed alongside wheat and barley. Buy oats labelled gluten free, and check the mustard. The other ingredients are naturally free of it, provided the hock is made without additives.
+Oats contain no wheat gluten but are often processed alongside wheat and barley. Buy oats labelled gluten free, and check the mustard. Most adults with coeliac disease tolerate such oats, but not all, so ask your doctor first if that applies to you. The other ingredients are naturally gluten free, provided nothing containing gluten was added to the hock.
 
 ### Can I make it without meat?
 
@@ -129,7 +129,7 @@ Yes, for up to 3 months. The oats soften a little more as it thaws, so add a spl
 
 This stew is a blog extra and not in the book. If you want more from the cauldron, our cookbook **Viking Feast** has 141 recipes, from beef stew with juniper to pork roast with root vegetables. [See the cookbook](/en/cookbook/)
 
-Smoke, greens, grain, a bit of mustard that goes up your nose. Four things, each of them loud. Together they make the quietest dinner of the winter, because nobody at the table talks for the first ten minutes.
+*Sources: [Plant finds from Viking Age gardens, Danish Journal of Archaeology 2012 (abstract)](https://www.medievalists.net/2018/12/viking-age-garden-plants-from-southern-scandinavia-diversity-taphonomy-and-cultural-aspects); [garden plants and the provincial laws](https://www.medievalists.net/2012/06/the-plants-used-in-a-viking-age-garden-a-d-800-1050/); [ham safety temperatures, Kansas State University](https://www.k-state.edu/news/you-asked-it/articles/2020/03/easter-ham-safety-reminders.html); [history of Þorrablót](https://www.icct.info/history-of-thorrablot).*
 
 *Image note: the photos in this article are AI-generated.*
 

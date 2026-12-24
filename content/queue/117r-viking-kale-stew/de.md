@@ -52,7 +52,7 @@ Grünkohl und Rauchfleisch gehören zu den großen Winterpaaren im Norden Europa
 
 ## So gelingt der Grünkohleintopf
 
-**Die richtige Haxe kaufen.** Gefragt ist eine geräucherte, in Österreich als geselchte oder geräucherte Stelze im Handel. Gepökeltes, ungeräuchertes Eisbein geht auch, dann fehlt aber der Rauch. Die meisten Stücke sind gepökelt und geräuchert, müssen aber noch gegart werden. Als sichere Mindesttemperatur für solches Schweinefleisch nennt die US-Behörde USDA 63 °C mit drei Minuten Ruhezeit, in Deutschland und Österreich rät man meist zu 70 °C im Kern. Nach zweieinhalb Stunden Köcheln liegst du weit darüber, denn löffelzart wird die Haxe erst bei rund 90 °C.
+**Die richtige Haxe kaufen.** Gefragt ist eine geräucherte, in Österreich als geselchte oder geräucherte Stelze im Handel. Gepökeltes, ungeräuchertes Eisbein geht auch, dann fehlt aber der Rauch. Die meisten Stücke sind gepökelt und geräuchert, müssen aber noch gegart werden. Als sichere Mindesttemperatur für solches Schweinefleisch nennt die US-Behörde USDA 63 °C mit drei Minuten Ruhezeit, das deutsche Bundesinstitut für Risikobewertung rät zu 70 °C im Kern für zwei Minuten. Nach zweieinhalb Stunden Köcheln liegst du weit darüber, denn löffelzart wird die Haxe erst bei rund 90 °C.
 
 **Nicht früh salzen.** Das Pökelsalz wandert aus dem Fleisch ins Wasser. Manche Haxen ergeben eine perfekte Brühe, bei anderen braucht es ein Drittel frisches Wasser. Das lässt sich nur durch Probieren herausfinden, deshalb wird die Brühe im Rezept abgemessen zurückgegeben.
 
@@ -79,7 +79,7 @@ Wer lieber Weißkohl, Speck und Gerste mit einem Schuss Bier mag, ist bei einem 
 
 Irgendeinen Kohl bauten sie an. Welchen, ist die ehrliche Frage, und sicher beantworten lässt sie sich nicht.
 
-Das Wort ist da. Altnordisch *kál* meint die ganze Familie, und der *kálgarðr* war das umzäunte Stück Land, auf dem er stand. Kopfkohl und Grünkohl sind dieselbe Art, *Brassica oleracea*, nur in verschiedene Richtungen gezüchtet. Die Samen helfen kaum weiter: Eine Übersicht im *Danish Journal of Archaeology* von 2012 hat Pflanzenfunde aus vierzehn Untersuchungen in Südskandinavien ausgewertet, datiert zwischen 775 und 1050, und weist darauf hin, wie schwer sich *Brassica*-Samen aus dem Boden einer genauen Art zuordnen lassen. Wilde Verwandte wachsen außerdem gern auf dem aufgewühlten Boden rund um Häuser. Ein Same neben einem Hof ist also nicht automatisch Gemüse.
+Das Wort ist da. Altnordisch *kál* meint die ganze Familie, und der *kálgarðr* war das umzäunte Stück Land, auf dem er stand. Die norwegischen Landschaftsrechte, im 12. Jahrhundert aufgeschrieben, schützten solche Kohlgärten ausdrücklich vor Diebstahl und Schaden. Kopfkohl und Grünkohl sind dieselbe Art, *Brassica oleracea*, nur in verschiedene Richtungen gezüchtet. Die Samen helfen kaum weiter: Eine Übersicht im *Danish Journal of Archaeology* von 2012 hat Pflanzenfunde aus vierzehn Untersuchungen in Südskandinavien ausgewertet, datiert zwischen 775 und 1050, und weist darauf hin, wie schwer sich *Brassica*-Samen aus dem Boden einer genauen Art zuordnen lassen. Wilde Verwandte wachsen außerdem gern auf dem aufgewühlten Boden rund um Häuser. Ein Same neben einem Hof ist also nicht automatisch Gemüse.
 
 Sagen lässt sich, dass ein lockerer Blattkohl die altertümlichere Pflanze ist. Feste, schwere Köpfe sind das Ergebnis langer Zucht. Ein frostharter Kohl, den man den Winter über Blatt für Blatt erntet, passt sehr gut auf einen nordischen Hof. Er passt. Ein Beweis ist das nicht, und diese Lücke lassen wir lieber sichtbar.
 
@@ -97,7 +97,7 @@ Wie die Haushalte ihr Fleisch durch Trocknen, Räuchern und Salzen über den Win
 
 Im alten isländischen Kalender beginnt der Monat *Þorri* an einem Freitag in der zweiten Jännerhälfte, 2027 ist das der 22. Jänner. Dann ist die Zeit der *Þorrablót*, der Mittwinterfeste, bei denen man in Island Gepökeltes, Geräuchertes und Gesäuertes isst und das auch mit Stolz tut.
 
-Das Fest klingt uralt und ist zum Teil eine Wiederbelebung. Der Name steht in mittelalterlichen Texten, die heutige Form stammt aber aus dem 19. Jahrhundert: 1873 feierten isländische Studenten in Kopenhagen ein Þorrablót, richtig populär wurde es erst im 20. Jahrhundert. Grünkohleintopf gehört nicht zur traditionellen Tafel, und das behaupten wir auch nicht. Er ist nur zufällig genau das, was ein vernünftiger Mensch in dieser Woche essen will. Draußen ist alles grau, und hier steht ein Topf, der laut grün leuchtet und nach Rauch riecht.
+Das Fest klingt uralt und ist zum Teil eine Wiederbelebung. Mittelalterliche Texte kennen Þorri als sagenhaften König, dem mitten im Winter geopfert wurde. Die heutige Form stammt aber aus dem 19. Jahrhundert: 1873 sollen isländische Studenten in Kopenhagen das erste Þorrablót gefeiert haben. Die typische Platte mit alten Landspeisen brachte 1958 das Restaurant Naustið in Reykjavík auf die Karte. Grünkohleintopf gehört nicht zur traditionellen Tafel, und das behaupten wir auch nicht. Er ist nur zufällig genau das, was ein vernünftiger Mensch in dieser Woche essen will. Draußen ist alles grau, und hier steht ein Topf, der laut grün leuchtet und nach Rauch riecht.
 
 Dazu passt dunkles Brot. Unser [Roggenbrot nach Wikinger-Art](/blog/roggenbrot-rezept-wikinger/) ist dicht genug, um mitzuhalten.
 
@@ -117,7 +117,7 @@ Grünkohl nach norddeutscher Art wird meist mit Würsten gekocht, oft mit Pinkel
 
 ### Ist der Eintopf glutenfrei?
 
-Hafer enthält kein Weizengluten, wird aber oft zusammen mit Weizen und Gerste verarbeitet. Also als glutenfrei gekennzeichneten Hafer kaufen und den Senf prüfen. Die übrigen Zutaten sind von Natur aus glutenfrei, sofern die Haxe ohne entsprechende Zusätze hergestellt ist.
+Hafer enthält kein Weizengluten, wird aber oft zusammen mit Weizen und Gerste verarbeitet. Also als glutenfrei gekennzeichneten Hafer kaufen und den Senf prüfen. Die meisten Erwachsenen mit Zöliakie vertragen solchen Hafer, aber nicht alle. Wer betroffen ist, klärt das vorher ärztlich ab. Die übrigen Zutaten sind von Natur aus glutenfrei, sofern die Haxe ohne entsprechende Zusätze hergestellt ist.
 
 ### Geht das auch ohne Fleisch?
 
@@ -129,7 +129,7 @@ Ja, bis zu 3 Monate. Der Hafer wird beim Auftauen noch etwas weicher, deshalb be
 
 Dieser Eintopf ist ein Extra für den Blog und steht nicht im Buch. Wer mehr aus dem Kessel will: Unser Kochbuch **Wikinger Festmahl** enthält 141 Rezepte, vom Rindereintopf mit Wacholder bis zum Schweinebraten mit Wurzelgemüse. [Zum Kochbuch](/kochbuch/)
 
-Rauch, Grün, Korn und ein Senf, der in die Nase steigt. Vier Dinge, jedes davon laut. Zusammen ergeben sie das stillste Abendessen des Winters, weil in den ersten zehn Minuten niemand redet.
+*Quellen: [Pflanzenfunde aus wikingerzeitlichen Gärten, Danish Journal of Archaeology 2012 (Zusammenfassung)](https://www.medievalists.net/2018/12/viking-age-garden-plants-from-southern-scandinavia-diversity-taphonomy-and-cultural-aspects); [Gartenpflanzen und Landschaftsrechte](https://www.medievalists.net/2012/06/the-plants-used-in-a-viking-age-garden-a-d-800-1050/); [Bundesinstitut für Risikobewertung zu Lagern und Erhitzen](https://www.bfr.bund.de/presseinformation/vorkochen-fuer-mehrere-tage/); [Geschichte des Þorrablót](https://www.icct.info/history-of-thorrablot).*
 
 *Bildhinweis: Die Fotos in diesem Artikel sind KI-generiert.*
 
