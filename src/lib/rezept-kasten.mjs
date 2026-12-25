@@ -25,3 +25,31 @@ export function teileFuerKasten(html) {
   const mitte = alle[Math.floor(alle.length / 2)];
   return [text.slice(0, mitte), text.slice(mitte)];
 }
+
+const ZUBEREITUNG = /<h2\b[^>]*\bid="(?:zubereitung|instructions|method|directions)(?:-[^"]*)?"[^>]*>/i;
+
+/**
+ * id der Zutaten-Ueberschrift fuer den Sprunglink "Direkt zum Rezept"
+ * (KochbuchLeiste.astro, seit 25.12.2026). null, wenn der Artikel keine hat.
+ * @param {{ depth: number, slug: string }[]} headings
+ * @returns {string | null}
+ */
+export function zutatenAnker(headings) {
+  return headings.find((h) => h.depth === 2 && /^(?:zutaten|ingredients)(?:-|$)/i.test(h.slug))?.slug ?? null;
+}
+
+/**
+ * Teilt nach dem Ende der Zubereitung (vor der naechsten H2), dort steht auf
+ * Rezepten die Playlist. Ohne Zubereitung oder ohne weitere H2 bleibt der zweite
+ * Teil leer, die Playlist steht dann am Textende.
+ * @param {string} html
+ * @returns {[string, string]}
+ */
+export function teileNachRezept(html) {
+  const text = String(html ?? '');
+  const start = ZUBEREITUNG.exec(text);
+  if (!start) return [text, ''];
+  const ab = start.index + start[0].length;
+  const naechste = text.slice(ab).search(/<h2\b/i);
+  return naechste < 0 ? [text, ''] : [text.slice(0, ab + naechste), text.slice(ab + naechste)];
+}

@@ -483,6 +483,10 @@ picture { display: contents; }
     linear-gradient(180deg, var(--color-bg-raised), var(--color-void));
 }
 .embed-facade--spotify { height: var(--embed-h, 152px); }
+/* Geladen ohne Rahmen: Spotify braucht genau 152 bzw. 352 px. Mit 1 px Rahmen
+   blieben 150 bzw. 350 uebrig und der Player schrumpfte auf die naechstkleinere
+   Fassung, darunter blieb Leerraum (25.12.2026). */
+.embed-facade--spotify.is-loaded { border: 0; }
 .embed-facade--yt { aspect-ratio: 16 / 9; margin: 2rem 0; }
 .embed-facade iframe { display: block; width: 100%; height: 100%; border: 0; }
 .embed-facade-btn {

@@ -32,3 +32,15 @@ export function responsive(src) {
     smallest: e.v[0][1],
   };
 }
+
+/**
+ * srcset der Miniaturen (nur Buchcover, siehe MINI in optimize-images.mjs).
+ * Ohne Manifest null, dann zeigt die Seite das Original in fester Groesse.
+ * @param {string | undefined} src
+ * @returns {string | null}
+ */
+export function miniatur(src) {
+  const m = manifest();
+  const e = src && m ? m[src] : null;
+  return e?.s?.length ? e.s.map(([w, p]) => `${p} ${w}w`).join(', ') : null;
+}

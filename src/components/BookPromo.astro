@@ -95,7 +95,7 @@ const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recip
   /* ---------- Cover ---------- */
   .bp-cover {
     flex-shrink: 0;
-    max-width: 150px;
+    width: 150px; /* feste Breite: mit max-width sprang der Kasten beim Laden des Covers auf */
     display: block;
     line-height: 0;
     transform: rotate(-2deg);
@@ -215,7 +215,7 @@ const badgeLabel = lang === 'de' ? `${book.recipeCount} Rezepte` : `${book.recip
       text-align: left;
       padding: 1.4rem 1.3rem;
     }
-    .bp-cover { max-width: 120px; }
+    .bp-cover { width: 120px; }
     .bp-actions { width: 100%; }
     .bp-buy, .bp-soon { justify-content: center; flex: 1 1 auto; text-align: center; }
   }

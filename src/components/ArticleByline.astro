@@ -1,0 +1,38 @@
+---
+// Zeile mit Autor, Datum und Lesezeit. Eigene Datei seit 25.12.2026, weil sie auf
+// Seiten mit Kochbuch-Leiste unter dem Titelbild steht (sonst wandert das
+// Essensfoto am Handy aus dem ersten Bildschirm) und sonst wie immer unter der
+// Einleitung.
+import { useTranslations, formatDate } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  data: CollectionEntry<'blog'>['data'];
+  lang: Lang;
+  unterBild?: boolean;
+}
+const { data, lang, unterBild = false } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<div class:list={['article-byline', 'text-dim', { 'article-byline--unter-bild': unterBild }]}>
+  <span>{t('article.by')} {data.author}</span>
+  <span aria-hidden="true">·</span>
+  <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate, lang)}</time>
+  {data.updatedDate && data.updatedDate > data.pubDate && (
+    <><span aria-hidden="true">·</span><span>{lang === 'de' ? 'Aktualisiert' : 'Updated'} <time datetime={data.updatedDate.toISOString()}>{formatDate(data.updatedDate, lang)}</time></span></>
+  )}
+  {data.readingTime && <><span aria-hidden="true">·</span><span>{data.readingTime} {t('article.readingTime')}</span></>}
+</div>
+
+<style>
+  .article-byline {
+    font-family: var(--font-title);
+    font-size: 0.9rem;
+    display: flex; gap: 0.6rem; flex-wrap: wrap;
+    border-top: 1px solid var(--color-border);
+    padding-top: 1.2rem;
+  }
+  .article-byline--unter-bild { border-top: none; padding-top: 0; justify-content: center; row-gap: 0; }
+</style>

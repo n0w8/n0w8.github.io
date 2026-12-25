@@ -1,0 +1,172 @@
+---
+// Schlanke Kochbuch-Leiste ganz oben im Artikel (seit 25.12.2026, Mike: "ganz
+// oben das kochbuch presentieren"). Steht direkt unter Titel und Einleitung und
+// vor dem Titelbild, auf allen Rezepten und allen Artikeln mit "kochbuch: true".
+// Der grosse Kasten (BookPromo) nach den Zutaten bleibt zusaetzlich.
+//
+// Muss am Handy klein bleiben: Wer von einem Rezept-Pin kommt, soll Titel,
+// Leiste und den Anfang des Essensfotos ohne Scrollen sehen.
+//
+// Buch-Daten zentral aus content/book.json. Die Knoepfe tragen dieselben Klassen
+// wie im BookPromo-Kasten (bp-buy, bp-buy--kindle), Klicks zaehlt BaseLayout.astro.
+import book from '../../content/book.json';
+import { useTranslations } from '../i18n/utils';
+import { miniatur } from '../lib/img.mjs';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  /** Sprungziel "Direkt zum Rezept" (id ohne #). Nur auf Rezepten gesetzt. */
+  rezeptAnker?: string;
+}
+const { lang, rezeptAnker } = Astro.props;
+const t = useTranslations(lang);
+
+// "Wikinger Festmahl - Das große Wikinger-Kochbuch": vorne der Name gross,
+// der zweite Teil traegt den kurzen Satz darunter.
+const voll = lang === 'de' ? book.title_de : book.title_en;
+const [name, zusatz] = voll.split(/\s+-\s+/, 2);
+const satz = t('book.bar.text')
+  .replace('{buch}', zusatz ?? t('book.bar.fallback'))
+  .replace('{n}', String(book.recipeCount));
+
+const cover = lang === 'de' ? book.cover_de : book.cover_en;
+const coverSet = miniatur(cover);
+const amazonUrl = lang === 'de' ? book.amazonUrlDe : book.amazonUrlEn;
+const kindleUrl = lang === 'de' ? book.kindleUrlDe : book.kindleUrlEn;
+const landingUrl = lang === 'de' ? '/kochbuch/' : '/en/cookbook/';
+---
+
+<aside class:list={['kochbuch-leiste', { 'kl--rezept': rezeptAnker }]} aria-label={t('book.bar.aria')}>
+  <a href={landingUrl} class="kl-cover" tabindex="-1" aria-hidden="true">
+    {/* Feste Masse gegen Nachrutschen, niedrige Prioritaet: das Titelbild
+        darunter soll zuerst laden (LCP). */}
+    <picture>
+      {coverSet && <source type="image/webp" srcset={coverSet} sizes="64px" />}
+      <img src={cover} alt="" width="64" height="96" fetchpriority="low" decoding="async" />
+    </picture>
+  </a>
+  <div class="kl-text">
+    <p class="kl-name"><a href={landingUrl}>{name}</a></p>
+    <p class="kl-satz">{satz}</p>
+  </div>
+  <div class="kl-knoepfe">
+    {amazonUrl ? (
+      <a href={amazonUrl} target="_blank" rel="noopener sponsored" class="bp-buy" aria-label={t('book.paperback')}>{t('book.bar.paperback')}</a>
+    ) : (
+      <a href={landingUrl} class="kl-mehr">{t('book.cta')} →</a>
+    )}
+    {kindleUrl && (
+      <a href={kindleUrl} target="_blank" rel="noopener sponsored" class="bp-buy bp-buy--kindle" aria-label={t('book.kindle')}>{t('book.bar.kindle')}</a>
+    )}
+  </div>
+  {rezeptAnker && (
+    <a href={`#${rezeptAnker}`} class="kl-sprung">
+      {t('book.bar.jump')}
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false">
+        <path d="M12 5v13M6 12.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  )}
+</aside>
+
+<style>
+  .kochbuch-leiste {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+    grid-template-areas: 'cover text knoepfe';
+    align-items: center;
+    column-gap: 1.1rem;
+    padding: 0.7rem 1.1rem 0.7rem 0.8rem;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius);
+    background:
+      radial-gradient(ellipse 110% 90% at 0% 0%, rgba(201, 162, 90, 0.09), transparent 55%),
+      var(--color-bg-raised);
+    overflow: hidden;
+  }
+  /* Rezepte: Sprunglink unter den Knoepfen */
+  .kl--rezept { grid-template-areas: 'cover text knoepfe' 'cover text sprung'; }
+  .kl--rezept .kl-knoepfe { align-self: end; }
+  .kl-cover { grid-area: cover; display: block; width: 64px; height: 96px; line-height: 0; }
+  .kl-cover img {
+    width: 64px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 2px;
+    box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(201, 162, 90, 0.14);
+  }
+  .kl-text { grid-area: text; }
+  .kl-name { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  .kl-name a { color: var(--color-parchment); }
+  .kl-name a:hover { color: var(--color-bronze-bright); }
+  .kl-satz { font-size: 0.92rem; line-height: 1.4; color: var(--color-text); margin: 0; text-wrap: balance; }
+
+  .kl-knoepfe { grid-area: knoepfe; display: flex; gap: 0.6rem; }
+  .bp-buy {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0.3rem 1rem;
+    font-family: var(--font-title);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    white-space: nowrap;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-bronze-bright);
+    background: linear-gradient(180deg, var(--color-bronze-bright), var(--color-bronze));
+    color: var(--color-ink);
+    transition: filter 0.2s ease, background 0.2s ease;
+  }
+  .bp-buy:hover { filter: brightness(1.08); color: var(--color-ink); text-shadow: none; }
+  .bp-buy--kindle { background: transparent; color: var(--color-bronze-bright); }
+  .bp-buy--kindle:hover { background: rgba(201, 162, 90, 0.12); color: var(--color-bronze-bright); }
+  .kl-mehr { font-family: var(--font-title); font-size: 0.9rem; color: var(--color-bronze-bright); padding: 0.5rem 0; }
+
+  .kl-sprung {
+    grid-area: sprung;
+    align-self: start;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 36px;
+    font-family: var(--font-title);
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    color: var(--color-bronze-bright);
+  }
+  .kl-sprung:hover { color: var(--color-parchment); }
+  .kl-sprung:focus-visible { outline-offset: -3px; }
+
+  /* Handy: Knoepfe unter dem Text, Sprunglink als volle Zeile ganz unten */
+  @media (max-width: 640px) {
+    .kochbuch-leiste {
+      grid-template-columns: 64px minmax(0, 1fr);
+      grid-template-areas: 'cover text' 'cover knoepfe';
+      gap: 0.45rem 0.85rem;
+      padding: 0.6rem 0.75rem 0.6rem 0.6rem;
+    }
+    .kl--rezept { grid-template-areas: 'cover text' 'cover knoepfe' 'sprung sprung'; padding-bottom: 0; }
+    .kl-text { align-self: end; }
+    .kl-name { font-size: 1.02rem; margin-bottom: 0.1rem; }
+    .kl-satz { font-size: 0.82rem; line-height: 1.32; }
+    .kl-knoepfe, .kl--rezept .kl-knoepfe { align-self: start; gap: 0.5rem; }
+    .bp-buy { flex: 1 1 auto; min-height: 36px; padding: 0.25rem 0.6rem; font-size: 0.85rem; letter-spacing: 0.02em; }
+    .kl-sprung {
+      margin: 0.15rem -0.75rem 0 -0.6rem;
+      min-height: 38px;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--color-border);
+      background: rgba(201, 162, 90, 0.06);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bp-buy { transition: none; }
+  }
+</style>

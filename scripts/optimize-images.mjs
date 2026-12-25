@@ -11,7 +11,7 @@
 // Varianten werden nur neu gebaut, wenn das Original neuer ist. public/_img/
 // ist in .gitignore - es wird bei jedem Build (auch in GitHub Actions) erzeugt.
 // Fehlt ein Bild im Manifest, fallen alle Seiten still auf das Original zurueck.
-import { readdir, stat, mkdir, writeFile } from 'node:fs/promises';
+import { readdir, readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import sharp from 'sharp';
@@ -20,6 +20,18 @@ const SRC = path.resolve('public/images');
 const OUT = path.resolve('public/_img');
 const WIDTHS = [480, 640, 800, 1200];
 const QUALITY = 72;
+
+// Buchcover zusaetzlich als Miniatur fuer die Kochbuch-Leiste (KochbuchLeiste.astro,
+// 64 px breit, also 2- und 3-fach fuer scharfe Handy-Displays). Seit 25.12.2026.
+// Stehen im Manifest getrennt unter "s", damit alle anderen srcsets gleich bleiben.
+const MINI = [128, 192];
+const miniBilder = new Set();
+try {
+  const book = JSON.parse(await readFile(path.resolve('content/book.json'), 'utf8'));
+  for (const c of [book.cover_de, book.cover_en]) if (c) miniBilder.add(c);
+} catch (err) {
+  console.warn('[optimize-images] book.json nicht lesbar, keine Cover-Miniaturen:', String(err?.message || err));
+}
 
 async function walk(dir) {
   const out = [];
@@ -53,7 +65,9 @@ async function work(file) {
     // Original-Breite als groesste Stufe, wenn es hoechstens 1200 breit ist
     if (w <= 1200 && !widths.includes(w)) widths.push(w);
     const variants = [];
-    for (const vw of widths) {
+    const minis = [];
+    const kleine = miniBilder.has(key) ? MINI.filter((x) => x < w) : [];
+    for (const vw of [...kleine, ...widths]) {
       const outRel = `${base}-${vw}.webp`;
       const outPath = path.join(OUT, outRel);
       if ((await mtime(outPath)) < srcTime) {
@@ -64,9 +78,9 @@ async function work(file) {
           .toFile(outPath);
         built++;
       }
-      variants.push([vw, '/_img/' + outRel]);
+      (kleine.includes(vw) ? minis : variants).push([vw, '/_img/' + outRel]);
     }
-    manifest[key] = { w, h, v: variants };
+    manifest[key] = { w, h, v: variants, ...(minis.length ? { s: minis } : {}) };
   } catch (err) {
     console.warn('[optimize-images] uebersprungen:', key, String(err?.message || err));
   }
