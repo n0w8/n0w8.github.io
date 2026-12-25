@@ -15,7 +15,7 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-**Hagebuttensuppe**, auf Schwedisch *nyponsoppa*, entsteht aus getrockneten Hagebutten, die eingeweicht, 30 Minuten gekocht, durch ein feines Tuch gesiebt, leicht gebunden und mit Honig gesüßt werden. Sie kommt warm auf den Tisch, mit einem Klecks Rahm und gerösteten Haselnüssen, und röter lässt sich im Februar kaum kochen. Die Arbeitszeit liegt bei etwa 25 Minuten. Der Rest ist Einweichen.
+**Hagebuttensuppe**, auf Schwedisch *nyponsoppa*, entsteht aus getrockneten Hagebutten, die eingeweicht, 30 Minuten gekocht, durch ein feines Tuch gesiebt, leicht gebunden und mit Honig gesüßt werden. Sie kommt warm auf den Tisch, mit einem Klecks Rahm und gerösteten Haselnüssen. Die Arbeitszeit liegt bei etwa 25 Minuten. Der Rest ist Einweichen.
 
 Ein Schritt ist nicht verhandelbar: das Sieben. Rund um die Kerne sitzen in der Hagebutte unzählige feine, steife Härchen, und die reizen Mund und Rachen. Ein gewöhnliches Sieb hält sie nicht alle zurück. Ein Passiertuch oder ein Nussmilchbeutel schon. Wenn du nur eine Sache von dieser Seite mitnimmst, dann diese.
 
@@ -74,31 +74,21 @@ Ein Schritt ist nicht verhandelbar: das Sieben. Rund um die Kerne sitzen in der 
 - **Ohne Milch:** Hafersahne funktioniert gut.
 - **Haltbarkeit:** abgedeckt im Kühlschrank 3 Tage. Sie dickt nach, also beim Erwärmen etwas Wasser zugeben. Ohne Rahm lässt sie sich bis zu 3 Monate einfrieren.
 
-Wegen des Honigs ist die Suppe nichts für Babys unter 12 Monaten, auch nicht warm: Kochen zu Hause zerstört die Sporen nicht, die Säuglingsbotulismus auslösen können. Haselnüsse sind außerdem ein häufiges Allergen, also Gäste vorher fragen.
+Wegen des Honigs ist die Suppe nichts für Babys unter 12 Monaten, auch nicht warm: Die Sporen, die Säuglingsbotulismus auslösen können, werden erst über 100 °C unschädlich, und so heiß wird ein normaler Kochtopf nicht. Haselnüsse sind außerdem ein häufiges Allergen, also Gäste vorher fragen.
 
 ## Wie alt ist die schwedische Hagebuttensuppe?
 
-Jünger, als sie aussieht. Die früheste Jahreszahl, die wir für *nyponsoppa* gefunden haben, ist 1749, also das 18. Jahrhundert und nicht die Wikingerzeit. Sie stammt aus einem einzigen Artikel im Netz, die Originalquelle dahinter haben wir nicht gefunden. Derselbe Artikel schreibt, die Suppe sei im 19. Jahrhundert als Nachtisch mit Rosinen und Sirup serviert worden und in den 1950er-Jahren in ganz Schweden beliebt gewesen. Heute gibt es sie im Karton und als Pulver, und viele Schweden sind genau damit aufgewachsen.
+Ein Wikinger-Rezept ist sie nicht. Die früheste Jahreszahl, die wir für *nyponsoppa* gefunden haben, ist 1749. Sie steht in einem einzigen Artikel im Netz, der dafür keine Quelle nennt, ist also mit Vorsicht zu lesen. Derselbe Artikel berichtet, im 19. Jahrhundert habe man die Suppe in psychiatrischen Anstalten mit Rosinen und Sirup als Nachtisch gereicht, in den 1950er-Jahren sei sie in ganz Schweden beliebt gewesen.
 
-Bei der Frucht sieht es anders aus. Wilde Rosen wachsen im ganzen Norden, und Menschen sammeln ihre Früchte seit sehr langer Zeit. Eine Übersicht über Pflanzenreste aus archäologischen Fundplätzen der Britischen Inseln führt Hagebutten in jeder erfassten Epoche auf, von der Vorgeschichte bis in die frühe Neuzeit. Für einen direkten Fund aus einer skandinavischen Wikingerstadt haben wir keine verlässliche Quelle, also behaupten wir auch keinen.
+Bei der Frucht sieht es anders aus. Eine Übersicht über Pflanzenreste aus archäologischen Fundplätzen der Britischen Inseln führt Hagebutten in jeder erfassten Epoche auf, von der Vorgeschichte bis ins 18. Jahrhundert. Eine ältere [Zusammenstellung wikingerzeitlicher Funde aus Britannien](https://sites.google.com/site/lookingfortheevidencedarkages/home/food-finds-in-britian---viking) nennt sie für die Grabung Coppergate in York. Das Wikingerschiffsmuseum in Roskilde zählt Hagebutten zu den Früchten, die man damals kannte. Einen einzelnen Fund aus Skandinavien nennt es dazu nicht, und wir haben auch keinen gefunden.
 
-| Behauptung | Was dran ist |
-|---|---|
-| Hagebuttensuppe ist ein Wikinger-Rezept | Nein. Die früheste Jahreszahl, die wir gefunden haben, ist 1749. |
-| Hagebutten wurden schon viel früher gegessen | Ja, sie tauchen in Pflanzenresten von den Britischen Inseln in vielen Epochen auf. |
-| Kartoffelstärke ist traditionell | Heute ja, aber Kartoffeln kamen erst in der Neuzeit in den Norden. |
-| Honig gehört hinein | Heutige Rezepte nehmen Zucker. Honig ist unsere Wahl, er war im Norden das wichtigste Süßmittel vor dem Zucker. |
-| Sie heilt Erkältungen | Nein. Sie ist eine warme, angenehme Suppe und nicht mehr. |
+Zwei Zutaten sind ohnehin neuer oder anders: Kartoffeln kamen erst in der Neuzeit in den Norden, und schwedische Rezepte süßen mit Zucker. Der Honig ist unsere Wahl. In der Wikingerzeit war er laut dem Roskilder Museum das einzige Süßungsmittel.
 
-Für die Wikingerzeit belegt sind andere Früchte und Nüsse, zum Beispiel Wildäpfel, Pflaumen und Haselnüsse. Wer näher daran bleiben will, ist mit unserem [Haselnusskuchen mit Honig](/blog/haselnusskuchen-mit-honig-rezept/) besser bedient.
+Wer näher an gut belegten Zutaten bleiben will, greift zu Haselnüssen, etwa in unserem [Haselnusskuchen mit Honig](/blog/haselnusskuchen-mit-honig-rezept/).
 
-> Der Norden hatte keine Zitronen und keine Orangen. Er hatte einen dornigen Strauch an jedem Feldrand, und im Winter war dieser Strauch rot.
+## Nachtisch, Getränk oder Abendessen?
 
-## Nachtisch, Jause oder Abendessen?
-
-In Schweden bleibt das offen, und gerade das macht die Suppe sympathisch. Sie taucht als Nachtisch auf, als Jause am Nachmittag und als heißes Getränk aus der Thermoskanne, und niemand besteht auf einer davon.
-
-Für uns ist sie ein Gericht für den Februar. Die Feiertage sind vorbei, das Licht kommt langsam zurück, und frisches Rotes gibt es am Markt nur, wenn es um die halbe Welt gereist ist. Getrocknete Hagebutten sind günstig, halten im Glas ein Jahr, und das einzige Können, das die Suppe verlangt, ist Geduld mit einem Tuch.
+In Schweden kommt die Suppe meist als Nachtisch auf den Tisch, manchmal als Vorspeise, und man trinkt sie auch. Getrocknete Hagebutten halten im Glas ein Jahr, und das einzige Können, das die Suppe verlangt, ist Geduld mit einem Tuch.
 
 Nach einem schweren Eintopf reichen kleine Portionen, eine Tasse pro Person genügt. Als leichtes Abendessen passt Butterbrot dazu. Noch besser sind unsere [Pfannkuchen aus Gerste](/blog/wikinger-pfannkuchen-gerste-rezept/) mit etwas Honig.
 
@@ -126,13 +116,23 @@ Bei geschnittenen Schalen ja, dann 45 statt 30 Minuten köcheln. Ganze getrockne
 
 Beides. Im Winter ist warm der Klassiker, aber nicht kochend heiß, denn bei Trinktemperatur schmecken Rahm und Honig deutlicher. Im Sommer kommt sie direkt aus dem Kühlschrank.
 
+### Hat Hagebuttensuppe viel Vitamin C?
+
+Wilde Hagebutten sind sehr reich daran, [Wikipedia](https://en.wikipedia.org/wiki/Rose_hip) nennt rund 426 mg pro 100 g. Je nach Frucht und Produkt schwanken gemessene Werte aber stark, von 0,03 bis 1,3 Prozent. Wie viel nach Trocknen und Kochen in der Schale bleibt, lässt sich für dieses Rezept nicht sagen.
+
 ### Welche Hagebutten sind essbar?
 
 Essbar sind die Früchte wilder Rosen, am häufigsten verwendet werden Hundsrose (*Rosa canina*) und die großen Früchte der Kartoffelrose (*Rosa rugosa*). Früchte von Rosen aus dem Blumenhandel oder von gespritzten Gartenpflanzen gehören nicht auf den Teller. Sammle nur, was du sicher bestimmen kannst.
 
 Diese Suppe ist ein Extra für den Blog, im Kochbuch steht sie nicht. **Wikinger Festmahl** hat dafür unter seinen 141 Rezepten reichlich Süßes mit Honig, vom Beerenkompott bis zu gebackenen Pflaumen. [Zum Kochbuch](/kochbuch/)
 
-Ein Strauch voller Dornen, Früchte voller Juckpulver, und am Ende steht eine Schale mit etwas Weichem, Rotem auf dem Tisch. Wer als Erster auf die Idee kam, das zu kochen, war sehr hungrig oder sehr stur. So oder so: danke.
+## Quellen
+
+- [The Local: Rosehip soup](https://www.thelocal.com/20161104/this-classic-swedish-soup-is-the-perfect-winter-warmer) (Zubereitung, Mandelkekse, Rolle in Schweden)
+- [Skjalden: Nyponsoppa](https://skjalden.com/nyponsoppa/) (Jahreszahl 1749, ohne Quellenangabe)
+- [Tomlinson und Hall, Internet Archaeology 1](https://www.intarch.ac.uk/journal/issue1/tomlinson/part2.html) (Pflanzenreste der Britischen Inseln)
+- [Wikingerschiffsmuseum Roskilde: Food in Viking times (PDF)](https://www.vikingeskibsmuseet.dk/frontend/Dokumenter/Food_2_EN.pdf)
+- [BfR: Fragen und Antworten zum Botulismus](https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus)
 
 *Bildhinweis: Die Fotos in diesem Artikel sind KI-generiert.*
 

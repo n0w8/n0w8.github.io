@@ -15,7 +15,7 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-**Rose hip soup**, *nyponsoppa* in Swedish, is made from dried rose hips that are soaked, simmered for 30 minutes, strained through a fine cloth, lightly thickened and sweetened with honey. It is served warm, with a swirl of cream and toasted hazelnuts, and it is as red as anything you can cook in February. The hands-on time is about 25 minutes. The rest is soaking.
+**Rose hip soup**, *nyponsoppa* in Swedish, is made from dried rose hips that are soaked, simmered for 30 minutes, strained through a fine cloth, lightly thickened and sweetened with honey. It is served warm, with a swirl of cream and toasted hazelnuts. The hands-on time is about 25 minutes. The rest is soaking.
 
 One step is not optional: the straining. Rose hips are full of tiny stiff hairs around the seeds, and those hairs irritate the mouth and throat. An ordinary sieve does not catch them all. A piece of muslin or a nut milk bag does. If you take only one thing from this page, take that.
 
@@ -74,31 +74,21 @@ One step is not optional: the straining. Rose hips are full of tiny stiff hairs 
 - **Dairy free:** oat cream does the job well.
 - **Storage:** 3 days, covered, in the fridge. It thickens as it stands, so add a splash of water when you warm it. It freezes for up to 3 months without the cream.
 
-Because it contains honey, this soup is not for babies under 12 months, even though it is warm: cooking at home does not destroy the spores that can cause infant botulism. And hazelnuts are a common allergen, so ask before you serve it to guests.
+Because it contains honey, this soup is not for babies under 12 months, even though it is warm: the spores that can cause infant botulism are only knocked out above 100°C (212°F), and an ordinary pot never gets there. Hazelnuts are a common allergen, so ask before you serve it to guests.
 
 ## How Old Is Swedish Rose Hip Soup?
 
-Younger than its rustic look suggests. The earliest year we have seen named for *nyponsoppa* is 1749, which puts it in the eighteenth century and not in the Viking Age. That date comes from a single online article, and we have not found the original source behind it. The same article says the soup was served as a dessert with raisins and syrup in the 1800s and was popular all over Sweden by the 1950s. Today it comes in cartons and as a powder, and a lot of Swedes grew up on that version.
+It is not a Viking recipe. The earliest year we have seen named for *nyponsoppa* is 1749. It appears in a single online article that gives no source for it, so treat it with caution. The same article says the soup was served in psychiatric hospitals in the 1800s, as a dessert with raisins and syrup, and that it was popular all over Sweden by the 1950s.
 
-The fruit is a different matter. Wild roses grow all over the North, and people have gathered their hips for a very long time. A survey of plant remains from archaeological sites in the British Isles lists rose hips in every period it covers, from prehistory to the early modern age. For a direct find from a Scandinavian Viking town we have no reliable source, so we do not claim one.
+The fruit is a different matter. A survey of plant remains from archaeological sites in the British Isles lists rose hips in every period it covers, from prehistory to the eighteenth century. An older [compilation of Viking-period food finds from Britain](https://sites.google.com/site/lookingfortheevidencedarkages/home/food-finds-in-britian---viking) lists them for the Coppergate excavation in York. The Viking Ship Museum in Roskilde counts rose hips among the fruits known at the time. It does not name a specific find from Scandinavia, and we have not found one either.
 
-| Claim | Where it stands |
-|---|---|
-| Rose hip soup is a Viking recipe | No. The earliest year we have seen named is 1749. |
-| People ate rose hips long before that | Yes, they turn up in archaeological plant remains from the British Isles in many periods. |
-| Potato starch is traditional | It is today, but potatoes only reached the North in modern times. |
-| Honey belongs in it | Modern recipes use sugar. Honey is our choice, and it was the North's main sweetener before sugar. |
-| It cures colds | No. It is a warm, pleasant soup, nothing more. |
+Two ingredients are newer or simply different. Potatoes only reached the North in modern times, and Swedish recipes sweeten with sugar. The honey is our choice. In the Viking Age, according to the Roskilde museum, it was the only sweetener there was.
 
-What is documented for the Viking Age are other fruits and nuts, such as wild apples, plums and hazelnuts. If you want to stay closer to those, the [hazelnut honey cake](/en/blog/viking-hazelnut-honey-cake/) is the better starting point.
+If you want to stay closer to well-documented ingredients, reach for hazelnuts, for example in our [hazelnut honey cake](/en/blog/viking-hazelnut-honey-cake/).
 
-> The North had no lemons and no oranges. It had a thorny bush at the edge of every field, and in winter that bush was red.
+## Dessert, Drink or Supper?
 
-## Dessert, Snack or Supper?
-
-Swedes leave that open, and it is one of the nice things about this soup. It turns up as a dessert, as an afternoon snack and as a hot drink out of a thermos, and nobody insists on one of them.
-
-For us it is a February dish. The holidays are over, the light is slowly coming back, and there is nothing fresh and red in the market that has not travelled halfway around the world. Dried rose hips are cheap, they keep for a year in a jar, and the only skill the soup asks for is patience with a cloth.
+In Sweden the soup is usually a dessert, sometimes a starter, and people drink it too. Dried rose hips keep for a year in a jar, and the only skill the soup asks for is patience with a cloth.
 
 If you serve it as a dessert after a heavy stew, keep the portions small. A cup each is plenty. As a light supper, put bread and butter next to it. Our [barley pancakes](/en/blog/viking-barley-pancakes-recipe/) with a bit of honey are even better.
 
@@ -126,13 +116,23 @@ With cut shells, yes. Simmer them for 45 minutes instead of 30. Whole dried hips
 
 Both. Warm is the classic in winter, but it should not be boiling hot, since the cream and honey taste of more at drinking temperature. In summer it comes straight from the fridge.
 
+### Is rose hip soup high in vitamin C?
+
+Wild rose hips are very rich in it: [Wikipedia](https://en.wikipedia.org/wiki/Rose_hip) gives about 426 mg per 100 g. Measured values vary a lot between fruits and products, though, from 0.03 to 1.3 percent. How much survives drying and cooking in this recipe is something we cannot tell you.
+
 ### Which rose hips are edible?
 
 The hips of wild roses are edible, and the ones most often used are dog rose (*Rosa canina*) and the large hips of the Japanese rose (*Rosa rugosa*). Never eat hips from florists' roses or sprayed garden plants, and only collect what you can identify with certainty.
 
 This soup is a blog extra, so you will not find it in our cookbook. **Viking Feast** does have a whole chapter's worth of sweet things with honey, from berry compote to baked plums, among its 141 recipes. [See the cookbook](/en/cookbook/)
 
-A bush full of thorns, fruit full of itching powder, and in the end a bowl of something soft and red. Whoever first had the idea of boiling it must have been very hungry or very stubborn. Either way, thank you.
+## Sources
+
+- [The Local: Rosehip soup](https://www.thelocal.com/20161104/this-classic-swedish-soup-is-the-perfect-winter-warmer) (method, almond biscuits, its place in Sweden)
+- [Skjalden: Nyponsoppa](https://skjalden.com/nyponsoppa/) (the 1749 date, given without a source)
+- [Tomlinson and Hall, Internet Archaeology 1](https://www.intarch.ac.uk/journal/issue1/tomlinson/part2.html) (plant remains from the British Isles)
+- [Viking Ship Museum, Roskilde: Food in Viking times (PDF)](https://www.vikingeskibsmuseet.dk/frontend/Dokumenter/Food_2_EN.pdf)
+- [BfR: questions and answers on botulism (in German)](https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus)
 
 *Image note: the photos in this article are AI-generated.*
 

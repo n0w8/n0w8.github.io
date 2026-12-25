@@ -1,6 +1,6 @@
 ---
 title: "Viking Pork and Apple Stew Recipe with Honey"
-description: "Viking pork and apple stew: tender braised shoulder, melted onions, thyme and tart apples added for the last 10 minutes. One pot, 25 minutes of work, serves 6."
+description: "Viking pork and apple stew: tender braised shoulder, melted onions, thyme and tart apples added for the last 10 minutes. Serves 6, ready in about 2.5 hours."
 pubDate: 2026-12-22
 category: "Rezepte"
 tags: ["Viking Recipe", "Stew", "Pork", "Apples", "Honey"]
@@ -17,7 +17,7 @@ draft: false
 
 **Viking pork and apple stew** braises pork shoulder with a mountain of onions, thyme and a splash of cider vinegar for 90 minutes, and only then do tart apple wedges and a spoon of honey go in, for the last 10 minutes. That order is the whole secret. Apples that go in early turn to sauce. Added late, they stay in wedges and keep their acid.
 
-Pork and apple needs no introduction, and most versions of it drift toward cider, cream or mustard. This one stays simple and a little rustic: lard, onions, stock, thyme, fruit. The onions melt down completely and become the sauce. The honey rounds it off at the end instead of sweetening the pot from the start, where it would only burn.
+Pork and apple needs no introduction, and most versions of it drift toward cider, cream or mustard. This one stays simple and a little rustic: lard, onions, stock, thyme, fruit. The onions melt down completely and become the sauce. The honey waits until the end, so some of its aroma survives.
 
 **At a glance**
 
@@ -54,11 +54,11 @@ Pork and apple needs no introduction, and most versions of it drift toward cider
 
 ## The Details That Matter in a Pork and Apple Stew
 
-**The cut.** Shoulder, sold as pork butt or Boston butt in the United States, is threaded with fat and connective tissue. Over low heat that tissue melts into gelatine and gives the sauce its shine. Pork loin has none of it and will be dry after 30 minutes. For food safety, pork needs to reach 145°F (63°C) and rest for three minutes. A braise is aiming for something else: shoulder only becomes tender at around 195°F (90°C), which is why time matters more than temperature here.
+**The cut.** Shoulder, sold as pork butt or Boston butt in the United States, is threaded with fat and connective tissue. Over low heat that tissue melts into gelatine and gives the sauce its shine. Pork loin has very little of it and dries out in a long braise. For food safety, the USDA wants whole cuts of pork to reach 145°F (63°C) and rest for three minutes. A braise passes that mark early. Shoulder only turns tender much later, which is why time matters more than the thermometer here.
 
-**The onions.** Half as much onion as meat sounds excessive. It is not. They shrink to a quarter of their volume, and they are the reason this sauce needs no cream.
+**The onions.** Half as much onion as meat sounds excessive. It is not. They collapse as they cook, and they are the reason this sauce needs no cream.
 
-**The apples.** Choose a firm, sour variety with red skin: Pink Lady, Braeburn, Cortland or Jonagold work well, Boskoop is excellent if you can find it. Mealy or very sweet apples fall apart. Leave the skin on, since it holds the wedge together and looks good.
+**The apples.** Choose a firm variety with some acid. Braeburn, Cortland and Jonagold hold their shape and bring red skin. Granny Smith is sharper, but green. Mealy apples fall apart. Leave the skin on, since it holds the wedge together and looks good.
 
 **The honey.** One tablespoon for six people. You should not be able to taste it as honey. It is there to calm the vinegar.
 
@@ -82,29 +82,19 @@ Pork and apple needs no introduction, and most versions of it drift toward cider
 
 They had both. Whether they put them in the same pot, nobody knows.
 
-The pork is easy. Pig bones turn up regularly in Viking-age rubbish, and in the myths the warriors of Valhalla live on a boar that is boiled every evening and whole again the next day. The apples are confirmed by one of the most famous graves in the North. The Oseberg ship burial in Norway, dated to 834, contained a bucket of wild apples. Those were crab apples: small, hard and very sour. Researchers who have tasted Norway's surviving wild trees describe the fruit as sour and bitter.
+The pork is easy. Excavations turn up plenty of pig bones, and in Snorri's Edda the warriors of Valhalla live on a boar that goes into the pot every day and is whole again by evening. The apples are confirmed by one of the most famous graves in the North. The Oseberg ship burial in Norway, dated to 834, contained a bucket of wild apples. True crab apples measure only about 3 cm (a little over an inch) across, and an expert at the Norwegian research institute NIBIO describes the taste as sour and bitter.
 
-For the combination there is no Viking-age evidence. The Ribe VikingeCenter in Denmark, which cooks with period ingredients every season, says it plainly: "We do not know whether the Vikings ate pork with apples." The pairing does show up in the first printed Danish cookbook, from 1616. That is roughly six hundred years after the Viking Age, and it is the oldest northern reference the museum gives. Its modern descendant is *æbleflæsk*, fried pork with apples and onions, still a favorite in Denmark today.
+For the combination there is no Viking-age evidence. The Ribe VikingeCenter in Denmark admits as much next to its own apple and pork recipe. The early reference it gives is the first printed Danish cookbook, from 1616, more than five hundred years after the Viking Age ended. Danes still make the dish. It is called *æbleflæsk*: fried bacon with apples and onions.
 
-| Question | Honest answer |
-|---|---|
-| Did they have pigs? | Yes, pig bones are well documented. |
-| Did they have apples? | Yes, small wild ones, for example in the Oseberg burial of 834. |
-| Is pork with apples proven? | No, not for the Viking Age. |
-| What is the oldest Danish reference? | A printed cookbook from 1616. |
-| Were the apples like ours? | No. Large, sweet eating apples are the result of later breeding. |
+So call it a plausible dinner. The Viking Ship Museum in Roskilde also counts onions, thyme and honey among the ingredients known at the time, and sour fruit next to fat meat is not an idea that needs a cookbook. If you want to taste how far the originals were from ours, replace one of the three apples with a few crab apples. It will wake you up.
 
-So call it a plausible dinner. The ingredients stood on the same farm in the same autumn, and sour fruit next to fat meat is not an idea that needs a cookbook. If you want to taste how far the originals were from ours, replace one of the three apples with a few crab apples. It will wake you up.
+Nobody knows what the apples in the grave were for. More about the ship, the two women and everything else they were given is in our article on the [Oseberg ship](/en/blog/oseberg-ship/).
 
-> The Oseberg apples were a gift for a journey. Somebody thought that two women on their way to another world would want fruit.
+## A Winter Stew That Works for Guests
 
-More about the ship, the women and everything else they were given is in our article on the [Oseberg ship](/en/blog/oseberg-ship/).
+Winter cooking runs on what keeps: onions, a joint of pork, the last firm apples. This recipe asks for little else.
 
-## Why This Is a February Stew
-
-By February the festive food is long gone and spring vegetables are still weeks away. What you have is what keeps: onions, a joint of pork, the last firm apples. That is precisely this recipe. A cool cellar would hold all of it until March.
-
-It is also a good dish for guests, because the work ends early. Brown the meat, melt the onions, close the lid, and you have an hour and a half to yourself. The apples go in when people are already sitting down. If you would rather serve apple as dessert, our [honey-baked apples](/en/blog/honey-baked-apples/) go into the oven with almost no effort, though both on one evening may be a bit much.
+It suits guests because the work ends early. Brown the meat, melt the onions, close the lid, and you have an hour and a half to yourself. The apples go in when people are already sitting down. If you would rather serve apple as dessert, our [honey-baked apples](/en/blog/honey-baked-apples/) go into the oven with almost no effort, though both on one evening may be a bit much.
 
 ## FAQ
 
@@ -114,7 +104,7 @@ Pork shoulder, also called pork butt or Boston butt. It has enough fat and conne
 
 ### Which apples hold their shape in a stew?
 
-Firm, acidic ones: Braeburn, Pink Lady, Granny Smith, Cortland, Boskoop. Fry the wedges briefly and add them only for the last 10 minutes. McIntosh and very ripe apples collapse into sauce, which tastes fine but looks like porridge.
+Firm ones: Granny Smith, Braeburn, Cortland, Jonagold. Fry the wedges briefly and add them only for the last 10 minutes. Mealy and very ripe apples collapse into sauce, which tastes fine but looks like porridge.
 
 ### Can I make pork and apple stew in a slow cooker?
 
@@ -134,7 +124,13 @@ A teaspoon of apple syrup or a small spoon of maple syrup does the same job. You
 
 You will not find this stew in our cookbook, it is an extra for the blog. **Viking Feast** has 141 other recipes from the northern kitchen, including roast duck with apples and honey-roasted pork for the days when you want something bigger. [See the cookbook](/en/cookbook/)
 
-Meat, onions, fruit, time. Nobody can prove that a Viking ever ate this. But put the pot on the table and see how long the discussion lasts.
+## Sources
+
+- [Ribe VikingeCenter: Apple and pork](https://www.ribevikingecenter.dk/en/meat-dishes/apple-pork) (pig bones, Oseberg apples, the 1616 cookbook)
+- [Science Norway on the Oseberg crab apples](https://sciencenorway.no/biodiversity-trees/a-viking-queen-was-buried-with-a-bucket-of-these-wild-apples-now-researchers-worry-that-their-special-genetic-makeup-will-disappear/2037033)
+- [Viking Ship Museum, Roskilde: Food in Viking times (PDF)](https://www.vikingeskibsmuseet.dk/frontend/Dokumenter/Food_2_EN.pdf)
+- [University of Nebraska-Lincoln: Leftover food safety](https://food.unl.edu/article/leftover-food-safety)
+- Snorri Sturluson, *Gylfaginning*, chapter 38 (the boar Sæhrímnir)
 
 *Image note: the photos in this article are AI-generated.*
 

@@ -1,6 +1,6 @@
 ---
 title: "Schweinefleisch-Eintopf mit Äpfeln: Wikinger-Rezept"
-description: "Schweinefleisch-Eintopf mit Äpfeln: zarte Schulter, geschmolzene Zwiebeln, Thymian und säuerliche Apfelspalten zum Schluss. 25 Minuten Arbeit, 6 Portionen."
+description: "Schweinefleisch-Eintopf mit Äpfeln: zarte Schulter, geschmolzene Zwiebeln, Thymian und säuerliche Apfelspalten zum Schluss. Für 6 Portionen, gut 2,5 Stunden."
 pubDate: 2026-12-22
 category: "Rezepte"
 tags: ["Wikinger Rezept", "Eintopf", "Schwein", "Äpfel", "Honig"]
@@ -17,7 +17,7 @@ draft: false
 
 **Schweinefleisch-Eintopf mit Äpfeln** schmort 90 Minuten mit einem Berg Zwiebeln, Thymian und einem Schuss Apfelessig, und erst für die letzten 10 Minuten kommen säuerliche Apfelspalten und ein Löffel Honig dazu. Diese Reihenfolge ist das ganze Geheimnis. Früh zugegebene Äpfel zerfallen zu Mus. Spät zugegeben bleiben sie Spalten und behalten ihre Säure.
 
-Schwein und Apfel muss man niemandem erklären. Viele Rezepte gehen dann aber in Richtung Cidre, Rahm oder Senf. Dieses bleibt schlicht und ein wenig rustikal: Schmalz, Zwiebeln, Brühe, Thymian, Obst. Die Zwiebeln schmelzen völlig und werden selbst zur Sauce. Der Honig rundet am Ende ab, statt den Topf von Anfang an zu süßen, wo er nur verbrennen würde.
+Schwein und Apfel muss man niemandem erklären. Viele Rezepte gehen dann aber in Richtung Cidre, Rahm oder Senf. Dieses bleibt schlicht und ein wenig rustikal: Schmalz, Zwiebeln, Brühe, Thymian, Obst. Die Zwiebeln schmelzen völlig und werden selbst zur Sauce. Der Honig kommt erst am Ende dazu, damit von seinem Duft etwas übrig bleibt.
 
 **Auf einen Blick**
 
@@ -54,11 +54,11 @@ Schwein und Apfel muss man niemandem erklären. Viele Rezepte gehen dann aber in
 
 ## Worauf es beim Schweinefleisch-Eintopf mit Äpfeln ankommt
 
-**Das Stück.** Schulter ist von Fett und Bindegewebe durchzogen. Bei kleiner Hitze schmilzt das Bindegewebe zu Gelatine und bringt den Glanz in die Sauce. Rücken und Filet haben davon nichts und sind nach 30 Minuten trocken. Sicher gegart ist Schwein nach US-Richtlinie ab 63 °C mit drei Minuten Ruhe, hierzulande werden meist 70 °C im Kern empfohlen. Beim Schmoren geht es aber um etwas anderes: Zart wird Schulter erst bei rund 90 °C, deshalb zählt hier die Zeit mehr als die Temperatur.
+**Das Stück.** Schulter ist von Fett und Bindegewebe durchzogen. Bei kleiner Hitze schmilzt das Bindegewebe zu Gelatine und bringt den Glanz in die Sauce. Rücken und Filet haben davon kaum etwas und werden beim langen Garen trocken. Für die Sicherheit empfiehlt das deutsche Bundesinstitut für Risikobewertung 70 °C an allen Stellen, zwei Minuten lang. Das ist beim Schmoren schnell erreicht. Zart wird Schulter erst deutlich später, deshalb zählt hier die Zeit mehr als das Thermometer.
 
-**Die Zwiebeln.** Halb so viel Zwiebel wie Fleisch klingt übertrieben. Ist es nicht. Sie schrumpfen auf ein Viertel, und ihretwegen kommt die Sauce ohne Rahm aus.
+**Die Zwiebeln.** Halb so viel Zwiebel wie Fleisch klingt übertrieben. Ist es nicht. Sie fallen stark zusammen, und ihretwegen kommt die Sauce ohne Rahm aus.
 
-**Die Äpfel.** Nimm eine feste, saure Sorte mit roter Schale. Boskoop ist ideal, Braeburn, Jonagold und Elstar gehen auch. Mehlige oder sehr süße Äpfel zerfallen. Die Schale bleibt dran, sie hält die Spalte zusammen und sieht gut aus.
+**Die Äpfel.** Nimm eine feste Sorte mit Säure. Braeburn und Jonagold behalten beim Garen ihre Form und bringen rote Schale mit, Granny Smith ist saurer, aber grün. Mehlige Äpfel zerfallen. Die Schale bleibt dran, sie hält die Spalte zusammen und sieht gut aus.
 
 **Der Honig.** Ein Esslöffel für sechs Leute. Herausschmecken soll man ihn nicht. Er beruhigt nur den Essig.
 
@@ -75,36 +75,26 @@ Schwein und Apfel muss man niemandem erklären. Viele Rezepte gehen dann aber in
 - **Mit Gerste:** 100 g Perlgerste und 350 ml zusätzliche Brühe 40 Minuten vor Schluss zugeben, dann ist es ein vollständiges Essen aus einem Topf.
 - **Dicker oder dünner:** Zum Eindicken ein paar Minuten offen köcheln lassen, zum Lockern Brühe zugeben. Glutenfrei wird der Topf ohne Mehl, dann einfach einen Teil der Zwiebeln zerdrücken.
 - **Am Feuer:** Gusseisen funktioniert gut am Rand der Glut. Den Topf alle 15 Minuten ein Stück drehen und die Flüssigkeit im Auge behalten.
-- **Reste:** Zügig abkühlen, innerhalb von 2 Stunden kalt stellen und in 3 bis 4 Tagen aufessen. Am zweiten Tag schmeckt er besser. Sanft auf mindestens 74 °C erhitzen, damit die Äpfel ganz bleiben.
+- **Reste:** Zügig abkühlen, innerhalb von 2 Stunden kalt stellen und in 2 bis 3 Tagen aufessen. Am zweiten Tag schmeckt er besser. Beim Aufwärmen muss alles mindestens 70 °C erreichen und zwei Minuten halten. Langsam erhitzen und wenig rühren, dann bleiben die Äpfel ganz.
 - **Beilage:** dunkles Brot für die Sauce oder unser [Wurzelgemüse aus der Glut](/blog/wurzelgemuese-wikinger-rezept/).
 
 ## Aßen die Wikinger Schwein mit Äpfeln?
 
 Sie hatten beides. Ob beides in denselben Topf kam, weiß niemand.
 
-Beim Schwein ist die Sache einfach. Schweineknochen tauchen in wikingerzeitlichen Abfällen regelmäßig auf, und im Mythos leben die Krieger in Walhall von einem Eber, der jeden Abend gekocht wird und am nächsten Tag wieder heil ist. Die Äpfel belegt eines der berühmtesten Gräber des Nordens: Im norwegischen Oseberg-Grab von 834 lag ein Eimer mit Wildäpfeln. Das waren Holzäpfel, klein, hart und sehr sauer. Forschende, die Früchte der letzten wilden Bäume Norwegens gekostet haben, beschreiben sie als sauer und bitter.
+Beim Schwein ist die Sache einfach. Bei Ausgrabungen kommen viele Schweineknochen zutage, und in Snorris Edda leben die Krieger in Walhall von einem Eber, der jeden Tag gekocht wird und am Abend wieder heil ist. Die Äpfel belegt eines der berühmtesten Gräber des Nordens: Im norwegischen Oseberg-Grab von 834 lag ein Eimer mit Wildäpfeln. Solche Holzäpfel messen nur etwa drei Zentimeter. Am norwegischen Forschungsinstitut NIBIO beschreibt man den Geschmack als sauer und bitter.
 
-Für die Kombination gibt es aus der Wikingerzeit keinen Beleg. Das dänische Ribe VikingeCenter, das jede Saison mit Zutaten der Zeit kocht, sagt offen, man wisse nicht, ob die Wikinger Schweinefleisch mit Äpfeln aßen. Nachweisbar ist die Verbindung im ersten gedruckten dänischen Kochbuch von 1616. Das ist rund sechshundert Jahre nach der Wikingerzeit und der älteste nordische Hinweis, den das Museum nennt. Der heutige Nachfahre heißt *æbleflæsk*, gebratenes Schweinefleisch mit Äpfeln und Zwiebeln, in Dänemark bis heute beliebt.
+Für die Kombination gibt es aus der Wikingerzeit keinen Beleg. Das dänische Ribe VikingeCenter räumt das bei seinem eigenen Apfel-Schwein-Rezept offen ein. Als frühen Nachweis nennt es das erste gedruckte dänische Kochbuch von 1616, also gut fünfhundert Jahre nach dem Ende der Wikingerzeit. Das Gericht gibt es in Dänemark noch immer, es heißt *æbleflæsk*: gebratener Speck mit Äpfeln und Zwiebeln.
 
-| Frage | Ehrliche Antwort |
-|---|---|
-| Hatten sie Schweine? | Ja, Schweineknochen sind gut belegt. |
-| Hatten sie Äpfel? | Ja, kleine wilde, zum Beispiel im Oseberg-Grab von 834. |
-| Ist Schwein mit Apfel bewiesen? | Nein, nicht für die Wikingerzeit. |
-| Was ist der älteste dänische Hinweis? | Ein gedrucktes Kochbuch von 1616. |
-| Waren die Äpfel wie unsere? | Nein. Große, süße Tafeläpfel sind das Ergebnis späterer Zucht. |
+Nennen wir es also ein glaubwürdiges Abendessen. Auch Zwiebeln, Thymian und Honig zählt das Wikingerschiffsmuseum in Roskilde zu den damals bekannten Zutaten, und saures Obst zu fettem Fleisch ist keine Idee, für die man ein Kochbuch braucht. Wer schmecken will, wie weit die Originale von unseren Äpfeln entfernt waren, ersetzt einen der drei durch ein paar Holzäpfel. Das macht wach.
 
-Nennen wir es also ein glaubwürdiges Abendessen. Die Zutaten standen im selben Herbst auf demselben Hof, und saures Obst zu fettem Fleisch ist keine Idee, für die man ein Kochbuch braucht. Wer schmecken will, wie weit die Originale von unseren Äpfeln entfernt waren, ersetzt einen der drei durch ein paar Holzäpfel. Das macht wach.
+Wozu die Äpfel im Grab lagen, weiß übrigens niemand. Mehr über das Schiff, die beiden Frauen und ihre übrigen Beigaben steht in unserem Artikel über das [Oseberg-Schiff](/blog/oseberg-schiff/).
 
-> Die Äpfel von Oseberg waren Proviant für eine Reise. Jemand dachte, dass zwei Frauen auf dem Weg in eine andere Welt Obst haben sollten.
+## Ein Wintertopf, auch für Gäste
 
-Mehr über das Schiff, die beiden Frauen und ihre übrigen Beigaben steht in unserem Artikel über das [Oseberg-Schiff](/blog/oseberg-schiff/).
+Im Winter kocht man mit dem, was sich hält: Zwiebeln, ein Stück Schwein, die letzten festen Äpfel. Mehr braucht dieses Rezept nicht.
 
-## Warum das ein Eintopf für den Februar ist
-
-Im Februar ist das Festessen längst vorbei, und das Frühlingsgemüse lässt noch Wochen auf sich warten. Übrig ist, was sich hält: Zwiebeln, ein Stück Schwein, die letzten festen Äpfel. Genau das ist dieses Rezept. Ein kühler Keller bewahrt alles davon bis März auf.
-
-Für Gäste ist der Topf auch gut geeignet, weil die Arbeit früh vorbei ist. Fleisch anbraten, Zwiebeln schmelzen, Deckel drauf, dann gehören anderthalb Stunden dir. Die Äpfel kommen hinein, wenn die Leute schon am Tisch sitzen. Wer Äpfel lieber als Nachtisch serviert: Unsere [gebackenen Äpfel mit Honig](/blog/gebackene-aepfel-mit-honig/) machen fast keine Arbeit. Beides an einem Abend wäre vielleicht etwas viel.
+Für Gäste eignet sich der Topf, weil die Arbeit früh vorbei ist. Fleisch anbraten, Zwiebeln schmelzen, Deckel drauf, dann gehören anderthalb Stunden dir. Die Äpfel kommen hinein, wenn die Leute schon am Tisch sitzen. Wer Äpfel lieber als Nachtisch serviert: Unsere [gebackenen Äpfel mit Honig](/blog/gebackene-aepfel-mit-honig/) machen fast keine Arbeit. Beides an einem Abend wäre vielleicht etwas viel.
 
 ## Häufige Fragen
 
@@ -114,7 +104,7 @@ Schulter oder Nacken (Schopf). Beide haben genug Fett und Bindegewebe, um auch n
 
 ### Welche Äpfel zerfallen beim Kochen nicht?
 
-Feste, säurereiche Sorten wie Boskoop, Braeburn, Elstar oder Granny Smith, wenn man sie kurz anbrät und erst für die letzten 10 Minuten zugibt. Mehlige und sehr reife Äpfel werden zu Mus. Das schmeckt gut, sieht aber aus wie Brei.
+Feste Sorten wie Braeburn, Jonagold oder Granny Smith, wenn man sie kurz anbrät und erst für die letzten 10 Minuten zugibt. Mehlige und sehr reife Äpfel werden zu Mus. Das schmeckt gut, sieht aber aus wie Brei.
 
 ### Geht der Eintopf im Slow Cooker?
 
@@ -134,7 +124,13 @@ Ein Teelöffel Apfeldicksaft oder ein kleiner Löffel Ahornsirup erledigt diesel
 
 In unserem Kochbuch steht dieser Eintopf nicht, er ist ein Extra für den Blog. **Wikinger Festmahl** enthält 141 andere Rezepte der nordischen Küche, darunter Entenbraten mit Äpfeln und Schweinebraten mit Honig für Tage, an denen es größer sein darf. [Zum Kochbuch](/kochbuch/)
 
-Fleisch, Zwiebeln, Obst, Zeit. Beweisen kann niemand, dass ein Wikinger das je gegessen hat. Aber stell den Topf auf den Tisch und schau, wie lange die Diskussion dauert.
+## Quellen
+
+- [Ribe VikingeCenter: Apple and pork](https://www.ribevikingecenter.dk/en/meat-dishes/apple-pork) (Schweineknochen, Oseberg-Äpfel, Kochbuch von 1616)
+- [Science Norway: die Wildäpfel von Oseberg](https://sciencenorway.no/biodiversity-trees/a-viking-queen-was-buried-with-a-bucket-of-these-wild-apples-now-researchers-worry-that-their-special-genetic-makeup-will-disappear/2037033)
+- [Wikingerschiffsmuseum Roskilde: Food in Viking times (PDF)](https://www.vikingeskibsmuseet.dk/frontend/Dokumenter/Food_2_EN.pdf)
+- [BfR: Vorkochen für mehrere Tage](https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/) (Temperaturen, Aufbewahrung)
+- Snorri Sturluson, *Gylfaginning*, Kapitel 38 (der Eber Sæhrímnir)
 
 *Bildhinweis: Die Fotos in diesem Artikel sind KI-generiert.*
 
