@@ -1,7 +1,7 @@
 ---
 title: "Viking Inheritance Law: Odal, Land and Family Honor"
 description: "Viking inheritance law and odal explained: who owned the land, who could inherit, sell or buy it back? What the law codes and sagas really tell us."
-pubDate: 2026-01-01
+pubDate: 2026-12-25
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Viking Age", "Viking Law", "Longhouse", "Thing Assembly", "Iceland"]
 heroImage: "/images/library/alltag/longhouse.jpg"

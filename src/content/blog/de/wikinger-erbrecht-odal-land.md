@@ -1,7 +1,7 @@
 ---
 title: "Wikinger Erbrecht: Odal, Land und Familienehre"
 description: "Wikinger Erbrecht und Odal erklärt: Wem gehörte das Land, wer durfte erben, verkaufen oder zurückkaufen? Was Gesetzestexte und Sagas wirklich belegen."
-pubDate: 2026-01-01
+pubDate: 2026-12-25
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikingerzeit", "Wikinger Recht", "Langhaus", "Thing", "Island"]
 heroImage: "/images/library/alltag/longhouse.jpg"
