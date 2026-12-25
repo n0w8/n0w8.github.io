@@ -93,6 +93,7 @@ const text = t(rezept ? 'playlist.text.recipe' : 'playlist.text');
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    min-height: 44px;
     font-family: var(--font-title);
     font-size: 0.85rem;
     padding: 0.5rem 1rem;
@@ -108,7 +109,7 @@ const text = t(rezept ? 'playlist.text.recipe' : 'playlist.text');
     background: rgba(201, 162, 90, 0.1);
     color: var(--color-bronze-bright);
   }
-  .pl-more { font-family: var(--font-title); font-size: 0.88rem; letter-spacing: 0.05em; color: var(--color-bronze); padding: 0.4rem 0; }
+  .pl-more { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--font-title); font-size: 0.88rem; letter-spacing: 0.05em; color: var(--color-bronze); padding: 0.4rem 0; }
   .pl-more:hover { color: var(--color-bronze-bright); }
 
   @media (max-width: 560px) {

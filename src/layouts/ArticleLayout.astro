@@ -374,7 +374,7 @@ const rezeptTeile = istRezept && kastenTeile ? teileNachRezept(kastenTeile[1]) :
   }
   .toc-list a:hover { color: var(--color-bronze-bright); text-shadow: var(--glow-bronze); }
 
-  .prose { font-size: 1.12rem; }
+  .prose { font-size: 1.12rem; scroll-margin-top: 96px; } /* Abstand fuer das Sprungziel id="rezept" */
   .prose :global(p) { margin: 0 0 1.5rem; }
   .prose :global(h2) { font-size: 1.9rem; margin: 3rem 0 1rem; padding-bottom: 0.5rem; position: relative; scroll-margin-top: 96px; }
   .prose :global(h2)::after { content: ''; position: absolute; left: 0; bottom: 0; width: 60px; height: 2px; background: var(--color-bronze); }
