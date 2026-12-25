@@ -1,7 +1,7 @@
 ---
 title: "Grünkohleintopf mit Haxe: Wikinger-Rezept mit Hafer"
 description: "Grünkohleintopf mit geräucherter Schweinshaxe und Hafergrütze: 25 Minuten Arbeit, sämig ganz ohne Rahm, dazu grober Senf. Das Rezept für sechs Portionen."
-pubDate: 2026-12-22
+pubDate: 2026-12-25
 category: "Rezepte"
 tags: ["Wikinger Rezept", "Eintopf", "Grünkohl", "Schwein", "Wikinger-Küche"]
 heroImage: "/images/viking-kale-stew.jpg"
@@ -147,7 +147,7 @@ Dieser Eintopf ist ein Extra für den Blog und steht nicht im Buch. Wer mehr aus
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-25",
   "prepTime": "PT25M",
   "cookTime": "PT3H15M",
   "totalTime": "PT3H40M",

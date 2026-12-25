@@ -1,7 +1,7 @@
 ---
 title: "Viking Kale Stew Recipe with Smoked Ham Hock"
 description: "Viking kale stew with a smoked ham hock and steel-cut oats: 25 minutes of work, creamy without cream, served with coarse mustard. Full recipe for six."
-pubDate: 2026-12-22
+pubDate: 2026-12-25
 category: "Rezepte"
 tags: ["Viking Recipe", "Stew", "Kale", "Pork", "Viking Kitchen"]
 heroImage: "/images/viking-kale-stew.jpg"
@@ -147,7 +147,7 @@ This stew is a blog extra and not in the book. If you want more from the cauldro
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-25",
   "prepTime": "PT25M",
   "cookTime": "PT3H15M",
   "totalTime": "PT3H40M",
