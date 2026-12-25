@@ -391,8 +391,25 @@ const rezeptTeile = istRezept && kastenTeile ? teileNachRezept(kastenTeile[1]) :
   .prose :global(ul), .prose :global(ol) { margin: 0 0 1.5rem; padding-left: 1.3rem; }
   .prose :global(li) { margin-bottom: 0.5rem; }
   .prose :global(strong) { color: var(--color-parchment); }
-  .prose :global(img) { border-radius: var(--radius); margin: 2rem 0; border: 1px solid var(--color-border); }
+  /* height: auto ist Pflicht: seit 15.12.2026 stehen width/height am Bild, ohne diese
+     Zeile wurden Fotos im Text auf ihre Originalhoehe gestreckt (25.12.2026). */
+  .prose :global(img) { height: auto; border-radius: var(--radius); margin: 2rem 0; border: 1px solid var(--color-border); }
   .prose :global(hr) { border: none; border-top: 1px solid var(--color-border); margin: 2.5rem 0; }
+
+  /* Handy: breite Tabellen seitlich schiebbar, sehr lange Woerter in Ueberschriften
+     trennen. Vorher war beides rechts abgeschnitten und nicht erreichbar (25.12.2026). */
+  @media (max-width: 760px) {
+    .prose :global(table) { display: block; max-width: 100%; overflow-x: auto; }
+    .article-title, .prose :global(h2), .prose :global(h3) {
+      overflow-wrap: break-word;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+      /* nur Woerter ab 16 Buchstaben, kuerzere bleiben ganz */
+      -webkit-hyphenate-limit-before: 8;
+      -webkit-hyphenate-limit-after: 8;
+      hyphenate-limit-chars: 16 6 6;
+    }
+  }
 
   .article-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2.5rem; }
   .tag { font-family: var(--font-title); font-size: 0.85rem; color: var(--color-text-dim); border: 1px solid var(--color-border); padding: 0.25rem 0.75rem; border-radius: 999px; }
