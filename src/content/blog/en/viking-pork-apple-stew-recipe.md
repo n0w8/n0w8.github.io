@@ -1,7 +1,7 @@
 ---
 title: "Viking Pork and Apple Stew Recipe with Honey"
 description: "Viking pork and apple stew: tender braised shoulder, melted onions, thyme and tart apples added for the last 10 minutes. Serves 6, ready in about 2.5 hours."
-pubDate: 2026-12-22
+pubDate: 2026-12-26
 category: "Rezepte"
 tags: ["Viking Recipe", "Stew", "Pork", "Apples", "Honey"]
 heroImage: "/images/viking-pork-apple-stew.jpg"
@@ -148,7 +148,7 @@ You will not find this stew in our cookbook, it is an extra for the blog. **Viki
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-26",
   "prepTime": "PT25M",
   "cookTime": "PT2H10M",
   "totalTime": "PT2H35M",

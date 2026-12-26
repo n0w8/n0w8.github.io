@@ -1,7 +1,7 @@
 ---
 title: "Schweinefleisch-Eintopf mit Äpfeln: Wikinger-Rezept"
 description: "Schweinefleisch-Eintopf mit Äpfeln: zarte Schulter, geschmolzene Zwiebeln, Thymian und säuerliche Apfelspalten zum Schluss. Für 6 Portionen, gut 2,5 Stunden."
-pubDate: 2026-12-22
+pubDate: 2026-12-26
 category: "Rezepte"
 tags: ["Wikinger Rezept", "Eintopf", "Schwein", "Äpfel", "Honig"]
 heroImage: "/images/viking-pork-apple-stew.jpg"
@@ -148,7 +148,7 @@ In unserem Kochbuch steht dieser Eintopf nicht, er ist ein Extra für den Blog. 
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-26",
   "prepTime": "PT25M",
   "cookTime": "PT2H10M",
   "totalTime": "PT2H35M",
