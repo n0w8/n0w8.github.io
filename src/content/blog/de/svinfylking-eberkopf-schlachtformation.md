@@ -1,7 +1,7 @@
 ---
 title: "Svinfylking: Gab es den Eberkopf der Wikinger wirklich?"
 description: "Die Svinfylking soll Odin selbst gelehrt haben. Was die Quellen von Tacitus bis Saxo über den Eberkopf der Wikinger wirklich sagen und was Legende ist."
-pubDate: 2026-01-01
+pubDate: 2026-12-26
 category: "Krieger & Schlachten"
 tags: ["Schildwall", "Krieger", "Wikingerzeit", "Wikinger Waffen", "Schlachttaktik", "Odin"]
 heroImage: "/images/library/schlachten/warrior-ridge.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Svinfylking: Did the Viking Boar's Head Formation Exist?"
 description: "Odin himself is said to have taught the svinfylking. What the sources from Tacitus to Saxo really say about the boar's head formation, and what remains legend."
-pubDate: 2026-01-01
+pubDate: 2026-12-26
 category: "Krieger & Schlachten"
 tags: ["Shield Wall", "Warriors", "Viking Age", "Viking Weapons", "Battle Tactics", "Odin"]
 heroImage: "/images/library/schlachten/warrior-ridge.jpg"
