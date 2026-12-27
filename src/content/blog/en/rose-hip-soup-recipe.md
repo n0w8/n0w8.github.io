@@ -1,7 +1,7 @@
 ---
 title: "Rose Hip Soup Recipe: Swedish Nyponsoppa with Honey"
 description: "Rose hip soup the Swedish way: dried hips, honey, cream and toasted hazelnuts. How to strain out the fine hairs, plus a hot drink version and its history."
-pubDate: 2026-12-22
+pubDate: 2026-12-27
 category: "Rezepte"
 tags: ["Viking Kitchen", "Soup", "Honey", "Dessert", "Rose Hips"]
 heroImage: "/images/rose-hip-soup.jpg"
@@ -150,7 +150,7 @@ This soup is a blog extra, so you will not find it in our cookbook. **Viking Fea
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-27",
   "prepTime": "PT8H15M",
   "cookTime": "PT40M",
   "totalTime": "PT8H55M",

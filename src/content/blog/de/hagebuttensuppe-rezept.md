@@ -1,7 +1,7 @@
 ---
 title: "Hagebuttensuppe: Rezept für schwedische Nyponsoppa"
 description: "Hagebuttensuppe auf schwedische Art: getrocknete Hagebutten, Honig, Rahm und geröstete Haselnüsse. So siebst du die feinen Härchen heraus, Schritt für Schritt."
-pubDate: 2026-12-22
+pubDate: 2026-12-27
 category: "Rezepte"
 tags: ["Wikinger-Küche", "Suppe", "Honig", "Dessert", "Hagebutte"]
 heroImage: "/images/rose-hip-soup.jpg"
@@ -150,7 +150,7 @@ Diese Suppe ist ein Extra für den Blog, im Kochbuch steht sie nicht. **Wikinger
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-27",
   "prepTime": "PT8H15M",
   "cookTime": "PT40M",
   "totalTime": "PT8H55M",
