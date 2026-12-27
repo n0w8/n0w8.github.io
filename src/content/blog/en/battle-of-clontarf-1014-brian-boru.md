@@ -1,7 +1,7 @@
 ---
 title: "Battle of Clontarf 1014: A Victory That Cost a King"
 description: "The Battle of Clontarf on Good Friday 1014 was not Irish against Vikings. Who actually fell, what the sources say, and what survived of Brian Boru's rule."
-pubDate: 2026-01-01
+pubDate: 2026-12-27
 category: "Krieger & Schlachten"
 tags: ["Clontarf", "Brian Boru", "Dublin", "Ireland", "Battle", "Viking Age"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"

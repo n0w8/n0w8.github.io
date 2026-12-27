@@ -1,7 +1,7 @@
 ---
 title: "Schlacht von Clontarf 1014: Sieg mit tödlichem Preis"
 description: "Die Schlacht von Clontarf am Karfreitag 1014 war kein Kampf Iren gegen Wikinger. Wer wirklich fiel, was die Quellen sagen und was von Brian Boru bleibt."
-pubDate: 2026-01-01
+pubDate: 2026-12-27
 category: "Krieger & Schlachten"
 tags: ["Clontarf", "Brian Boru", "Dublin", "Irland", "Schlacht", "Wikingerzeit"]
 heroImage: "/images/library/schlachten/axe-sword.jpg"
