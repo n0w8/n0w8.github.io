@@ -2721,13 +2721,16 @@
     },
     {
       "translationKey": "wikinger-gefeilte-zaehne",
-      "status": "todo",
+      "status": "done",
       "category": "Alltag & Kultur",
       "artistKey": "domsgard",
       "keyword_de": "wikinger gefeilte zähne",
       "keyword_en": "viking filed teeth",
       "title_de": "Gefeilte Zähne der Wikinger: Was die Furchen verraten",
-      "title_en": "Viking Filed Teeth: What the Grooves Reveal"
+      "title_en": "Viking Filed Teeth: What the Grooves Reveal",
+      "queuedDate": "2026-12-28",
+      "slug_de": "wikinger-gefeilte-zaehne",
+      "slug_en": "viking-filed-teeth"
     },
     {
       "translationKey": "rollo-normandie-911",
