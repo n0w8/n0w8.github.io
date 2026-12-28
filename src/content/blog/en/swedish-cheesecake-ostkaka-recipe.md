@@ -1,7 +1,7 @@
 ---
 title: "Swedish Cheesecake: Ostkaka Recipe with Honey"
 description: "Swedish cheesecake (ostkaka) without crust, flour or refined sugar: cottage cheese, eggs, cream, honey and hazelnuts, baked for 45 minutes, with berries."
-pubDate: 2026-12-22
+pubDate: 2026-12-28
 category: "Rezepte"
 tags: ["Viking Kitchen", "Honey", "Dessert", "Cake", "Baking"]
 heroImage: "/images/swedish-ostkaka.jpg"
@@ -154,7 +154,7 @@ No crust, no springform pan, no water bath, no waiting overnight. Just a warm di
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-28",
   "prepTime": "PT15M",
   "cookTime": "PT45M",
   "totalTime": "PT1H20M",

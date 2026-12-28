@@ -1,7 +1,7 @@
 ---
 title: "Ostkaka: schwedischer Käsekuchen ohne Boden (Rezept)"
 description: "Ostkaka, der schwedische Käsekuchen ohne Boden und Mehl: körniger Frischkäse, Eier, Rahm, Honig statt Zucker und Haselnüsse, 45 Minuten gebacken."
-pubDate: 2026-12-22
+pubDate: 2026-12-28
 category: "Rezepte"
 tags: ["Wikinger-Küche", "Honig", "Dessert", "Kuchen", "Backen"]
 heroImage: "/images/swedish-ostkaka.jpg"
@@ -154,7 +154,7 @@ Kein Boden, keine Springform, kein Wasserbad, kein Warten über Nacht. Nur eine 
     "@type": "Organization",
     "name": "Nordweg"
   },
-  "datePublished": "2026-12-22",
+  "datePublished": "2026-12-28",
   "prepTime": "PT15M",
   "cookTime": "PT45M",
   "totalTime": "PT1H20M",
