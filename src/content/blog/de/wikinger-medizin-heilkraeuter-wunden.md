@@ -1,7 +1,7 @@
 ---
 title: "Wikinger-Medizin: Wie behandelte man Wunden?"
 description: "Wie heilten Wikinger Wunden und Knochenbrüche? Lauch, Runen, Heilerinnen und Funde zeigen, was belegt ist, was Saga bleibt und was Heilkräuter wirklich konnten."
-pubDate: 2026-01-01
+pubDate: 2026-12-28
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Heilkräuter", "Medizin", "Runen", "Sagas", "Wikingerzeit"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"

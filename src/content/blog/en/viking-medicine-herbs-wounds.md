@@ -1,7 +1,7 @@
 ---
 title: "Viking Medicine: How Were Wounds Treated?"
 description: "How did Vikings treat wounds and broken bones? Leeks, runes, female healers and skeletons show what is documented, what is saga, and what herbs really did."
-pubDate: 2026-01-01
+pubDate: 2026-12-28
 category: "Alltag & Kultur"
 tags: ["Viking daily life", "Healing herbs", "Medicine", "Runes", "Sagas", "Viking Age"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"
