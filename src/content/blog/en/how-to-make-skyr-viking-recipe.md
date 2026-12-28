@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT12H"
+  totalTime: "PT18H"
+  yield: "about 800 g skyr"
 ---
 
 Walk into any supermarket today and you will find skyr sitting somewhere between the yogurt and the cottage cheese, usually wearing a label that shouts about protein and Iceland. What the label never tells you is that this quiet white tub holds one of the oldest foods of the North. Norse settlers carried skyr across the Atlantic in the 9th century, and on their island at the edge of the habitable world it survived, almost unchanged, for more than a thousand years. Here is the part we love most: learning how to make skyr takes exactly three ingredients - milk, a starter cup of skyr, and patience. No machines, nothing exotic.

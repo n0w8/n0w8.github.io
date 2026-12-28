@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Musik zur Kaffeestunde"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT35M"
+  totalTime: "PT50M"
+  yield: "1 Kastenkuchen, ca. 10 Scheiben"
 ---
 
 Zucker kannte der Norden nicht - wer süß backen wollte, brauchte Honig. Und genau deshalb schmeckt dieser Kuchen so, wie Süßes vor tausend Jahren geschmeckt hat: warm, blumig, ehrlich. Fünf Zutaten, eine Kastenform, keine Schnörkel. Direkt aus unserem Kochbuch **Wikinger Festmahl**.
@@ -65,20 +70,27 @@ Mit Roggenmehl wird der Kuchen dunkler und würziger - näher am Original. Noch 
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Honig, Ei und Butter verrühren",
       "text": "Honig, Ei und Butter verrühren."
     },
     {
       "@type": "HowToStep",
+      "name": "Teig anrühren",
       "text": "Mehl und Backpulver dazugeben und zu einem Teig verarbeiten."
     },
     {
       "@type": "HowToStep",
+      "name": "In der Kastenform backen",
       "text": "In eine Kastenform füllen und bei 180 °C ca. 35 Minuten backen."
     },
     {
       "@type": "HowToStep",
+      "name": "Abkühlen und servieren",
       "text": "Abkühlen lassen und servieren."
     }
-  ]
+  ],
+  "prepTime": "PT15M",
+  "totalTime": "PT50M",
+  "recipeYield": "1 Kastenkuchen, ca. 10 Scheiben"
 }
 </script>

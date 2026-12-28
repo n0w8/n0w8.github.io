@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT1H"
+  cookTime: "PT3H"
+  yield: "10 litres (about 20 half-litre bottles)"
 ---
 
 Picture a Norse hall and you probably picture mead going round in drinking horns. The truth is more ordinary. What the North drank day in and day out was ale: cloudy barley beer, sometimes thin, sometimes strong, brewed not in a brewery but in a kettle on the farm, usually by the woman who ran the household. This Viking ale brewing recipe walks that road back - malt, juniper, honey and patience. It is no fantasy potion from a television series but an honest reconstruction from what archaeology and written sources actually support, and it tastes surprisingly good.

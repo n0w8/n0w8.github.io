@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Rætur Yggdrasils - Roots of Yggdrasil"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT35M"
+  totalTime: "PT2H25M"
+  yield: "1 Laib (8 Scheiben)"
 ---
 
 Mitten im dunkelsten Teil des nordischen Winters, wenn die Tage kaum mehr als ein paar Stunden Licht boten, feierten die Nordmänner ihr wichtigstes Fest: **Jól**, das Julfest zur Wintersonnenwende. Es war weit mehr als nur ein üppiges Essen - Jól markierte den symbolischen Wendepunkt des Jahres, den Moment, in dem die Dunkelheit ihren Höhepunkt überschritten hatte und die Tage wieder länger wurden. Gefeiert wurde mit Opfergaben, Trinksprüchen und einem Festmahl, das mehrere Tage dauern konnte.

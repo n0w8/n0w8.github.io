@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT45M"
+  totalTime: "PT1H20M"
+  yield: "8 Portionen"
 ---
 
 **Ostkaka**, der schwedische Käsekuchen, hat keinen Boden, braucht kein Mehl und wird in dieser Version nur mit Honig gesüßt: Körniger Frischkäse, Eier, Rahm, Honig und Haselnüsse wandern in eine Form und backen rund 45 Minuten bei 175 °C. Gegessen wird er lauwarm, direkt aus der Form, mit warmen Himbeeren.

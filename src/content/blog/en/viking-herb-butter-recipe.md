@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT20M"
+  totalTime: "PT30M"
+  yield: "250 g herb butter"
 ---
 
 Most compound butter recipes start in the wrong place: with a block of butter from the shop. This Viking herb butter recipe starts one step earlier, with a jar of cream and ten minutes of shaking, because that is where it gets interesting. Watch cream break into a golden lump and a puddle of buttermilk once, and you will never look at a 250 gram block the same way again. In the Norse world that transformation was a weekly chore and a form of wealth at once. Butter kept a household alive through winter, so it was salted hard, packed tight, and flavoured with whatever grew around the farm.

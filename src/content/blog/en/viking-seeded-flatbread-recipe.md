@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT35M"
+  cookTime: "PT25M"
+  totalTime: "PT60M"
+  yield: "8 flatbreads"
 ---
 
 Ovens were a luxury on a Norse farm. Almost nobody had one, which is exactly why this Viking seeded flatbread recipe asks for none either. A hot stone slab, a heavy cast-iron pan, or a grill grate over glowing coals will do the whole job. What comes off the heat is not a risen loaf but a thin, seed-packed round that snaps when you break it, tastes deeply nutty, and keeps for weeks.

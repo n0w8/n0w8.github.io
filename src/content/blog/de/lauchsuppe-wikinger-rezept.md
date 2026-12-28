@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT60M"
+  totalTime: "PT75M"
+  yield: "4 Portionen"
 ---
 
 Zwiebel und Lauch fehlen in keiner Rekonstruktion der Wikingerküche, und trotzdem stehen sie fast nie im Mittelpunkt. Sie liegen immer daneben: im Eintopf, unter dem Braten, als Beiwerk zum Fisch. Dabei gibt es im Altnordischen kaum ein Pflanzenwort, das so weit vorne steht wie *laukr*. Dieses Lauchsuppe-Rezept nach Wikinger-Art dreht das Verhältnis um und macht die beiden Zwiebelgewächse zur Hauptsache: ein Kessel, reichlich Butter, eine Handvoll Gerste, zwei dicke Stangen Lauch und drei Zwiebeln, langsam weich geschmort, bis die Schärfe in Süße kippt.

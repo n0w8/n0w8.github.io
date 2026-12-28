@@ -10,6 +10,11 @@ readingTime: 7
 translationKey: "viking-fish-recipe"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT5M"
+  totalTime: "PT15M"
+  yield: "2 Fladenbrote"
 ---
 
 Kein Handwerk entschied im Norden so oft über Leben und Tod wie das Haltbarmachen von Fisch. Wer im Herbst genug Fisch räuchern, salzen oder fermentieren konnte, überstand den Winter - und wer genug getrockneten oder gesalzenen Fisch an Bord hatte, überstand auch die wochenlange Überfahrt nach Island oder Grönland. Dieses Wikinger Fischrezept zeigt, was am Ende dieser jahrhundertealten Konservierungskunst stand: Räucherlachs auf knusprigem Fladenbrot, mit Zwiebelringen und frischem Dill, fertig in gut fünfzehn Minuten. Bevor es an den Herd geht, lohnt sich aber ein Blick auf die eigentliche Handwerkskunst dahinter, denn sie ist der spannendere Teil dieser Geschichte.

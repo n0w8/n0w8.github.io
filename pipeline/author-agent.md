@@ -146,3 +146,42 @@ wo sie strenger sind.
 11. Bei Ueberarbeitung bestehender Artikel `updatedDate: JJJJ-MM-TT`
     direkt nach pubDate setzen; pubDate, Dateiname und translationKey nie
     aendern.
+
+## Nachtrag 28.12.2026: Rezept-Markup braucht Namen, Zeiten UND das Frontmatter
+
+Die Google Search Console hat zwei Maengel gemeldet ("Feld name fehlt in
+recipeInstructions", "Feld prepTime fehlt"). Betroffen waren 14 Rezepte. Beim
+Nachsehen kam ein groesseres Problem heraus: Zeiten und Portionen standen bei
+ALLEN 82 Rezepten nur im JSON-LD und waren auf der Seite nirgends zu lesen.
+Google verlangt aber, dass markierte Daten fuer Besucher sichtbar sind.
+
+Fuer jedes neue Rezept gilt deshalb:
+
+1. **Jeder Schritt in `recipeInstructions` braucht ein `name`**, nicht nur
+   `text`. Der Name ist ein kurzes Handlungswort, zwei bis fuenf Woerter:
+   `{ "@type": "HowToStep", "name": "Teig anruehren", "text": "Mehl und ..." }`
+   Nicht einfach den Satzanfang abschneiden, das ergibt Unsinn wie "Bei 180 Grad ca".
+
+2. **Diese Felder gehoeren ins JSON-LD**: `prepTime`, `cookTime`, `totalTime`,
+   `recipeYield`, dazu die Pflichtfelder `name`, `image`, `recipeIngredient`,
+   `recipeInstructions`. Zeiten als ISO-8601-Dauer: PT20M, PT1H15M, PT3H.
+
+3. **Dieselben Werte gehoeren zusaetzlich ins Frontmatter**, sonst zeigt die
+   Seite sie nicht an:
+   ```
+   recipe:
+     prepTime: "PT15M"
+     cookTime: "PT35M"
+     totalTime: "PT50M"
+     yield: "1 Kastenkuchen, ca. 10 Scheiben"
+   ```
+   RecipeFacts.astro macht daraus den sichtbaren Streifen unter dem Vorspann.
+   Die Werte im Frontmatter und im JSON-LD muessen uebereinstimmen.
+
+4. **Zeiten nicht raten, wenn der Artikeltext sie nennt.** Garzeit steht fast
+   immer in einem Schritt ("ca. 35 Minuten backen"). Vorbereitungszeit und
+   Ergiebigkeit sind redaktionelle Schaetzungen, sie muessen zu den Mengen und
+   Schritten passen.
+
+Pruefen mit: `node scripts/check-recipes.mjs` (meldet jetzt auch fehlende Namen,
+fehlende Zeiten und fehlendes Frontmatter).

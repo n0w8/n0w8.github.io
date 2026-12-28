@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT60M"
+  cookTime: "PT15M"
+  yield: "ca. 5 Liter"
 ---
 
 Met gilt als das Getränk der Wikinger schlechthin. Wer den klassischen Honigwein aber einmal selbst angesetzt hat, merkt schnell, wo sein Problem liegt: Pur schmeckt er rund, süß und erstaunlich eindimensional. Genau da setzt gewürzter Met an. Unser Rezept für gewürzten Met bringt zusammen, was der Norden im Spätsommer ohnehin hergab - dunklen Honig, herbe Beeren und Kräuter vom Moorrand. Das Ergebnis ist kein Sirup mit Alkohol, sondern ein Getränk mit Kante: harzig, mit feiner Bitternote im Abgang und einer Beerensäure, die den Honig endlich in Form bringt.

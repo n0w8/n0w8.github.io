@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT45M"
+  totalTime: "PT1H20M"
+  yield: "8 servings"
 ---
 
 **Swedish cheesecake**, called *ostkaka*, has no crust, no cream cheese and hardly anything in common with the New York kind: cottage cheese, eggs, cream, honey and hazelnuts go into one dish and bake for about 45 minutes at 350°F (175°C). It is eaten lukewarm, straight from the dish, with warm berries. This version is sweetened only with honey and happens to need no flour at all.

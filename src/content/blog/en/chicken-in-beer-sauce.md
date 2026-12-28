@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Music for the evening fire"
 author: "The Nordweg Editorial"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT60M"
+  totalTime: "PT1H15M"
+  yield: "4 servings"
 ---
 
 Not every day was a feast day. On ordinary evenings, Northern tables held whatever farm and pantry could offer - and beer was always part of it. In this recipe from **Viking Feast**, it becomes a dark, malty braising sauce that leaves the chicken meltingly tender. Honest four-ingredient cooking that practically makes itself.
@@ -64,16 +69,22 @@ The darker the beer, the deeper the sauce - a malty dark lager or a smoky cellar
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Brown the chicken",
       "text": "Brown the chicken pieces in oil on all sides."
     },
     {
       "@type": "HowToStep",
+      "name": "Add onions and beer",
       "text": "Add the onions and pour in the beer."
     },
     {
       "@type": "HowToStep",
+      "name": "Season and simmer",
       "text": "Stir in mustard and herbs, then simmer gently for 45 to 60 minutes until tender."
     }
-  ]
+  ],
+  "prepTime": "PT15M",
+  "totalTime": "PT1H15M",
+  "recipeYield": "4 servings"
 }
 </script>

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT60M"
+  totalTime: "PT3H30M"
+  yield: "1 loaf (10 inch / 25 cm loaf pan)"
 ---
 
 Dense, dark, faintly sour, and still moist days after baking: no bread says "the North" quite like a proper rye loaf. This Viking rye bread recipe delivers exactly that - dark rye flour, honey, and buttermilk, baked into a hearty loaf that would not have looked out of place in a 10th-century storehouse. Along the way, you get the real story of rye in Scandinavia, which is stranger than the cliché suggests.

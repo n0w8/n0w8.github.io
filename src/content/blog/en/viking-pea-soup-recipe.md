@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT1H45M"
+  totalTime: "PT2H5M"
+  yield: "4-6 servings"
 ---
 
 Every Thursday, across Sweden and Finland, canteens and army mess halls serve the same lunch: yellow pea soup, a dollop of mustard, pancakes for dessert. It looks like a quaint modern habit. It is anything but. Behind that steaming bowl stands one of the oldest food traditions of the North - and if you follow it back far enough, you land in a Viking longhouse, where a cauldron of peas and smoked pork hung over the fire that never went out. This Viking pea soup recipe brings that cauldron to your stove: dried yellow peas, a piece of smoked pork, root vegetables, herbs, and time. Nothing else required.

@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT1H15M"
+  totalTime: "PT1H35M"
+  yield: "6 servings"
 ---
 
 **Viking chicken soup** needs one pot, about 1 hour 35 minutes and very little attention: bone-in chicken legs simmer with onion, thyme, parsnip and pearl barley until the meat falls off the bone, then a whole bunch of dill goes in at the end. The barley thickens the broth just enough to turn a light soup into dinner for six.

@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT60M"
+  cookTime: "PT15M"
+  yield: "about 5 litres"
 ---
 
 Mead is the drink everyone associates with the Vikings. Anyone who has brewed a batch, though, runs into the same problem: on its own, honey wine tastes round, sweet and oddly flat. That is the gap this spiced mead recipe fills. It brings together what the North handed out anyway in late summer - dark honey, sharp berries, herbs from the bog edge. The result is not syrup with alcohol in it but a drink with edges: resinous, faintly bitter on the finish, with a berry acidity that finally balances the honey.

@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H"
+  totalTime: "PT2H25M"
+  yield: "4 servings"
 ---
 
 Game was never the backbone of the Norse diet. It was luck, and luck does not keep. Bring down a red deer and you suddenly own more meat than a household can eat fresh, with no reliable way of holding it. That contradiction is the whole reason this venison stew recipe exists: lean, stubborn muscle goes into a heavy pot with roots, barley and juniper and stays there for two hours, until it stops resisting the spoon.

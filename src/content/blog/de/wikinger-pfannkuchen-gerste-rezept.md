@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT40M"
+  cookTime: "PT20M"
+  totalTime: "PT1H"
+  yield: "4 Portionen"
 ---
 
 Pfannkuchen aus Gerste klingen nach Notküche, und genau das sind sie nicht. Dieses Wikinger Pfannkuchen Gerste Rezept liefert kleine, dicke, nussig schmeckende Fladen aus der Pfanne, die zusammen mit Honig und Waldbeeren ein überraschend rundes Gericht ergeben. Der historische Teil davon ist ehrlicher, als es die meisten Rezeptseiten behaupten: Gerste war tatsächlich das Hauptgetreide des Nordens, Honig der einzige nennenswerte Süßstoff, und gebacken wurde auf einer flachen Platte über dem offenen Feuer. Ein überliefertes Pfannkuchenrezept aus der Wikingerzeit gibt es dagegen nicht. Was hier steht, ist also eine begründete Rekonstruktion - und ein Teig, der heute zuverlässig gelingt.

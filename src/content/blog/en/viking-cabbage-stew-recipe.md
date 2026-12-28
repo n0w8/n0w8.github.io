@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT70M"
+  totalTime: "PT90M"
+  yield: "4 servings"
 ---
 
 Winter in the North was won or lost in the storage pit, not on the battlefield. Cabbage kept in the cold earth, pork hung in the smoke of the hearth, barley sat in the sack, and everything else was luck. This Viking cabbage stew recipe puts those three survivors into one pot and lets them cook until they stop being separate ingredients: salty, smoky, thick enough to stand a spoon in, and cheap enough that a tenth-century farm could afford it on an ordinary Tuesday.

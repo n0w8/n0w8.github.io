@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Music for the fika hour"
 author: "The Nordweg Editorial"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT35M"
+  totalTime: "PT50M"
+  yield: "1 loaf, about 10 slices"
 ---
 
 The North knew no sugar - anyone who wanted to bake sweet needed honey. Which is exactly why this cake tastes the way sweetness tasted a thousand years ago: warm, floral, honest. Five ingredients, one loaf pan, no frills. Straight from our cookbook **Viking Feast**.
@@ -66,24 +71,32 @@ Rye flour makes the cake darker and spicier - closer to the original. Brush it w
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Mix honey, egg and butter",
       "text": "Mix honey, egg and softened butter until smooth."
     },
     {
       "@type": "HowToStep",
+      "name": "Stir into a batter",
       "text": "Add flour and baking powder, then stir into a batter."
     },
     {
       "@type": "HowToStep",
+      "name": "Fill the loaf pan",
       "text": "Pour into a loaf pan."
     },
     {
       "@type": "HowToStep",
+      "name": "Bake",
       "text": "Bake at 350°F (180°C) for about 35 minutes, until golden and firm."
     },
     {
       "@type": "HowToStep",
+      "name": "Cool and serve",
       "text": "Let cool and serve."
     }
-  ]
+  ],
+  "prepTime": "PT15M",
+  "totalTime": "PT50M",
+  "recipeYield": "1 loaf, about 10 slices"
 }
 </script>

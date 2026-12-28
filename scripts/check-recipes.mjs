@@ -15,6 +15,10 @@ import path from 'node:path';
 
 const strict = process.argv.includes('--strict');
 const PFLICHT = ['name', 'image', 'recipeIngredient', 'recipeInstructions'];
+// Von Google empfohlen. Fehlten sie, kam am 28.12.2026 eine Maengelmeldung der
+// Search Console ("Feld name fehlt in recipeInstructions", "Feld prepTime
+// fehlt") fuer 14 Rezepte. Seitdem werden sie mitgeprueft.
+const EMPFOHLEN = ['prepTime', 'cookTime', 'totalTime', 'recipeYield'];
 
 const probleme = [];
 let rezepte = 0;
@@ -47,6 +51,21 @@ for (const lang of ['de', 'en']) {
     if (!recipe) { probleme.push(`${rel}: KEIN Recipe-Markup`); continue; }
     const fehlt = PFLICHT.filter((k) => !recipe[k] || (Array.isArray(recipe[k]) && !recipe[k].length));
     if (fehlt.length) probleme.push(`${rel}: Recipe-Markup unvollstaendig (${fehlt.join(', ')})`);
+
+    const fehltEmpf = EMPFOHLEN.filter((k) => !recipe[k]);
+    if (fehltEmpf.length) probleme.push(`${rel}: von Google empfohlene Felder fehlen (${fehltEmpf.join(', ')})`);
+
+    // Jeder Zubereitungsschritt braucht einen Namen, sonst meldet die Search
+    // Console "Feld name fehlt in recipeInstructions".
+    const schritte = Array.isArray(recipe.recipeInstructions) ? recipe.recipeInstructions : [];
+    const ohneName = schritte.filter((s) => !s || typeof s !== 'object' || !s.name).length;
+    if (ohneName) probleme.push(`${rel}: ${ohneName} von ${schritte.length} Schritten ohne "name"`);
+
+    // Die Zeiten muessen auch im Frontmatter stehen, sonst zeigt die Seite sie
+    // nicht an und das Markup beschreibt etwas, das kein Besucher sieht.
+    if (!/^recipe:/m.test(md.slice(0, md.indexOf('\n---', 4)))) {
+      probleme.push(`${rel}: Zeiten fehlen im Frontmatter, werden auf der Seite nicht angezeigt`);
+    }
   }
 }
 

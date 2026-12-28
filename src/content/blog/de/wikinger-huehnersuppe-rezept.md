@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT1H15M"
+  totalTime: "PT1H35M"
+  yield: "6 Portionen"
 ---
 
 **Wikinger-Hühnersuppe** braucht einen Topf, rund 1 Stunde 35 Minuten und kaum Aufmerksamkeit: Hühnerkeulen mit Knochen ziehen mit Zwiebel, Thymian, Pastinake und Perlgerste, bis das Fleisch vom Knochen fällt, am Ende kommt ein ganzer Bund Dill hinein. Die Gerste bindet die Brühe gerade so weit, dass aus einer leichten Suppe ein Abendessen für sechs wird.

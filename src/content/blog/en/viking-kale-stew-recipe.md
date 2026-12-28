@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT3H15M"
+  totalTime: "PT3H40M"
+  yield: "6 servings"
 ---
 
 **Viking kale stew** is a smoked ham hock simmered for about 2 1/2 hours until the meat slides off the bone, then a pile of curly kale and coarse oats cooked in that same smoky broth. The oats make it creamy without any cream. It feeds six, costs very little, and needs about 25 minutes of real work.

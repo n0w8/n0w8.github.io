@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT30M"
+  totalTime: "PT50M"
+  yield: "4 Portionen"
 ---
 
 Im März war der Norden arm. Die Vorratsgrube war leergeräumt, das gepökelte Fleisch schmeckte seit Wochen nach sich selbst, und bis zur ersten Ernte lagen noch Monate. Genau in diese Lücke wächst die Brennnessel: früh, überall und in Mengen. Ein Brennnesselsuppe Rezept nach Wikinger-Art ist deshalb kein romantisches Bastelstück, sondern die logische Antwort auf einen zu langen Winter. Heißer Kessel, ein Stück Butter, eine Handvoll Gerste, dazu Grün vom Zaun. Was daraus wird, sättigt und schmeckt zugleich nach dem ersten warmen Tag des Jahres.

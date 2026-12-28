@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Musik zum Festmahl"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT3H"
+  totalTime: "PT3H25M"
+  yield: "6 Portionen"
 ---
 
 Wenn in den Sagas ein Festmahl beschrieben wird, dann dampft in der Mitte der Tafel ein Braten. Wildschwein war für die Nordmänner Jagdbeute und Festessen zugleich - und mit einer Glasur aus Honig, ihrem "flüssigen Gold", wird daraus ein Gericht, das auch heute jede Tafel in eine Methalle verwandelt. Dieses Rezept stammt aus unserem Kochbuch **Wikinger Festmahl** und ist bewusst so gehalten, dass es in jeder modernen Küche gelingt.
@@ -74,24 +79,32 @@ Warum das Wildschwein im Norden heilig war? Der Eber Sæhrímnir wurde in Walhal
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Fleisch einreiben",
       "text": "Das Fleisch mit Öl, Salz und Pfeffer einreiben."
     },
     {
       "@type": "HowToStep",
+      "name": "Scharf anbraten",
       "text": "Im Bräter rundherum scharf anbraten, dann herausnehmen."
     },
     {
       "@type": "HowToStep",
+      "name": "Gemüse anrösten und ablöschen",
       "text": "Zwiebeln und Karotten kurz anrösten, mit Wein oder Met ablöschen."
     },
     {
       "@type": "HowToStep",
+      "name": "Zugedeckt schmoren",
       "text": "Fleisch zurücklegen, Kräuter zugeben und zugedeckt bei 160 °C ca. 2,5 bis 3 Stunden schmoren."
     },
     {
       "@type": "HowToStep",
+      "name": "Glasieren und karamellisieren",
       "text": "Honig und Senf verrühren, den Braten 20 Minuten vor Ende damit bestreichen und unter dem Grill karamellisieren lassen."
     }
-  ]
+  ],
+  "prepTime": "PT25M",
+  "totalTime": "PT3H25M",
+  "recipeYield": "6 Portionen"
 }
 </script>

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT60M"
+  totalTime: "PT3H30M"
+  yield: "1 Laib (Kastenform 25 cm)"
 ---
 
 Dunkel, dicht, leicht säuerlich und nach Tagen noch saftig: Kaum ein Brot passt so gut zum Norden wie ein kräftiger Roggenlaib. Unser Roggenbrot-Rezept nach Wikinger-Art bringt genau das auf den Tisch - mit Honig, Buttermilch und viel dunklem Roggenmehl. Dazu gibt es die echte Geschichte eines Getreides, das im Norden erst spät ankam. Dann aber blieb es für immer.

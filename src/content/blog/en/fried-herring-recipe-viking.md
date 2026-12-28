@@ -13,6 +13,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT14M"
+  totalTime: "PT34M"
+  yield: "4 servings"
 ---
 
 **Fried herring** takes 3 to 4 minutes skin side down and 2 to 3 minutes after turning: pat the fish dry, dredge it in seasoned rye flour, lay it into hot clarified butter and baste it with whole butter at the end. That is the whole method, and the full recipe for four follows right below.

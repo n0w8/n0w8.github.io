@@ -10,6 +10,11 @@ readingTime: 7
 translationKey: "viking-fish-recipe"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT5M"
+  totalTime: "PT15M"
+  yield: "2 flatbreads"
 ---
 
 No craft mattered more for survival in the North than knowing how to make fish last. A household that could smoke, salt, or ferment enough fish in the autumn had a real chance of making it through winter, and a crew that packed enough dried or salted fish had a real chance of surviving the weeks-long crossing to Iceland or Greenland. This Viking smoked fish recipe shows the tasty end result of that centuries-old preservation craft: smoked salmon on crisp flatbread, topped with onion and fresh dill, ready in about fifteen minutes. Before we get to the pan, though, it is worth looking at the actual craft behind it, because that history is the more interesting half of this story.

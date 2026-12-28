@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT3H15M"
+  totalTime: "PT3H40M"
+  yield: "6 Portionen"
 ---
 
 **Grünkohleintopf** nach Wikinger-Art beginnt mit einer geräucherten Schweinshaxe, die rund 2 1/2 Stunden leise köchelt, bis das Fleisch vom Knochen rutscht. In derselben rauchigen Brühe garen danach Grünkohl und grobe Hafergrütze. Der Hafer macht den Topf sämig, ganz ohne Rahm. Das reicht für sechs, kostet wenig und verlangt etwa 25 Minuten echte Arbeit.

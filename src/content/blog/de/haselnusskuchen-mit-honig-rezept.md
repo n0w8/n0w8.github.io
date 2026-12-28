@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT45M"
+  totalTime: "PT1H5M"
+  yield: "12 Stücke"
 ---
 
 Wer im Norden des 9. Jahrhunderts Lust auf etwas Süßes hatte, konnte nicht einfach in den Vorratsschrank greifen. Zucker gab es nicht. Was es gab, waren Bienenstöcke, Waldränder und einen sehr guten Grund, im September aufmerksam durch das Unterholz zu gehen. Aus genau diesen beiden Quellen entsteht unser Haselnusskuchen mit Honig: ein Rezept, das ohne ein einziges Korn Zucker auskommt und trotzdem so satt und blumig schmeckt, dass man versteht, warum Haselnussschalen in fast jeder wikingerzeitlichen Ausgrabung auftauchen. Dazu erzählen wir die Geschichte einer Nuss, die im Norden weit mehr war als ein Knabberzeug.

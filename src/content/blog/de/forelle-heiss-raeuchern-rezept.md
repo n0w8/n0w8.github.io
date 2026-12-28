@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT12H30M"
+  cookTime: "PT1H30M"
+  totalTime: "PT14H"
+  yield: "4 Portionen"
 ---
 
 Eine Forelle heiß zu räuchern verlangt erstaunlich wenig: Salz, Wasser, Geduld und ein Feuer, das mehr Rauch als Hitze abgibt. Genau deshalb ist dieses Grundrezept so verlässlich. Es kommt ohne Spezialgeräte aus, funktioniert im Räucherofen genauso wie im Kugelgrill, und am Ende liegt eine goldbraune, saftige Räucherforelle auf dem Brett, deren Aroma direkt aus der nordischen Vorratswirtschaft stammt. Bevor es an die Salzlake geht, lohnt ein kurzer Blick darauf, warum im Norden über Jahrhunderte geräuchert wurde - und was von den gängigen Vorstellungen darüber wirklich stimmt.

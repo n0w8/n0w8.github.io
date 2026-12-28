@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H10M"
+  totalTime: "PT2H35M"
+  yield: "6 Portionen"
 ---
 
 **Schweinefleisch-Eintopf mit Äpfeln** schmort 90 Minuten mit einem Berg Zwiebeln, Thymian und einem Schuss Apfelessig, und erst für die letzten 10 Minuten kommen säuerliche Apfelspalten und ein Löffel Honig dazu. Diese Reihenfolge ist das ganze Geheimnis. Früh zugegebene Äpfel zerfallen zu Mus. Spät zugegeben bleiben sie Spalten und behalten ihre Säure.

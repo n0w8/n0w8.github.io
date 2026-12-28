@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H"
+  totalTime: "PT2H25M"
+  yield: "4 Portionen"
 ---
 
 Wild war im Norden kein Alltagsessen. Es war Beute, und Beute war unzuverlässig. Wer einen Hirsch erlegte, hatte an diesem Tag mehr Fleisch im Haus, als ein Haushalt frisch verbrauchen konnte, und keine einzige Technik, das lange frisch zu halten. Genau daraus entsteht unser Hirscheintopf: ein Rezept, das mageres Wildfleisch mit Wurzelgemüse, Gerste und Wacholder so lange im Topf lässt, bis aus zähem Muskel etwas wird, das vom Löffel fällt. Zwei Stunden Zeit, ein schwerer Topf, keine Hexerei.

@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT60M"
+  totalTime: "PT75M"
+  yield: "4 servings"
 ---
 
 Onions and leeks turn up in every reconstruction of Norse cooking, and almost never as the point of the dish. They sit at the edge of things: in the stew, under the roast, beside the fish. Yet hardly any plant word in Old Norse carries as much weight as *laukr*. This Viking leek soup recipe flips that around and puts both alliums at the centre: one heavy pot, a generous amount of butter, a handful of barley, two fat leeks and three onions, sweated down slowly until the sharpness turns to sweetness.

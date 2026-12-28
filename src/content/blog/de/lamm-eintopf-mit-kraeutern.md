@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Musik zum Kesselfeuer"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT2H"
+  totalTime: "PT2H20M"
+  yield: "4 Portionen"
 ---
 
 Ein Topf, ein Feuer, Zeit - mehr brauchte die Küche des Nordens nicht. Dieser Lamm-Eintopf ist das vielleicht ehrlichste Gericht der Wikingerzeit: Fleisch vom eigenen Hof, Wurzelgemüse aus dem Garten und ein Strauß frischer Kräuter, der kurz vor dem Servieren alles zum Leben erweckt. Aus unserem Kochbuch **Wikinger Festmahl**, für die moderne Küche übersetzt.
@@ -70,24 +75,32 @@ Der Eintopf schmeckt am zweiten Tag noch besser - die Wikinger ließen den Kesse
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Lamm anbraten",
       "text": "Lammwürfel in einem großen Topf kräftig anbraten."
     },
     {
       "@type": "HowToStep",
+      "name": "Zwiebeln und Lauch andünsten",
       "text": "Zwiebeln und Lauch zugeben und kurz mitdünsten."
     },
     {
       "@type": "HowToStep",
+      "name": "Gemüse zugeben",
       "text": "Karotten und Kartoffeln würfeln und in den Topf geben."
     },
     {
       "@type": "HowToStep",
+      "name": "Mit Brühe köcheln",
       "text": "Mit Brühe aufgießen und 1,5 bis 2 Stunden sanft köcheln lassen."
     },
     {
       "@type": "HowToStep",
+      "name": "Kräuter unterrühren",
       "text": "Vor dem Servieren die frischen Kräuter unterrühren."
     }
-  ]
+  ],
+  "prepTime": "PT20M",
+  "totalTime": "PT2H20M",
+  "recipeYield": "4 Portionen"
 }
 </script>

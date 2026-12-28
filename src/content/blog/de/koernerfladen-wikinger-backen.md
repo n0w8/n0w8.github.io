@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT35M"
+  cookTime: "PT25M"
+  totalTime: "PT60M"
+  yield: "8 Fladen"
 ---
 
 Ein Backofen war auf einem nordischen Hof der Wikingerzeit die große Ausnahme. Wer heute Körnerfladen wie die Wikinger backen will, braucht deshalb auch keinen: Eine heiße Steinplatte, eine schwere Pfanne oder der Rost über der Glut genügen völlig. Was dabei entsteht, ist kein luftiger Laib, sondern ein flacher, kerniger Fladen, der beim Brechen knackt, nussig schmeckt und sich tagelang hält.

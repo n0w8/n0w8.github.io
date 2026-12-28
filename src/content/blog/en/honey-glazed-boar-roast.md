@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Music for the feast"
 author: "The Nordweg Editorial"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT3H"
+  totalTime: "PT3H25M"
+  yield: "6 servings"
 ---
 
 Whenever the sagas describe a feast, a roast steams at the centre of the table. Wild boar was both hunting trophy and festive dish for the Norsemen - and glazed with honey, their "liquid gold", it turns into a meal that makes any modern table feel like a mead hall. This recipe comes from our cookbook **Viking Feast** and is written so it works in any modern kitchen.
@@ -74,24 +79,32 @@ Why was the boar sacred in the North? The boar Sæhrímnir was eaten in Valhalla
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Rub the meat",
       "text": "Rub the meat with oil, salt and pepper."
     },
     {
       "@type": "HowToStep",
+      "name": "Sear the roast",
       "text": "Sear on all sides in a roasting pan, then remove."
     },
     {
       "@type": "HowToStep",
+      "name": "Sauté vegetables and deglaze",
       "text": "Add onions and carrots, sauté briefly, deglaze with wine or mead."
     },
     {
       "@type": "HowToStep",
+      "name": "Braise covered",
       "text": "Return the meat, add the herbs, cover and braise at 325°F (160°C) for 2.5 to 3 hours."
     },
     {
       "@type": "HowToStep",
+      "name": "Glaze and caramelize",
       "text": "Mix honey and mustard, glaze the roast 20 minutes before it is done and caramelize under the broiler."
     }
-  ]
+  ],
+  "prepTime": "PT25M",
+  "totalTime": "PT3H25M",
+  "recipeYield": "6 servings"
 }
 </script>

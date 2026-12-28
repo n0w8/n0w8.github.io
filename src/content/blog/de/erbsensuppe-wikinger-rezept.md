@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT1H45M"
+  totalTime: "PT2H5M"
+  yield: "4-6 Portionen"
 ---
 
 Vom Drachenkopf am Bug erzählen die Sagas, vom Inhalt der Vorratsgrube erzählt kaum jemand. Dabei entschied genau der darüber, ob ein Hof den Winter überstand. Ganz oben im Ranking der Überlebensmittel: die getrocknete Erbse. Die Erbsensuppe der Wikinger war kein Festessen, sondern Alltag im besten Sinne - billig, nahrhaft, monatelang lagerfähig und in einem einzigen Kessel für die ganze Halle gekocht. Unser Rezept holt diesen Eintopf vom Langhaus-Feuer auf den heimischen Herd: gelbe Erbsen, Rauchfleisch, Wurzelgemüse und Kräuter, mehr braucht es nicht.

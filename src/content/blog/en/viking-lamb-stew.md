@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Music for the cauldron fire"
 author: "The Nordweg Editorial"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT2H"
+  totalTime: "PT2H20M"
+  yield: "4 servings"
 ---
 
 One pot, one fire, and time - the kitchen of the North needed nothing more. This lamb stew may be the most honest dish of the Viking age: meat from the farm, root vegetables from the garden, and a handful of fresh herbs stirred in just before serving. From our cookbook **Viking Feast**, translated for the modern kitchen.
@@ -70,24 +75,32 @@ This stew tastes even better on day two - Viking cauldrons rarely went fully emp
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Brown the lamb",
       "text": "Brown the lamb cubes in a large pot."
     },
     {
       "@type": "HowToStep",
+      "name": "Sauté onions and leek",
       "text": "Add onions and leek, sauté briefly."
     },
     {
       "@type": "HowToStep",
+      "name": "Add the vegetables",
       "text": "Dice carrots and potatoes, add to the pot."
     },
     {
       "@type": "HowToStep",
+      "name": "Simmer in broth",
       "text": "Pour in the broth and simmer gently for 1.5 to 2 hours."
     },
     {
       "@type": "HowToStep",
+      "name": "Stir in fresh herbs",
       "text": "Stir in the fresh herbs before serving."
     }
-  ]
+  ],
+  "prepTime": "PT20M",
+  "totalTime": "PT2H20M",
+  "recipeYield": "4 servings"
 }
 </script>

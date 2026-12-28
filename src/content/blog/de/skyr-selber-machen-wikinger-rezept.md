@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT12H"
+  totalTime: "PT18H"
+  yield: "ca. 800 g Skyr"
 ---
 
 Skyr steht heute in jedem Supermarktregal, meist irgendwo zwischen Joghurt und Quark, gern mit dem Etikett "Proteinwunder aus Island". Was das Marketing verschweigt: Dieses unscheinbare weiße Milchprodukt ist einer der ältesten Bestandteile der nordischen Küche überhaupt. Die Wikinger nahmen es im 9. Jahrhundert mit auf ihre Schiffe nach Island, und dort hat es mehr als tausend Jahre praktisch unverändert überlebt. Die noch bessere Nachricht: Skyr selber machen ist überraschend einfach. Du brauchst nur Milch, einen Becher Skyr als Starter und etwas Geduld - keine Spezialmaschine, keine exotischen Zutaten.

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT40M"
+  cookTime: "PT20M"
+  totalTime: "PT60M"
+  yield: "6-8 flatbreads"
 ---
 
 Forget horned helmets and endless feasting: the real everyday life of the Viking Age smelled of smoke, wet timber, and freshly baked flatbread. Bread was the backbone of the Norse kitchen - not as an airy sourdough loaf from an oven, because most farms simply had no bread oven, but as a flat, hearty round baked on a hot stone slab or in an iron pan over the open fire.

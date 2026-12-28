@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import MusicPlayer from '../components/MusicPlayer.astro';
 import BookPromo from '../components/BookPromo.astro';
+import RecipeFacts from '../components/RecipeFacts.astro';
 import KochbuchLeiste from '../components/KochbuchLeiste.astro';
 import PlaylistBox from '../components/PlaylistBox.astro';
 import ArticleByline from '../components/ArticleByline.astro';
@@ -167,6 +168,10 @@ const rezeptTeile = istRezept && kastenTeile ? teileNachRezept(kastenTeile[1]) :
 
     <div class="container container--prose">
       {mitLeiste && <ArticleByline data={data} lang={lang} unterBild={true} />}
+
+      {/* Zeiten und Portionen sichtbar, direkt nach der Zeile mit Autor und Datum.
+          Vorher standen sie nur im Recipe-JSON-LD (28.12.2026). */}
+      {istRezept && <RecipeFacts lang={lang} recipe={data.recipe} />}
 
       {showToc && (
         <details class="toc" open>

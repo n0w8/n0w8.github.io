@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT48H"
+  totalTime: "PT48H30M"
+  yield: "8 servings"
 ---
 
 Learning how to make gravlax takes about twenty minutes of actual work. Salt, sugar, dill and two days in the fridge do everything else. What comes out has never seen heat or smoke, yet it is firm, seasoned and keeps for most of a week: deep orange, silky under the knife, with a green rim of dill along the edge. Before the cure, though, the name is worth a look. It tells a far older and stranger story than the recipe attached to it.

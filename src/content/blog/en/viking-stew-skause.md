@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H"
+  totalTime: "PT2H25M"
+  yield: "4-6 servings"
 ---
 
 Picture a longhouse in winter: snow whipping past outside, inside one long room full of people, animals in the byre, smoke drifting under the roof. And in the middle, hanging from a chain above the open hearth, the iron cauldron quietly bubbling away. What simmered inside was the daily dish of the North: a hearty stew of root vegetables, barley, and whatever farm, forest, and sea happened to provide.

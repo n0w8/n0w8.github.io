@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT10M"
+  totalTime: "PT30M"
+  yield: "about 125 g herb salt (1 jar)"
 ---
 
 **Viking herbs and spices** were mostly home-grown or gathered: dill, mustard, caraway, juniper, cress and coriander, plus wild thyme, angelica and ramsons, with hard-won salt as the most precious seasoning of all. Pepper and cinnamon, by contrast, have left no confirmed trace in Viking Age finds. The details, the evidence and a recipe for a Nordic herb salt follow below.

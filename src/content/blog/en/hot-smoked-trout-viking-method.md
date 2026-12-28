@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT12H30M"
+  cookTime: "PT1H30M"
+  totalTime: "PT14H"
+  yield: "4 servings"
 ---
 
 Hot-smoking a trout asks for surprisingly little: salt, water, patience, and a fire that gives off more smoke than heat. That is why this basic method is so reliable. It needs no specialist gear, works in a smoker and a kettle grill alike, and ends with a golden, juicy fish whose flavour comes straight out of the Norse pantry. First, though, why the North smoked at all, and which parts of the popular story hold up.

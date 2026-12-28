@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Domsgard - Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT1H"
+  cookTime: "PT3H"
+  yield: "10 Liter (ca. 20 Flaschen à 0,5 l)"
 ---
 
 Wer sich die Halle eines nordischen Häuptlings vorstellt, sieht meist Met in Trinkhörnern kreisen. Die Wahrheit ist bodenständiger: Getrunken wurde vor allem Bier. Gerstenbier, trüb, ungefiltert, oft dünn, manchmal stark, und es kam nicht aus einer Brauerei, sondern aus dem Kessel der Hausherrin. Unser Rezept zum Wikinger-Bier brauen führt genau dorthin zurück - zu Malz, Wacholder, Honig und Geduld. Es ist kein Fantasie-Trank aus dem Wikinger-Film, sondern eine ehrliche Rekonstruktion aus dem, was Archäologie und Schriftquellen tatsächlich hergeben. Und es schmeckt erstaunlich gut.

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Calm sounds for the morning"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT5M"
+  cookTime: "PT30M"
+  totalTime: "PT35M"
+  yield: "2-3 servings"
 ---
 
 Think of a Viking Age breakfast, and you should picture a cauldron over the fire and the smell of warm grain. Barley porridge was exactly that: a simple, filling porridge made from pearl barley, simmered in water or milk and sweetened with a spoonful of honey. This was not feast food. It was everyday food, cooked on every farm, in every season, by the servant girl and the farmer himself alike. Unlike the thin, pan-baked [flatbread](/en/blog/viking-flatbread-recipe/) that also came from barley, this porridge needed no fire under a pan, only a pot and patience, and that is exactly what made it the most-cooked dish in the North.

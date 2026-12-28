@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Süße Klänge des Nordens"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT20M"
+  totalTime: "PT30M"
+  yield: "4 Portionen"
 ---
 
 In der nordischen Mythologie hütet die Göttin Idun die Äpfel der Jugend - wer von ihnen isst, altert nicht. Unsere Version kann das leider nicht versprechen, aber sie füllt das Haus mit einem Duft nach Honig, Zimt und gerösteten Nüssen, für den es sich zu leben lohnt. Ein Dessert aus **Wikinger Festmahl**, das in 25 Minuten fertig ist.
@@ -64,24 +69,32 @@ Säuerliche Äpfel halten die Balance zum süßen Honig - je herber der Apfel, d
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Äpfel aushöhlen",
       "text": "Die Äpfel aushöhlen."
     },
     {
       "@type": "HowToStep",
+      "name": "Füllen",
       "text": "Mit Honig, Nüssen und Rosinen füllen."
     },
     {
       "@type": "HowToStep",
+      "name": "Mit Zimt bestreuen",
       "text": "Mit Zimt bestreuen."
     },
     {
       "@type": "HowToStep",
+      "name": "Backen",
       "text": "Bei 180 °C ca. 20 Minuten backen."
     },
     {
       "@type": "HowToStep",
+      "name": "Servieren",
       "text": "Warm servieren, nach Belieben mit etwas Sahne."
     }
-  ]
+  ],
+  "prepTime": "PT10M",
+  "totalTime": "PT30M",
+  "recipeYield": "4 Portionen"
 }
 </script>

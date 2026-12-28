@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Rætur Yggdrasils - Roots of Yggdrasil"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT35M"
+  totalTime: "PT2H25M"
+  yield: "1 loaf (8 slices)"
 ---
 
 In the darkest stretch of the Norse winter, when daylight barely stretched past a few hours, the Norsemen celebrated their most important festival: **Jól**, the Yule feast marking the winter solstice. It was far more than a lavish meal - Jól marked the symbolic turning point of the year, the moment darkness had passed its peak and the days would begin growing longer again. It was celebrated with offerings, ceremonial toasts, and a feast that could stretch on for days.

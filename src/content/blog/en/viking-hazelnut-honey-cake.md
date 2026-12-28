@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT45M"
+  totalTime: "PT1H5M"
+  yield: "12 slices"
 ---
 
 Dig almost anywhere in the Viking world and you will find hazelnut shells. Not swords, not silver, not runestones. Shells. They turn up in the mud of Hedeby, in the rubbish pits of York and by the bucketload under the streets of Dublin, and they say something plain about how people in the North actually ate. Our Viking hazelnut honey cake is built on that evidence: nuts from the woods, honey from the hive, and not a single grain of sugar anywhere in the bowl. It takes about an hour, and it tastes like the North in early autumn.

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Sanfte Klänge zum Morgen"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT5M"
+  cookTime: "PT7M"
+  totalTime: "PT12M"
+  yield: "2 Portionen"
 ---
 
 Bevor ein Tag auf dem Feld, an Bord oder im Schildwall begann, stand im Norden ein Brei auf dem Feuer. Hafer machte satt und stark, wilde Beeren brachten Süße und Farbe - Porridge ist keine moderne Erfindung, sondern ein Erbe des Nordens. Das Rezept aus **Wikinger Festmahl** braucht zehn Minuten und macht jedes Frühstück ein bisschen epischer.
@@ -65,20 +70,27 @@ Im Sommer frische Beeren, im Winter eingekochte - die Nordleute kannten beides. 
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Haferflocken aufkochen",
       "text": "Haferflocken in Milch oder Wasser aufkochen."
     },
     {
       "@type": "HowToStep",
+      "name": "Quellen lassen",
       "text": "Bei kleiner Hitze 5 bis 7 Minuten quellen lassen."
     },
     {
       "@type": "HowToStep",
+      "name": "Süßen und Beeren unterrühren",
       "text": "Mit Honig süßen und die Beeren unterrühren."
     },
     {
       "@type": "HowToStep",
+      "name": "Servieren",
       "text": "Heiß servieren."
     }
-  ]
+  ],
+  "prepTime": "PT5M",
+  "totalTime": "PT12M",
+  "recipeYield": "2 Portionen"
 }
 </script>

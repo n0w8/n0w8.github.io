@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT10M"
+  totalTime: "PT20M"
+  yield: "4 servings"
 ---
 
 No dessert trolley ever rolled through a Norse hall. Yet the people of the Viking Age understood perfectly well that after roast meat, bread and ale, the meal deserves a sweet ending. Their answer used the three things the North handed out freely in late summer: wild berries, honey, and thick soured milk. This Viking berry dessert recipe pulls that trinity into one bowl - forest berries with honey and skyr, half warm compote, half cool cream, done in 20 minutes. And the history behind it is far better documented than you would expect from a pudding.

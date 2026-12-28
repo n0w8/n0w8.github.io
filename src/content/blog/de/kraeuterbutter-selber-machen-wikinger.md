@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT20M"
+  totalTime: "PT30M"
+  yield: "250 g Kräuterbutter"
 ---
 
 Es gibt Rezepte, die kann man kochen, und es gibt Rezepte, die verändern, wie man ein Lebensmittel ansieht. Kräuterbutter selber machen wie die Wikinger gehört in die zweite Kategorie. Denn dabei geht es nicht nur darum, Kräuter in gekaufte Butter zu rühren. Es geht darum, zuerst die Butter selbst herzustellen: Rahm, ein Glas, zehn Minuten Schütteln, und plötzlich schwimmt in der Flüssigkeit ein goldenes Butterkorn. Genau dieser Moment war im Norden vor tausend Jahren Alltag und Reichtum zugleich. Butter war Vorrat, Handelsware und Kalorienspeicher für den Winter. Und weil sie leicht ranzig wird, wurde sie gesalzen und mit dem gewürzt, was rund um den Hof wuchs.

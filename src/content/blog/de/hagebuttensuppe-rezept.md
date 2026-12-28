@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT8H15M"
+  cookTime: "PT40M"
+  totalTime: "PT8H55M"
+  yield: "4 Portionen"
 ---
 
 **Hagebuttensuppe**, auf Schwedisch *nyponsoppa*, entsteht aus getrockneten Hagebutten, die eingeweicht, 30 Minuten gekocht, durch ein feines Tuch gesiebt, leicht gebunden und mit Honig gesüßt werden. Sie kommt warm auf den Tisch, mit einem Klecks Rahm und gerösteten Haselnüssen. Die Arbeitszeit liegt bei etwa 25 Minuten. Der Rest ist Einweichen.

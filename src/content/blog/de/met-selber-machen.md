@@ -12,6 +12,10 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT45M"
+  cookTime: "PT15M"
+  yield: "ca. 5 Liter Met"
 ---
 
 Wenn in den Sagas gefeiert wird, dann fließt Met. Der goldene Honigwein war für die Menschen der Wikingerzeit weit mehr als ein Getränk: Er war Festtagsluxus, Opfergabe und Stoff für Mythen. Und das Beste daran: Du kannst ihn heute noch genauso ansetzen wie vor tausend Jahren - mit nichts als Honig, Wasser, Hefe und Geduld.

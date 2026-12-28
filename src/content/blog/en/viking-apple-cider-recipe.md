@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT1H"
+  cookTime: "PT20M"
+  yield: "about 1.3 gallons (5 litres) of cider"
 ---
 
 There is a week every autumn when the tree gives more than any kitchen can handle. Apples pile up in the grass, the wasps find them first, and sooner or later somebody asks the obvious question: what do we do with all of this? People in the North answered it the same way for centuries. This Viking apple cider recipe asks for almost nothing - juice, yeast, a clean vessel and a few weeks of patience - and it turns a glut of windfalls into something golden that gets better the longer you leave it alone.

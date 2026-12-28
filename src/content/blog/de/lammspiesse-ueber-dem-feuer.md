@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT12M"
+  totalTime: "PT2H37M"
+  yield: "4 Spieße"
 ---
 
 Fleisch am Stiel, direkt über der Glut: Lammspieße über Feuer sind vermutlich das ehrlichste Gericht, das man einer nordischen Küche nachbauen kann. Kein Ofen, keine Pfanne, keine Sauce. Es braucht ein Tier, das im Norden ohnehin auf jeder Weide stand, ein paar Kräuter, die vor der Haustür wuchsen, und eine Glut, die heiß genug ist und nicht mehr flackert. Wie viel davon tatsächlich wikingerzeitlich ist und an welcher Stelle unser Rezept bewusst modern wird, klären wir gleich. Die ehrliche Antwort ist nämlich interessanter als die romantische.

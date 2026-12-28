@@ -12,6 +12,10 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT1H"
+  cookTime: "PT20M"
+  yield: "ca. 5 Liter Apfelmost"
 ---
 
 Es gibt diesen einen Moment im Spätsommer, in dem der Baum mehr hergibt, als jede Küche verarbeiten kann. Die Äpfel liegen im Gras, die Wespen wissen es zuerst, und irgendwann steht die Frage im Raum: Wohin damit? Die Antwort ist seit Jahrhunderten dieselbe. Apfelmost selber machen ist weniger Kunst als Geduld - du brauchst Saft, Hefe, ein sauberes Gefäß und ein paar Wochen Ruhe. Am Ende steht ein Getränk, das goldgelb im Glas leuchtet, nach Herbst schmeckt und mit jeder Woche runder wird.

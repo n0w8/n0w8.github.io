@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT8H15M"
+  cookTime: "PT40M"
+  totalTime: "PT8H55M"
+  yield: "4 servings"
 ---
 
 **Rose hip soup**, *nyponsoppa* in Swedish, is made from dried rose hips that are soaked, simmered for 30 minutes, strained through a fine cloth, lightly thickened and sweetened with honey. It is served warm, with a swirl of cream and toasted hazelnuts. The hands-on time is about 25 minutes. The rest is soaking.

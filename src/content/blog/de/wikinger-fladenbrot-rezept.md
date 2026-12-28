@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT40M"
+  cookTime: "PT20M"
+  totalTime: "PT60M"
+  yield: "6-8 Fladen"
 ---
 
 Vergiss Hörnerhelme und Dauergelage: Der wahre Alltag der Wikingerzeit roch nach Rauch, nassem Holz und frisch gebackenem Fladenbrot. Brot war das Rückgrat der nordischen Küche - nicht als luftiger Sauerteiglaib aus dem Ofen, denn Backöfen waren auf den meisten Höfen schlicht nicht vorhanden, sondern als flacher, herzhafter Fladen von der heißen Steinplatte oder aus der Eisenpfanne über dem offenen Feuer.

@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT70M"
+  totalTime: "PT90M"
+  yield: "4 Portionen"
 ---
 
 Wenn im Norden der erste harte Frost kam, entschied sich am Kessel, wie der Winter verlaufen würde. Kohl lag in der Grube, Speck hing im Rauch, Gerste stand im Sack. Genau aus diesen drei Dingen wird unser Kohleintopf nach Wikinger-Rezept: ein dickes, salzig-rauchiges Kesselgericht, das satt macht und nebenbei die halbe Vorratskammer verwertet. Kein Schnickschnack, kein exotisches Gewürz, nur Zeit und Hitze.

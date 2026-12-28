@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT10M"
+  totalTime: "PT20M"
+  yield: "4 large cups"
 ---
 
 **Non-alcoholic mead** is honey, water and apple juice steeped with juniper for ten minutes and sharpened with a spoonful of cider vinegar: no yeast, no fermentation, ready in about 20 minutes. Strictly speaking it is a honey drink rather than a mead, because real mead only becomes mead when yeast turns the honey into alcohol. In the cup it covers the same ground: golden, honeyed, a little sharp, faintly resinous.

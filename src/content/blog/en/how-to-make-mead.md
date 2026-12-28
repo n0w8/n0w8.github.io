@@ -12,6 +12,10 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT45M"
+  cookTime: "PT15M"
+  yield: "about 5 liters of mead"
 ---
 
 Whenever the sagas describe a feast, mead is flowing. The golden honey wine was far more than a drink to the people of the Viking Age: it was festival luxury, sacred offering, and the stuff of myth. Best of all, you can still make it today exactly the way it was made a thousand years ago - with nothing but honey, water, yeast, and patience.

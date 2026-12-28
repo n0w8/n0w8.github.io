@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H10M"
+  totalTime: "PT2H35M"
+  yield: "6 servings"
 ---
 
 **Viking pork and apple stew** braises pork shoulder with a mountain of onions, thyme and a splash of cider vinegar for 90 minutes, and only then do tart apple wedges and a spoon of honey go in, for the last 10 minutes. That order is the whole secret. Apples that go in early turn to sauce. Added late, they stay in wedges and keep their acid.

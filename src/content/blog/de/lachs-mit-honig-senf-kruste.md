@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Klänge der Fjorde"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT20M"
+  totalTime: "PT30M"
+  yield: "4 Portionen"
 ---
 
 Kein Tier hat den Speiseplan des Nordens so geprägt wie der Lachs. Er wurde geräuchert, getrocknet, gesalzen - und frisch aus dem Fjord einfach über dem Feuer gegart. Unsere Version aus **Wikinger Festmahl** kombiniert ihn mit den zwei großen Aromen der Wikingerküche: Honig und Senf. In 30 Minuten steht er auf dem Tisch.
@@ -65,20 +70,27 @@ Grober Senf und rustikale Brösel machen die Kruste kerniger - so schmeckt sie f
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Filet würzen",
       "text": "Das Filet mit Salz und Pfeffer würzen."
     },
     {
       "@type": "HowToStep",
+      "name": "Kruste aufstreichen",
       "text": "Honig, Senf und Brösel zu einer Paste verrühren und auf den Fisch streichen."
     },
     {
       "@type": "HowToStep",
+      "name": "Backen",
       "text": "Bei 180 °C etwa 20 Minuten backen."
     },
     {
       "@type": "HowToStep",
+      "name": "Garprobe",
       "text": "Die Kruste soll goldbraun und knusprig sein."
     }
-  ]
+  ],
+  "prepTime": "PT10M",
+  "totalTime": "PT30M",
+  "recipeYield": "4 Portionen"
 }
 </script>

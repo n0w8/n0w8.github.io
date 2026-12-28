@@ -13,6 +13,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT14M"
+  totalTime: "PT34M"
+  yield: "4 Portionen"
 ---
 
 **Hering braten** dauert 3 bis 4 Minuten auf der Hautseite und 2 bis 3 Minuten nach dem Wenden: Fisch trocken tupfen, in gewürztem Roggenmehl wenden, in heißes Butterschmalz legen und zum Schluss mit Butter übergießen. Mehr braucht es nicht, das vollständige Rezept für vier Personen steht direkt darunter.

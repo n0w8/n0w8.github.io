@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT30M"
+  totalTime: "PT50M"
+  yield: "4 servings"
 ---
 
 Every farming culture has a hungry season, and in the North it landed in March. The storage pit had been scraped out, the salted meat had long since stopped being interesting, and the barley harvest was still half a year away. Then, right on cue, the nettles came up. This Viking nettle soup recipe is not a piece of costume-drama cooking. It is what you make when the year is at its thinnest and the only reliable green thing in sight is the weed growing against the byre wall: a cauldron, a knob of butter, a handful of barley, and two fistfuls of stinging leaves.

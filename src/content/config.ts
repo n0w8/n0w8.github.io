@@ -28,6 +28,19 @@ const blog = defineCollection({
     kochbuch: z.boolean().default(false),
     draft: z.boolean().default(false),
     readingTime: z.number().optional(),
+    // Zeiten und Ergiebigkeit eines Rezepts, als ISO-8601-Dauer (PT35M, PT2H20M).
+    // Ergaenzt am 28.12.2026: Diese Werte standen bisher AUSSCHLIESSLICH im
+    // Recipe-JSON-LD im Artikeltext und waren fuer Leser nirgends zu sehen.
+    // Google verlangt aber, dass markierte Daten auf der Seite sichtbar sind.
+    // Jetzt stehen sie hier und werden von RecipeFacts.astro ausgegeben.
+    recipe: z
+      .object({
+        prepTime: z.string().optional(),
+        cookTime: z.string().optional(),
+        totalTime: z.string().optional(),
+        yield: z.string().optional(),
+      })
+      .optional(),
   }),
 });
 

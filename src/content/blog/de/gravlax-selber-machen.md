@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT30M"
+  cookTime: "PT24H"
+  totalTime: "PT24H30M"
+  yield: "8 Portionen"
 ---
 
 **Lachs beizen** gelingt mit 80 g Salz, 60 g Zucker und zwei Bund Dill pro Kilo Filet: Nach 24 Stunden im Kühlschrank ist der Lachs mild und zart, nach 48 Stunden fest und kräftig wie klassisches Gravlax. Die aktive Arbeit dauert keine halbe Stunde, und der einzige Schritt, den du nicht auslassen solltest, ist das Einfrieren vorab.

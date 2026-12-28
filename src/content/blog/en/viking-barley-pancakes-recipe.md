@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT40M"
+  cookTime: "PT20M"
+  totalTime: "PT1H"
+  yield: "4 servings"
 ---
 
 Barley has a reputation problem. It sounds like famine food, like something you eat because nothing better grew that year. This Viking barley pancakes recipe is an argument against that: small, thick, nutty griddle cakes that turn into something genuinely good once honey and wild berries land on top. The history is worth stating plainly, because most recipe sites blur it. Barley really was the grain of the North, honey really was the only concentrated sweetener, and baking really did happen on a flat plate over the embers. A written pancake recipe from the Viking Age, however, does not exist. What follows is a reasoned reconstruction, and a batter that works in a modern pan.

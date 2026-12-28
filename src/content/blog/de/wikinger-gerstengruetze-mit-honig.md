@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Ruhige Klänge zum Morgen"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT5M"
+  cookTime: "PT30M"
+  totalTime: "PT35M"
+  yield: "2-3 Portionen"
 ---
 
 Wer an das Frühstück der Wikingerzeit denkt, denkt an einen Kessel über dem Feuer und den Duft von warmem Getreide. Gerstengrütze, auch Gerstenbrei genannt, war genau das: ein einfacher, sättigender Brei aus Gerstengraupen, gekocht in Wasser oder Milch und mit einem Löffel Honig gesüßt. Kein Festessen, sondern Alltagskost - auf jedem Hof, in jeder Jahreszeit, von der Magd bis zum Bauern selbst. Anders als das dünn ausgerollte [Fladenbrot](/blog/wikinger-fladenbrot-rezept/), das ebenfalls aus Gerste entstand, brauchte dieser Brei kein Feuer für die Pfanne, sondern nur einen Topf und Geduld - und genau das machte ihn zum meistgekochten Gericht des Nordens.

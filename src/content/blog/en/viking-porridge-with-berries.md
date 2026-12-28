@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Gentle sounds for the morning"
 author: "The Nordweg Editorial"
 draft: false
+recipe:
+  prepTime: "PT5M"
+  cookTime: "PT7M"
+  totalTime: "PT12M"
+  yield: "2 servings"
 ---
 
 Before a day in the fields, on board or in the shield wall, a pot of porridge stood over the fire in the North. Oats gave strength and lasting fullness, wild berries brought sweetness and colour - porridge is no modern invention, it is a Northern inheritance. This recipe from **Viking Feast** takes ten minutes and makes any breakfast a little more epic.
@@ -65,20 +70,27 @@ Fresh berries in summer, preserved ones in winter - the Norse knew both. A handf
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Bring the oats to a boil",
       "text": "Bring the oats to a boil in milk or water."
     },
     {
       "@type": "HowToStep",
+      "name": "Simmer until creamy",
       "text": "Reduce to low heat and let simmer for 5 to 7 minutes until thick and creamy."
     },
     {
       "@type": "HowToStep",
+      "name": "Sweeten and add berries",
       "text": "Sweeten with honey and stir in the berries."
     },
     {
       "@type": "HowToStep",
+      "name": "Serve",
       "text": "Serve hot."
     }
-  ]
+  ],
+  "prepTime": "PT5M",
+  "totalTime": "PT12M",
+  "recipeYield": "2 servings"
 }
 </script>

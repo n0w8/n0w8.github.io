@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT35M"
+  totalTime: "PT50M"
+  yield: "4 servings"
 ---
 
 Here is a fact that ruins a thousand medieval banquet scenes: no Viking ever ate a potato. For a thousand years before the spud crossed the Atlantic, the North ran on humbler roots - turnips, parsnips, onions - pulled from cold soil, stacked in storage pits, and buried in the dying embers of the longhouse fire until they came out soft, smoky and sweet. This Viking root vegetable recipe brings that ember magic into a modern oven: deeply browned edges, tender centers, a glaze of butter and honey, and a scattering of caraway. It asks almost nothing of you and gives back an absurd amount of flavor.

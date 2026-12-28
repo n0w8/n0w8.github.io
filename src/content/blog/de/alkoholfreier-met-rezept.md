@@ -13,6 +13,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT10M"
+  totalTime: "PT20M"
+  yield: "4 große Becher"
 ---
 
 **Alkoholfreier Met** besteht aus Honig, Wasser und Apfelsaft, zieht zehn Minuten mit Wacholder und bekommt am Ende einen Löffel Apfelessig: ohne Hefe, ohne Gärung, fertig in rund 20 Minuten. Genau genommen ist das ein Honigtrank und kein Met, denn zu Met wird Honigwasser erst, wenn Hefe den Zucker in Alkohol verwandelt. Im Becher geht es trotzdem in dieselbe Richtung: goldgelb, honigduftig, leicht herb, mit einem Hauch Harz.

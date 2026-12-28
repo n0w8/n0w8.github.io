@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT10M"
+  totalTime: "PT35M"
+  yield: "4 servings"
 ---
 
 Every honest Viking mussels recipe begins in the same place: at the line where the tide pulls back twice a day and leaves the rocks bare. No boat, no net, no bait, no gear worth stealing. A pot, a splash of liquid, a handful of herbs and ten minutes of heat is genuinely all it takes to open two kilos of blue mussels and coax out their own salty juice. That frugality is what makes the dish plausible for the ninth-century North. Before we get to scrubbing, it is worth asking what place shellfish really held on these coasts, and what they did not.

@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT35M"
+  totalTime: "PT50M"
+  yield: "4 Portionen"
 ---
 
 Wenn im Langhaus das Feuer herunterbrannte, begann die beste Phase des Kochens. In der grauen, noch glühend heißen Asche garte, was der Norden am zuverlässigsten hervorbrachte: Wurzelgemüse. Rüben, Pastinaken und Zwiebeln waren für die Wikinger das, was für uns heute Kartoffeln sind - billig, lagerfähig, immer da. Unser Rezept holt genau dieses Glut-Aroma in den Backofen: karamellisierte Ränder, weicher Kern, dazu Honig, Butter und Kümmel. Mehr braucht es nicht.

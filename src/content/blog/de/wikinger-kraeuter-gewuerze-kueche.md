@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT20M"
+  cookTime: "PT10M"
+  totalTime: "PT30M"
+  yield: "ca. 125 g Kräutersalz (1 Glas)"
 ---
 
 Ein hartnäckiges Bild will es so: Der Norden aß fade. Grauer Brei, gekochtes Fleisch, ein bisschen Salz, wenn man Glück hatte, und sonst nichts. Wer sich anschaut, welche Pflanzenreste Archäologen aus nordischen Grabungsschichten sieben, kommt zu einem anderen Schluss. Kräuter und Gewürze der Wikinger-Küche gab es sehr wohl - nur eben andere als die, die heute in unserem Regal stehen. Der Norden würzte nicht gar nicht. Er würzte anders.

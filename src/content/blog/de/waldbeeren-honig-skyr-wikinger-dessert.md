@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT10M"
+  cookTime: "PT10M"
+  totalTime: "PT20M"
+  yield: "4 Portionen"
 ---
 
 Durch keine Halle des Nordens rollte je ein Dessertwagen. Und doch kannten die Menschen der Wikingerzeit sehr genau den Moment, in dem nach Braten, Brot und Bier noch etwas Süßes auf den Tisch gehört. Ihre Antwort darauf bestand aus genau drei Dingen, die der Norden im Spätsommer verschwenderisch hergab: wilde Beeren, Honig und dickgelegte Milch. Unser Beeren-Dessert nach Wikinger-Rezept bringt diese Dreifaltigkeit in eine moderne Schale - Waldbeeren mit Honig und Skyr, halb warmes Kompott, halb kühle Creme, fertig in 20 Minuten. Und die Geschichte dahinter ist besser belegt, als man bei einem Nachtisch vermuten würde.

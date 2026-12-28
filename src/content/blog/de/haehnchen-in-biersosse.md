@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Musik zum Feierabend"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT15M"
+  cookTime: "PT60M"
+  totalTime: "PT1H15M"
+  yield: "4 Portionen"
 ---
 
 Nicht jeder Tag war ein Festtag. An gewöhnlichen Abenden kam im Norden auf den Tisch, was Hof und Vorratskammer hergaben - und Bier gehörte immer dazu. In diesem Rezept aus **Wikinger Festmahl** wird daraus eine dunkle, malzige Schmorsoße, die das Hähnchen butterzart macht. Ehrliche Küche mit vier Zutaten, die fast von selbst kocht.
@@ -64,16 +69,22 @@ Je dunkler das Bier, desto tiefer die Soße - ein malziges Dunkel oder ein rauch
   "recipeInstructions": [
     {
       "@type": "HowToStep",
+      "name": "Hähnchen anbraten",
       "text": "Hähnchenstücke rundherum anbraten."
     },
     {
       "@type": "HowToStep",
+      "name": "Mit Bier ablöschen",
       "text": "Zwiebeln dazugeben und mit dem Bier ablöschen."
     },
     {
       "@type": "HowToStep",
+      "name": "Würzen und schmoren",
       "text": "Mit Senf und Kräutern würzen und 45 bis 60 Minuten sanft schmoren."
     }
-  ]
+  ],
+  "prepTime": "PT15M",
+  "totalTime": "PT1H15M",
+  "recipeYield": "4 Portionen"
 }
 </script>

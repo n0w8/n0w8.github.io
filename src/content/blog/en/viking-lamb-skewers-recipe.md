@@ -12,6 +12,11 @@ artistKey: "domsgard"
 trackTitle: "Víkingr (Full Album)"
 author: "The Nordweg Editorial Team"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT12M"
+  totalTime: "PT2H37M"
+  yield: "4 skewers"
 ---
 
 Meat, a stick, and a bed of embers. This Viking lamb skewers recipe is about as stripped down as cooking gets, and that is exactly why it works. No oven, no pan, no sauce to hide behind. You need an animal that grazed on every farm in the North, a handful of plants that grew within walking distance of the door, and a fire that has stopped flaming and settled into heat. What follows is both the recipe and an honest account of which parts of it the archaeology actually supports, because that turns out to be the more interesting story.

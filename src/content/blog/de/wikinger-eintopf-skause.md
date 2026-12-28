@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Eldruna - Drunken Viking"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT2H"
+  totalTime: "PT2H25M"
+  yield: "4-6 Portionen"
 ---
 
 Stell dir ein Langhaus im Winter vor: draußen Schneetreiben, drinnen ein langgestreckter Raum voller Menschen, Tiere im Anbau, Rauch unterm Dach. Und in der Mitte, über der offenen Feuerstelle, hängt an einer Kette der eiserne Kessel, in dem es leise blubbert. Was darin köchelt, war das tägliche Gericht des Nordens: ein deftiger Eintopf aus Wurzelgemüse, Gerste und dem, was Hof, Wald und Meer gerade hergaben.

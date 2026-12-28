@@ -12,6 +12,11 @@ artistKey: "eldruna"
 trackTitle: "Scar - Viking Battle Hymn"
 author: "Die Nordweg-Redaktion"
 draft: false
+recipe:
+  prepTime: "PT25M"
+  cookTime: "PT10M"
+  totalTime: "PT35M"
+  yield: "4 Portionen"
 ---
 
 Muscheln im Sud sind vermutlich das ehrlichste Gericht, das die nordische Küste zu bieten hat. Ein Topf, ein Schluck Flüssigkeit, ein paar Kräuter, zehn Minuten Hitze: mehr braucht es nicht, damit sich zwei Kilo Miesmuscheln öffnen und ihren eigenen salzigen Saft abgeben. Genau diese Sparsamkeit macht das Rezept wikingertauglich. Alles, was hier in den Topf kommt, lag im Norden des neunten Jahrhunderts entweder in Reichweite der Hand oder im Vorratshaus. Bevor es ans Putzen geht, lohnt ein Blick darauf, welchen Platz Muscheln in der Küstenwirtschaft wirklich hatten und welchen nicht.
