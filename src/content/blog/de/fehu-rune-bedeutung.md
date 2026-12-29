@@ -1,7 +1,7 @@
 ---
 title: "Fehu-Rune Bedeutung: Warum die erste Rune Vieh heißt"
 description: "Fehu (ᚠ) bedeutet Vieh. Was die drei Runengedichte über Besitz sagen, warum Geld und Vieh sprachlich zusammenhängen und was später hineingedeutet wurde."
-pubDate: 2026-01-01
+pubDate: 2026-12-29
 category: "Runen & Symbole"
 tags: ["Runen", "Futhark", "Älteres Futhark", "Schrift", "Symbole", "Wikingerzeit"]
 heroImage: "/images/library/runen/runes-closeup.jpg"

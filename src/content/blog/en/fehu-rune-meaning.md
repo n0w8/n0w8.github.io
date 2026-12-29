@@ -1,7 +1,7 @@
 ---
 title: "Fehu Rune Meaning: Why the First Rune Means Cattle"
 description: "Fehu (ᚠ) simply means cattle. What the three rune poems say about wealth, why money and livestock share a word root, and what later writers read into it."
-pubDate: 2026-01-01
+pubDate: 2026-12-29
 category: "Runen & Symbole"
 tags: ["Runes", "Futhark", "Elder Futhark", "Writing", "Symbols", "Viking Age"]
 heroImage: "/images/library/runen/runes-closeup.jpg"
