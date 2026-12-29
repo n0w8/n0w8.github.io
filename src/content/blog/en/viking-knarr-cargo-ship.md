@@ -1,7 +1,7 @@
 ---
 title: "Viking Knarr: The Cargo Ship Behind Greenland"
 description: "The knarr was the Vikings' ocean-going cargo ship. What the Skuldelev 1 wreck reveals about size, cargo and crew, and how the Greenland run worked."
-pubDate: 2026-01-01
+pubDate: 2026-12-29
 category: "Alltag & Kultur"
 tags: ["Knarr", "Viking Ship", "Seafaring", "Trade Routes", "Skuldelev", "Greenland"]
 heroImage: "/images/library/alltag/village-fjord.jpg"

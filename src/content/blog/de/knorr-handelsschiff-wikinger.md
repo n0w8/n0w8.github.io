@@ -1,7 +1,7 @@
 ---
 title: "Knorr Wikingerschiff: Das Frachtschiff nach Grönland"
 description: "Knorr hieß das Frachtschiff der Wikinger. Was das Wrack Skuldelev 1 über Größe, Ladung und Besatzung verrät und wie die Fahrt nach Grönland verlief."
-pubDate: 2026-01-01
+pubDate: 2026-12-29
 category: "Alltag & Kultur"
 tags: ["Knorr", "Wikingerschiff", "Seefahrt", "Handelswege", "Skuldelev", "Grönland"]
 heroImage: "/images/library/alltag/village-fjord.jpg"
