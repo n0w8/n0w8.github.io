@@ -1,11 +1,11 @@
 ---
 title: "Viking Knarr: The Cargo Ship Behind Greenland"
-description: "A Viking knarr carried roughly 24 tonnes across the North Atlantic. What the Skuldelev 1 wreck tells us about build, cargo and how Greenland was supplied."
+description: "The knarr was the Vikings' ocean-going cargo ship. What the Skuldelev 1 wreck reveals about size, cargo and crew, and how the Greenland run worked."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Knarr", "Viking Ship", "Seafaring", "Trade Routes", "Skuldelev", "Greenland"]
 heroImage: "/images/library/alltag/village-fjord.jpg"
-heroImageAlt: "Settlement on a fjord in the north, the kind of place from which Viking cargo ships set out"
+heroImageAlt: "Illustrative image: settlement on a northern fjord"
 readingTime: 10
 translationKey: "knorr-handelsschiff-wikinger"
 artistKey: "eldruna"
@@ -14,82 +14,92 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-The **Viking knarr** (Old Norse *knǫrr*) was the ship that kept Greenland alive: the Skuldelev 1 wreck, built around 1030 in western Norway, was about 16 metres long, just under 5 metres wide and could carry an estimated 24 tonnes of cargo, many times what a slim warship could haul. If you picture a Viking ship as a dragon-prowed raider full of warriors, you are picturing the wrong vessel. The settling of Iceland, the Faroes and Greenland depended on broader, deeper-sitting and far less photogenic ships, and the knarr was their workhorse.
+The **Viking knarr** (Old Norse *knǫrr*) was the ocean-going cargo ship of the Viking Age: broad, deep and almost always under sail. The best-known example, the Skuldelev 1 wreck, was built in western Norway around 1030. It was just under 16 metres long and 4.8 metres wide, and the Viking Ship Museum in Roskilde estimates it could carry about 20 tonnes. According to the written sources, this was the only type of ship that made the run to Greenland. Skuldelev 1 itself, though, probably never did. More on that below.
 
 ## What a knarr is, and what it is not
 
-The word comes from the sagas, and there it is not perfectly precise. Besides *knǫrr*, the texts also know *byrðingr*, another kind of cargo ship, and *langskip* for the warship. Archaeology has given the term a body: since the Skuldelev wrecks were recovered in 1962, we have a hull from which we can read how a Viking Age ocean freighter was built. An overview of all five finds is in our article on the [Skuldelev ships of Roskilde](/en/blog/skuldelev-ships-roskilde/).
+The word is known from Old Norse texts, which do not use it with perfect precision. Alongside *knǫrr* there is *byrðingr*, a shorter freighter mainly for coastal work, and *langskip* for the large warship. Archaeology has given the term a body: since the Skuldelev wrecks were recovered in 1962, we have a hull from which we can read how a Viking Age ocean freighter was built. An overview of all five finds is in our article on the [Skuldelev ships of Roskilde](/en/blog/skuldelev-ships-roskilde/).
 
 The differences from the [longship](/en/blog/the-longship/) are fundamental:
 
 - **Hull shape:** Broad and deep rather than slim and shallow. That means storage space and stability, at the cost of speed.
-- **Propulsion:** The knarr was first and foremost a sailing ship. A longship had oar positions for every man on board, while the knarr managed with a handful of crew.
+- **Propulsion:** The knarr was a sailing ship. The replica of Skuldelev 1 carries four long oars for harbours and calms; the longship Skuldelev 2 had 60.
 - **Freeboard:** The sides stood higher out of the water, which kept waves out and the cargo drier.
-- **Cargo hold:** An open hold amidships, partly decked at bow and stern. A longship had nothing comparable.
-- **Crew:** A few sailors instead of dozens of warriors, which cut the cost per tonne of cargo considerably.
-
-In short: the longship was built for surprise and speed, the knarr for tonnes per man.
+- **Cargo hold:** An open hold amidships, with a deck fore and aft.
+- **Crew:** The museum lists 6 to 15 people for the replica. A longship needed dozens of rowers.
 
 ## Skuldelev 1: the wreck as yardstick
 
-Skuldelev 1 is the best documented knarr we have. Dendrochronology, dating by tree rings, puts the timber at around 1030, and the pine points to western Norway, the Sognefjord region. The ship was later repaired and finally sunk in the 11th century as part of the barrier in Roskilde Fjord, probably around 1070.
+Skuldelev 1 was built around 1030 on the Sognefjord in western Norway, from heavy pine planks. It was later patched several times with oak, near the Oslo Fjord and in eastern Denmark. Around 1060 to 1070 it was sunk together with Skuldelev 3 and 5 as the first stage of the barrier in Roskilde Fjord. About 60 per cent of the hull survives.
 
-The key figures, as given by the Viking Ship Museum in Roskilde:
+The key figures from the Viking Ship Museum, with dimensions and performance taken from its replica *Ottar*:
 
-| Feature | Skuldelev 1 |
+| Feature | Skuldelev 1 / *Ottar* |
 |---|---|
-| Length | about 16 m |
-| Beam | about 4.8 m |
-| Date | around 1030 |
-| Timber origin | western Norway, mostly pine |
-| Cargo capacity | roughly 20 to 24 tonnes, depending on calculation |
-| Reconstruction | *Ottar*, the museum's replica |
+| Length | 15.8 m |
+| Beam | 4.8 m |
+| Draught | 1.2 m |
+| Original built | around 1030 |
+| Place and timber | Sognefjord, pine |
+| Hold | 35 cubic metres, about 20 tonnes |
+| Sail area | 90 square metres |
+| Crew | 6 to 15 |
 
-The cargo figure is a good example of why numbers need care. The museum works with about 35 cubic metres of hold space, which comes to roughly 20 tonnes, while other sources quote 24 tonnes. Anyone who gives one clean figure without saying it is an estimate overstates what the sources can support.
+You will find other cargo figures in circulation, some as high as 30 tonnes. The museum's is the easiest to follow: *Ottar* displaces 26 tonnes and weighs just over 6 herself, which leaves about 20.
 
-That Vikings really sent ships of this kind across open water is backed by the construction itself: a clinker-built hull with overlapping planks is flexible enough to work in a seaway without breaking. Add a single large square sail that coped well with a wind from the side, and you have a vessel designed for the North Atlantic.
+### Did Skuldelev 1 sail to Greenland?
+
+Probably not. The museum thinks the original was most likely an *austfararknǫrr*, a knarr for voyages east, trading across the North Sea and the Baltic. The repairs in Denmark and near the Oslo Fjord fit that picture. Another replica showed that the hull can take the Atlantic: the Norwegian *Saga Siglar* called at Greenland on her voyage round the world in 1984-86, and in 1984 she survived a storm between Greenland and Newfoundland with waves 12 to 14 metres high.
+
+### How fast was a knarr?
+
+*Saga Siglar* touched 13 knots in trials, while the museum puts *Ottar*'s maximum at an estimated 10. Upwind was another matter. Even in ideal conditions *Saga Siglar* made only about 1.6 knots towards the wind, so a sensible skipper waited in harbour for a fair one.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/GHEUw9YnVP0" title="Eldruna - Wellerman - Brutal Sea Shanty" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
 ## How a knarr voyage to Greenland worked
 
-Greenland was settled from Iceland from about 985, as the *Grænlendinga saga* and *Eiríks saga rauða* tell it. In the Middle Ages several thousand people lived there in two settlement areas, the Eastern and the Western Settlement. The land offered pasture, seals and walrus, but no forest and no iron.
+Greenland was settled from Iceland from about 986. The *Grænlendinga saga* sums up the risk in one line: 35 ships set out, only 14 arrived. At their height the Eastern and Western Settlements together held somewhere between 2,000 and 10,000 people, and recent estimates lean towards the lower end.
 
-How far the trip was is described in the *Landnámabók*: according to it, Greenland lay about four days' sail from Iceland. Navigation worked without a compass, using sun, stars, bird flight and whale behaviour, as covered in our piece on [Viking navigation and the sunstone](/en/blog/viking-navigation-sunstone/). Anyone who missed the course could easily drift into the unknown: the saga says that **Bjarni Herjólfsson**, sailing for Greenland, lost his bearings and sighted land that was not Greenland. Leif Eriksson later bought his ship, a story told in the article on [Leif Erikson and America](/en/blog/leif-erikson-america/).
+For the shortest crossing, from Snæfellsnes in western Iceland, the *Landnámabók* gives four days' sailing due west. That assumes a good wind. For the direct run from Norway, the *Hauksbók* version describes the route by what you could see: pass north of Shetland so that the islands are only just visible in clear weather, then south of the Faroes, then far enough south of Iceland that you notice only its coastal birds. There is more on finding the way in our piece on [Viking navigation and the sunstone](/en/blog/viking-navigation-sunstone/).
+
+Miss the course and you drifted into the unknown. In the *Grænlendinga saga*, **Bjarni Herjólfsson** runs into north winds and fog on the way to Greenland and sights land that is not Greenland. Leif Erikson later bought his ship and hired a crew of 35, a story told in the article on [Leif Erikson and America](/en/blog/leif-erikson-america/).
 
 What did a knarr bring to Greenland, and what did it carry back?
 
-- **Outbound:** Timber, iron and ironwork, grain, cloth, church fittings. The evidence for individual items is thin, but that Greenland, with no forest and no iron production of its own, relied on imports is not disputed in research.
-- **Return:** Walrus ivory, sealskins, ropes of walrus hide, polar bear pelts, falcons. Ivory was the main commodity with which Greenland paid for imports and for dues to church and crown.
+- **Outbound:** Iron tools and weapons, salt, grain and good building timber.
+- **Return:** Walrus ivory above all, plus rope, hides, wool and the prized white gyrfalcons. Even church tithes were paid in walrus tusk, until the Pope asked for silver or gold in 1282.
 
-In the 13th century the Norwegian crown also took control of the Greenland trade. The tighter this network became, the more Greenland depended on Norway, and that is part of the explanation for why the link broke down in the late Middle Ages.
+On timber, research has corrected the old picture. The *King's Mirror*, a 13th-century Norwegian text, claims that all building timber had to be imported. A study of wood remains published in 2023 found that only 0.27 per cent were unambiguous imports. More than half was driftwood, and for about a quarter driftwood and imports cannot be told apart. Imported timber from Northern Europe and North America went mainly to elite farms.
+
+In 1261 Greenland submitted to the Norwegian crown and its trade became a Norwegian monopoly. From then on the link depended on very few ships. The Greenland ship, which made the run at intervals, sank in 1369 and was apparently never replaced.
 
 ## Build and sailing: how the hull was prepared for the sea
 
-A knarr was not an improvised boat. Planks were cleft from logs, which splits along the grain and is stronger than sawn timber, and joined in overlapping strakes with iron rivets. This clinker construction makes the hull elastic, a real advantage at sea, since the ship flexes with the waves rather than fighting them. Steering was done with a side rudder on the right of the stern, which is where the word *starboard* (steer-board) comes from.
+A knarr's planks overlap and are fastened with iron rivets. This [clinker construction](/en/blog/viking-clinker-shipbuilding/) makes the hull elastic, so the ship flexes with the waves rather than fighting them. Steering was done with a side rudder on the right of the stern, which is where the word *starboard* (steer-board) comes from.
 
-The sail was woven wool, a material that only became usable after weaving, fulling and treatment. The labour involved was huge: a big sail meant months of work processing wool, which is why a sail was capital, not an accessory. That may explain why trading voyages only paid off for ships with a very good ratio of cargo to crew.
-
-The hold had its own problems. Cargo had to be stowed so it would not shift in a sea, and damp-sensitive goods like grain needed protection from spray. Barrels, sacks and bundles were stowed amidships, where the ship is widest.
+The most expensive thing on board may well have been the sail. In 1999 the museum had one made for *Ottar* from wool, 90 square metres of it. The wool came from as many as 200 sheep, and the weaving alone took 7,850 hours, roughly four and a half working years for one person. Spinning is not included in that figure. The cloth was then treated with ochre and fat from horses' manes.
 
 ## The decline: why the Greenland voyages ended
 
-The last dated written record from the Eastern Settlement is a wedding in the church at Hvalsey in 1408. After that the trail of the Norse in Greenland goes cold. Why is still debated. Candidates include the cooler climate of the Little Ice Age, a falling price for walrus ivory, probably also because other ivory sources changed the market, and fewer ships willing to make the long trip. No single cause is likely to explain it. But that supply by cargo ship was the backbone of the colony is shown by a simple argument: when the ships stopped coming, Greenland had no way to supply itself with iron and timber.
+The last recorded Norwegian merchant ship reached Greenland in 1406. Two years later, in September 1408, Thorstein Olafsson and Sigrid Björnsdóttir were married in the church at Hvalsey. That is the last written record of the Norse in Greenland.
 
-## Editorial view: the knarr is underrated
+Why the settlements were abandoned is still debated. James Barrett and colleagues at Cambridge see several causes working together: elephant ivory undercut the price from the 13th century on, walrus stocks dwindled and the climate turned colder. Iron remained the weak spot. Traces of bog iron were found at Garðar, the bishop's seat, but there was too little charcoal to smelt it on any scale.
 
-You can put it bluntly: without the knarr there would be no North Atlantic Viking world. Raids need warriors and fast ships. Settlement needs livestock, seed, tools, building material and regular resupply, and that does not fit into a longship. The knarr barely features in popular culture because it does not tell a story of glory but one of logistics. The [Viking trade routes](/en/blog/viking-trade-routes/) reached Baghdad, but in the North Atlantic they hung on broad, rounded ships like this.
+## How big could cargo ships get?
 
-One limit to our knowledge remains: we have only one well preserved ocean freighter of this size. How many variants existed between Skuldelev 1 and small coasters like Skuldelev 3 we do not know exactly, and the saga names do not line up cleanly with the finds.
+Skuldelev 1 was not the top of the range. The wreck known as Hedeby 3 has an estimated capacity of about 60 tonnes, three times as much. At the other end is the coaster Skuldelev 3, 14 metres long and good for 4 to 5 tonnes. Which of these a contemporary would have called a *knǫrr* we do not know, because the Old Norse names do not line up neatly with the finds.
+
+We think the knarr deserves better than to sit in the longship's shadow. Raids need warriors. Settlers need livestock, seed and tools, and for that they need a hold. For the goods that moved elsewhere, see our article on the [Viking trade routes](/en/blog/viking-trade-routes/).
 
 ## Myth or fact?
 
 | Claim | Assessment |
 |---|---|
-| All Viking ships were dragon boats | False. Cargo ships like the knarr mattered more in daily life. |
-| The knarr was rowed | Mostly false. It was primarily a sailing ship. |
-| The knarr sailed to Greenland | Plausible, supported by sagas and construction, but no single ship is named. |
-| 24 tonnes of cargo | An estimate; other calculations give about 20 tonnes. |
+| All Viking ships were warships | False. Two of the five Skuldelev wrecks are cargo ships. |
+| The knarr was rowed | Only in harbour and in calms, with a few oars. |
+| The knarr sailed to Greenland | Yes. The written sources name no other ship type on that run. |
+| Skuldelev 1 was a Greenland ship | Unlikely. The museum suspects North Sea and Baltic voyages. |
 
 ## FAQ
 
@@ -99,7 +109,7 @@ A knarr is a broad, seagoing Viking Age cargo ship that was mainly sailed. The S
 
 ### How much could a knarr carry?
 
-By the Viking Ship Museum's calculation about 20 tonnes, with other estimates around 24 tonnes. These are estimates, not measured values.
+Skuldelev 1 carried about 20 tonnes according to the Viking Ship Museum; other estimates say 20 to 25. The larger cargo ship Hedeby 3 is put at around 60 tonnes.
 
 ### How is a knarr different from a longship?
 
@@ -107,10 +117,10 @@ It is wider and deeper, has higher sides and a large cargo hold, and needs only 
 
 ### How did people get from Norway to Greenland?
 
-Via Iceland, from where the *Landnámabók* puts the crossing at about four days' sail. Navigation relied on the sun, stars and natural signs.
+Either via Iceland, from where the *Landnámabók* gives four days' sailing, or directly: north of Shetland, then west, passing south of the Faroes and Iceland.
 
 ### Is there a replica?
 
-Yes. The Viking Ship Museum in Roskilde built *Ottar*, a reconstruction of Skuldelev 1, and has used it for sailing trials.
+Yes, more than one. The Viking Ship Museum in Roskilde built *Ottar* in 1999-2000, modelled on Skuldelev 1. The Norwegian *Saga Siglar* had already sailed round the world in 1984-86.
 
-*Sources: Viking Ship Museum Roskilde (Skuldelev ships, Ottar), Grænlendinga saga, Eiríks saga rauða, Landnámabók.*
+*Sources: Viking Ship Museum Roskilde, [Ottar data sheet](https://www.vikingeskibsmuseet.dk/en/professions/the-boat-collection/ottar); Max Vinner, [The Seaworthiness of the Merchant Vessel](https://canadianmysteries.ca/sites/vinland/vikinglife/navigation/4580en.html); [Landnámabók sailing directions](https://canadianmysteries.ca/sites/vinland/vikinglife/navigation/4571en.html); University of Cambridge, [walrus ivory study](https://www.cam.ac.uk/stories/norsewalrus); Lísabet Guðmundsdóttir, Timber imports to Norse Greenland (Antiquity, 2023); Grænlendinga saga.*

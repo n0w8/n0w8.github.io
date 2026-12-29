@@ -1,11 +1,11 @@
 ---
 title: "Knorr Wikingerschiff: Das Frachtschiff nach Grönland"
-description: "Der Knorr trug rund 24 Tonnen Fracht über den Nordatlantik: Was das Skuldelev-1-Wrack über Bauweise, Ladung und die Versorgung Grönlands verrät."
+description: "Knorr hieß das Frachtschiff der Wikinger. Was das Wrack Skuldelev 1 über Größe, Ladung und Besatzung verrät und wie die Fahrt nach Grönland verlief."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Knorr", "Wikingerschiff", "Seefahrt", "Handelswege", "Skuldelev", "Grönland"]
 heroImage: "/images/library/alltag/village-fjord.jpg"
-heroImageAlt: "Siedlung an einem Fjord im Norden, von der aus Handelsschiffe in See stachen"
+heroImageAlt: "Symbolbild: Siedlung an einem Fjord im Norden"
 readingTime: 10
 translationKey: "knorr-handelsschiff-wikinger"
 artistKey: "eldruna"
@@ -14,82 +14,92 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-Der **Knorr** (altnordisch *knǫrr*) war das Schiff, das Grönland am Leben hielt: Das Wrack Skuldelev 1, um 1030 in Westnorwegen gebaut, war etwa 16 Meter lang, knapp 5 Meter breit und konnte nach gängigen Schätzungen rund 24 Tonnen Last tragen, ein Mehrfaches dessen, was ein schmales Kriegsschiff transportieren konnte. Wer sich unter einem Wikingerschiff ein Drachenboot mit Kriegern vorstellt, denkt an das falsche Fahrzeug. Die Besiedlung von Island, den Färöern und Grönland hing an plumperen, tiefer liegenden und deutlich weniger fotogenen Schiffen, und der Knorr war ihr Arbeitspferd.
+Der **Knorr** (altnordisch *knǫrr*) war das hochseetüchtige Frachtschiff der Wikingerzeit: breit, tief und fast nur unter Segel unterwegs. Das bekannteste Beispiel, das Wrack Skuldelev 1, wurde um 1030 in Westnorwegen gebaut, war knapp 16 Meter lang, 4,8 Meter breit und trug nach Schätzung des Wikingerschiffsmuseums Roskilde etwa 20 Tonnen. Den schriftlichen Quellen zufolge fuhr allein dieser Schiffstyp nach Grönland. Ausgerechnet Skuldelev 1 war aber wahrscheinlich kein Grönlandfahrer, dazu gleich mehr.
 
 ## Was ein Knorr ist und was nicht
 
-Der Begriff stammt aus den Sagas, und dort ist er nicht ganz trennscharf. Neben *knǫrr* kennen die Texte auch *byrðingr*, ebenfalls ein Frachtschiff, und *langskip* für das Kriegsschiff. Die Archäologie hat den Begriff mit Leben gefüllt: Seit der Bergung der Skuldelev-Wracks 1962 gibt es einen Rumpf, an dem man ablesen kann, wie ein Hochseefrachter der Wikingerzeit gebaut war. Eine Übersicht über alle fünf Funde bietet der Artikel zu den [Skuldelev-Schiffen von Roskilde](/blog/skuldelev-schiffe-roskilde/).
+Der Begriff ist aus altnordischen Texten bekannt, und dort ist er nicht ganz trennscharf. Neben *knǫrr* gibt es *byrðingr*, einen kürzeren Frachter vor allem für die Küste, und *langskip* für das große Kriegsschiff. Die Archäologie hat den Begriff mit Leben gefüllt: Seit der Bergung der Skuldelev-Wracks 1962 gibt es einen Rumpf, an dem man ablesen kann, wie ein Hochseefrachter der Wikingerzeit gebaut war. Eine Übersicht über alle fünf Funde bietet der Artikel zu den [Skuldelev-Schiffen von Roskilde](/blog/skuldelev-schiffe-roskilde/).
 
 Die Unterschiede zum [Langschiff](/blog/das-langschiff/) sind grundlegend:
 
 - **Rumpfform:** Breit und tief statt schlank und flach. Das gibt Stauraum und Stabilität, kostet aber Geschwindigkeit.
-- **Antrieb:** Der Knorr war in erster Linie ein Segelschiff. Ein Langschiff hatte Ruderbänke für jeden Mann der Besatzung, der Knorr kam mit wenigen Männern aus.
+- **Antrieb:** Der Knorr war ein Segelschiff. Der Nachbau von Skuldelev 1 führt vier lange Ruder für Hafen und Flaute, das Langschiff Skuldelev 2 hatte 60.
 - **Freibord:** Die Bordwand ragte höher aus dem Wasser. Das hielt Wellen draußen und machte das Schiff trockener.
-- **Laderaum:** In der Mitte ein offener Frachtraum, vorn und hinten teilweise mit Decks abgeschlossen. Ein Langschiff hatte keinen vergleichbaren Platz für Ware.
-- **Besatzung:** Wenige Seeleute statt Dutzender Krieger. Das senkte die Kosten pro Tonne Fracht erheblich.
-
-Kurz gesagt: Das Langschiff war für Überraschung und Geschwindigkeit gebaut, der Knorr für Tonnen pro Mann.
+- **Laderaum:** In der Mitte ein offener Frachtraum, vorn und hinten je ein Deck.
+- **Besatzung:** Das Museum gibt für den Nachbau 6 bis 15 Leute an. Ein Langschiff brauchte Dutzende Ruderer.
 
 ## Skuldelev 1: Das Wrack als Messlatte
 
-Das Wrack Skuldelev 1 gilt als der am besten belegte Knorr. Die dendrochronologische Untersuchung, also die Datierung über Baumringe, datiert das Holz auf die Zeit um 1030, und die verwendete Kiefer deutet auf eine Herkunft aus Westnorwegen, in die Region des Sognefjords. Das Schiff wurde später repariert, schließlich im 11. Jahrhundert als Teil der Sperre im Roskilde Fjord versenkt, wohl um 1070.
+Skuldelev 1 entstand um 1030 am Sognefjord in Westnorwegen, aus schweren Kiefernplanken. Später wurde das Schiff mehrfach mit Eiche geflickt, und zwar am Oslofjord und in Ostdänemark. Um 1060 bis 1070 versenkte man es zusammen mit Skuldelev 3 und 5 als erste Stufe der Sperre im Roskilde Fjord. Rund 60 Prozent des Rumpfes sind erhalten.
 
-Die wichtigsten Eckdaten, wie sie das Wikingerschiffsmuseum in Roskilde angibt:
+Die Eckdaten nach Angaben des Wikingerschiffsmuseums, Maße und Leistung vom Nachbau *Ottar*:
 
-| Merkmal | Skuldelev 1 |
+| Merkmal | Skuldelev 1 / *Ottar* |
 |---|---|
-| Länge | etwa 16 m |
-| Breite | etwa 4,8 m |
-| Datierung | um 1030 |
-| Herkunft des Holzes | Westnorwegen, überwiegend Kiefer |
-| Ladekapazität | rund 20 bis 24 Tonnen, je nach Berechnung |
-| Rekonstruktion | *Ottar*, Nachbau des Museums |
+| Länge | 15,8 m |
+| Breite | 4,8 m |
+| Tiefgang | 1,2 m |
+| Baujahr des Originals | um 1030 |
+| Bauort und Holz | Sognefjord, Kiefer |
+| Laderaum | 35 Kubikmeter, etwa 20 Tonnen |
+| Segelfläche | 90 Quadratmeter |
+| Besatzung | 6 bis 15 |
 
-Die Ladekapazität ist übrigens ein Beispiel dafür, wie vorsichtig man mit Zahlen umgehen muss. Das Museum rechnet mit etwa 35 Kubikmetern Laderaum, was ungefähr 20 Tonnen entspricht, andere Quellen nennen 24 Tonnen. Wer eine einzige, glatte Zahl angibt, ohne dazuzusagen, dass es sich um eine Schätzung handelt, überzeichnet die Quellenlage.
+Bei der Ladung kursieren verschiedene Zahlen, bis hinauf zu 30 Tonnen. Am besten nachvollziehbar ist die des Museums: *Ottar* verdrängt 26 Tonnen und wiegt selbst gut 6, bleiben rund 20.
 
-Dass Wikinger Schiffe dieser Art tatsächlich über das offene Meer schickten, bestätigt auch der Bau: Der Rumpf in Klinkerbauweise, mit überlappenden Planken, ist flexibel genug, um im Seegang zu arbeiten, ohne zu brechen. Dazu kommt ein einzelnes großes Rahsegel, das mit dem Wind aus Seitenrichtung gut zurechtkam.
+### Fuhr Skuldelev 1 nach Grönland?
+
+Wahrscheinlich nicht. Das Museum hält das Original am ehesten für einen *austfararknǫrr*, einen Knorr für die Fahrt nach Osten, also über Nordsee und Ostsee. Die Reparaturen in Dänemark und am Oslofjord passen dazu. Dass der Rumpf den Atlantik aushält, zeigte ein anderer Nachbau: Die norwegische *Saga Siglar* besuchte Grönland auf ihrer Weltumsegelung 1984 bis 1986 und überstand 1984 zwischen Grönland und Neufundland einen Sturm mit 12 bis 14 Meter hohen Wellen.
+
+### Wie schnell war ein Knorr?
+
+Bei Probefahrten erreichte die *Saga Siglar* in der Spitze 13 Knoten, für *Ottar* schätzt das Museum höchstens 10. Gegen den Wind wurde es zäh: Selbst unter idealen Bedingungen kam sie nur mit etwa 1,6 Knoten in Windrichtung voran. Wer klug war, wartete im Hafen auf günstigen Wind.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/GHEUw9YnVP0" title="Eldruna - Wellerman - Brutal Sea Shanty" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
 ## Wie eine Knorr-Fahrt nach Grönland ablief
 
-Grönland wurde ab etwa 985 von Island aus besiedelt, wie die *Grænlendinga saga* und die *Eiríks saga rauða* berichten. Dort lebten im Mittelalter mehrere tausend Menschen in zwei Siedlungsgebieten, der Ostsiedlung und der Westsiedlung. Das Land selbst bot Weideflächen, Robben und Walrosse, aber keinen Wald und kein Eisen.
+Grönland wurde ab etwa 986 von Island aus besiedelt. Wie riskant das war, sagt die *Grænlendinga saga* in einem Satz: 35 Schiffe brachen auf, nur 14 kamen an. Auf dem Höhepunkt lebten in Ost- und Westsiedlung zusammen zwischen 2.000 und 10.000 Menschen, neuere Schätzungen liegen eher am unteren Ende.
 
-Wie weit die Fahrt war, beschreibt die *Landnámabók*: Von Island aus sind es nach dieser Quelle etwa vier Tagesreisen bis Grönland. Navigiert wurde ohne Kompass, nach Sonne, Sternen, Vogelzug und dem Verhalten der Wale, wie im Artikel zur [Wikinger-Navigation mit Sonnenstein](/blog/wikinger-navigation-sonnenstein/) beschrieben. Wer den Kurs verfehlte, trieb leicht ins Unbekannte: Die Saga erzählt, dass **Bjarni Herjólfsson** auf der Fahrt nach Grönland vom Kurs abkam und Land sichtete, das nicht Grönland war. Später kaufte Leif Eriksson sein Schiff, wovon der Artikel über [Leif Eriksson und Amerika](/blog/leif-eriksson-amerika/) erzählt.
+Die *Landnámabók* gibt für die kürzeste Strecke, von Snæfellsnes in Westisland aus, vier Tage Fahrt nach Westen an. Das gilt für guten Wind. Für die Direktfahrt aus Norwegen beschreibt die Fassung der *Hauksbók* den Weg nach Landmarken: nördlich an Shetland vorbei, sodass die Inseln bei klarer Sicht gerade noch zu sehen sind, dann südlich an den Färöern vorbei und so weit südlich an Island, dass man nur noch die Küstenvögel bemerkt. Mehr zur Orientierung auf See steht im Artikel zur [Wikinger-Navigation mit Sonnenstein](/blog/wikinger-navigation-sonnenstein/).
+
+Wer den Kurs verfehlte, trieb ins Unbekannte. Der *Grænlendinga saga* zufolge geriet **Bjarni Herjólfsson** auf dem Weg nach Grönland in Nordwind und Nebel und sichtete Land, das nicht Grönland war. Leif Eriksson kaufte ihm später das Schiff ab und heuerte 35 Mann an, wovon der Artikel über [Leif Eriksson und Amerika](/blog/leif-eriksson-amerika/) erzählt.
 
 Was brachte ein Knorr nach Grönland, und was nahm er mit?
 
-- **Hin:** Bauholz, Eisen und Eisenwaren, Getreide, Stoffe, Kirchenausstattung. Die Quellenlage zu Einzelposten ist dünn, aber dass Grönland ohne eigenen Wald und eigene Eisengewinnung auf Einfuhren angewiesen war, ist in der Forschung unstrittig.
-- **Zurück:** Walrosselfenbein, Robbenfelle und Seile aus Walrosshaut, Eisbärenfelle, Falken. Elfenbein war die Hauptware, mit der Grönland seine Importe und die Abgaben an Kirche und Krone bezahlte.
+- **Hin:** Eisengerät und Waffen, Salz, Getreide und gutes Bauholz.
+- **Zurück:** Vor allem Walrosselfenbein, dazu Seile, Häute, Wolle und die begehrten weißen Gerfalken. Auch der Kirchenzehnt wurde in Walrosszähnen gezahlt, bis der Papst 1282 Silber oder Gold verlangte.
 
-Die norwegische Krone sicherte sich im 13. Jahrhundert zudem die Kontrolle über den Grönlandhandel. Je enger dieses Netz wurde, desto stärker hing Grönland von Norwegen ab, und das ist ein Teil der Erklärung, warum die Verbindung im Spätmittelalter abriss.
+Beim Holz hat die Forschung das alte Bild korrigiert. Der norwegische *Königsspiegel* aus dem 13. Jahrhundert behauptet, alles Bauholz müsse eingeführt werden. Eine 2023 veröffentlichte Untersuchung von Holzresten fand aber nur 0,27 Prozent eindeutige Importe. Mehr als die Hälfte war Treibholz, bei etwa einem Viertel lässt sich Treibholz nicht von Einfuhr unterscheiden. Importholz aus Nordeuropa und Nordamerika landete vor allem auf den Höfen der Oberschicht.
+
+1261 unterstellte sich Grönland der norwegischen Krone, der Handel wurde norwegisches Monopol. Danach hing die Verbindung an wenigen Schiffen. Das Grönlandschiff, das in Abständen dorthin fuhr, sank 1369 und wurde offenbar nicht ersetzt.
 
 ## Bauweise und Segeln: Wie der Rumpf aufs Meer vorbereitet war
 
-Ein Knorr war kein improvisiertes Boot. Die Planken wurden aus gespaltenem Holz gewonnen, das sich entlang der Faser teilen lässt und dadurch stabiler ist als gesägtes Holz, und sie wurden überlappend mit Eisennieten verbunden. Diese Klinkerbauweise macht den Rumpf elastisch. Das ist auf offener See ein echter Vorteil, weil sich das Schiff mit den Wellen verwindet, statt dagegen anzuarbeiten. Gesteuert wurde mit einem seitlich am Heck angebrachten Steuerruder auf der rechten Seite, das Wort *Steuerbord* erinnert noch heute daran.
+Die Planken eines Knorr überlappen und sind mit Eisennieten verbunden. Diese [Klinkerbauweise](/blog/klinkerbau-wikingerschiff-bauweise/) macht den Rumpf elastisch: Er verwindet sich mit den Wellen, statt dagegen anzuarbeiten. Gesteuert wurde mit einem seitlich am Heck angebrachten Steuerruder auf der rechten Seite, das Wort *Steuerbord* erinnert noch heute daran.
 
-Das Segel bestand aus gewebter Wolle, einem Material, das erst durch das Weben, Walken und Behandeln brauchbar wurde. Der Aufwand dafür war enorm: Für ein großes Segel musste man über Monate Wolle verarbeiten, und genau deshalb war ein Segel Kapital, nicht Zubehör. Das mag erklären, warum sich Handelsfahrten überhaupt nur für Schiffe mit einem sehr guten Verhältnis von Ladung zu Besatzung lohnten.
-
-Auch der Laderaum hatte seine Tücken. Fracht musste so verstaut werden, dass sie bei Seegang nicht verrutschte, und feuchte Ware wie Getreide oder Mehl brauchte Schutz vor Spritzwasser. Fässer, Säcke und Bündel wurden in der Mitte gestaut, wo das Schiff am breitesten ist.
+Das Teuerste an Bord war womöglich das Segel. Für *Ottar* ließ das Museum 1999 eines aus Wolle fertigen, 90 Quadratmeter groß. Die Wolle kam von bis zu 200 Schafen, und allein das Weben dauerte 7.850 Stunden, etwa viereinhalb Arbeitsjahre einer Person. Das Spinnen ist da nicht mitgerechnet. Behandelt wurde das Tuch mit Ocker und Fett aus Pferdemähnen.
 
 ## Der Niedergang: Warum die Grönland-Fahrten endeten
 
-Das letzte datierte schriftliche Zeugnis aus der Ostsiedlung ist eine Hochzeit in der Kirche von Hvalsey im Jahr 1408. Danach verliert sich die Spur der Nordmänner in Grönland. Warum, ist bis heute umstritten. Genannt werden das kühlere Klima der Kleinen Eiszeit, der sinkende Preis für Walrosselfenbein, wohl auch weil andere Elfenbeinquellen den Markt veränderten, und die schwindende Zahl der Schiffe, die den langen Weg noch auf sich nahmen. Ein einzelner Grund ist wohl nicht verantwortlich. Dass die Versorgung per Frachtschiff aber das Rückgrat der Siedlung war, zeigt ein simples Argument: Als die Schiffe ausblieben, hatte Grönland keine Möglichkeit, sich selbst mit Eisen und Bauholz zu versorgen.
+Das letzte verzeichnete norwegische Handelsschiff erreichte Grönland 1406. Zwei Jahre später, im September 1408, heirateten Thorstein Olafsson und Sigrid Björnsdóttir in der Kirche von Hvalsey: Das ist das letzte schriftliche Zeugnis der Nordleute auf Grönland.
 
-## Redaktionelle Einschätzung: Der Knorr ist unterschätzt
+Warum die Siedlungen aufgegeben wurden, ist umstritten. Forschende um James Barrett in Cambridge sehen mehrere Ursachen zusammenwirken: Elefantenelfenbein drückte seit dem 13. Jahrhundert den Preis, die Walrossbestände schwanden, das Klima wurde kälter. Eisen blieb dabei der wunde Punkt. Am Bischofssitz Garðar fanden sich zwar Spuren von Raseneisenerz, doch für die Verhüttung fehlte die Holzkohle.
 
-Man darf es zugespitzt sagen: Ohne Knorr gäbe es keine nordatlantische Wikingerwelt. Raubzüge brauchen Krieger und schnelle Schiffe. Besiedlung braucht Vieh, Saatgut, Werkzeug, Baumaterial und regelmäßigen Nachschub. Das lässt sich nicht in einem Langschiff verstauen. Dass der Knorr in der Populärkultur kaum vorkommt, liegt schlicht daran, dass er keine Geschichte von Ruhm erzählt, sondern von Logistik. Die [Handelswege der Wikinger](/blog/wikinger-handelswege/) reichten bis Bagdad, aber im Nordatlantik hingen sie an solchen breiten, bauchigen Schiffen.
+## Wie groß konnten Frachtschiffe werden?
 
-Eine Grenze unseres Wissens bleibt: Wir haben nur einen gut erhaltenen Hochseefrachter in dieser Größe. Wie viele Schiffsvarianten es zwischen Skuldelev 1 und den kleinen Küstenfrachtern wie Skuldelev 3 gab, wissen wir nicht genau, und die Saganamen decken sich nicht sauber mit den Funden.
+Skuldelev 1 war nicht das Ende der Skala. Für das Wrack Haithabu 3 wird eine Tragfähigkeit von etwa 60 Tonnen geschätzt, das Dreifache. Am anderen Ende steht der Küstenfrachter Skuldelev 3 mit 14 Metern Länge und 4 bis 5 Tonnen. Welche dieser Schiffe ein Zeitgenosse *knǫrr* genannt hätte, wissen wir nicht, denn die altnordischen Namen decken sich nicht sauber mit den Funden.
+
+Dass der Knorr trotzdem im Schatten des Langschiffs steht, halten wir für ungerecht. Raubzüge brauchen Krieger. Wer siedeln will, braucht Vieh, Saatgut und Werkzeug, und dafür braucht er Laderaum. Welche Güter sonst unterwegs waren, zeigt der Artikel über die [Handelswege der Wikinger](/blog/wikinger-handelswege/).
 
 ## Mythos oder Fakt?
 
 | Behauptung | Einschätzung |
 |---|---|
-| Alle Wikingerschiffe waren Drachenboote | Falsch. Frachtschiffe wie der Knorr waren für den Alltag wichtiger. |
-| Der Knorr wurde gerudert | Überwiegend falsch. Er war primär ein Segelschiff. |
-| Der Knorr fuhr bis Grönland | Plausibel, durch Sagas und Bauweise gestützt, aber kein einzelnes Schiff ist namentlich belegt. |
-| 24 Tonnen Ladung | Schätzung, andere Rechnungen kommen auf etwa 20 Tonnen. |
+| Alle Wikingerschiffe waren Kriegsschiffe | Falsch. Von den fünf Skuldelev-Wracks sind zwei Frachter. |
+| Der Knorr wurde gerudert | Nur im Hafen und bei Flaute, mit wenigen Rudern. |
+| Der Knorr fuhr bis Grönland | Ja, laut den Schriftquellen als einziger Schiffstyp. |
+| Skuldelev 1 war ein Grönlandschiff | Unwahrscheinlich. Das Museum vermutet Fahrten auf Nord- und Ostsee. |
 
 ## Häufige Fragen
 
@@ -99,7 +109,7 @@ Ein Knorr ist ein breites, hochseetaugliches Frachtschiff der Wikingerzeit, das 
 
 ### Wie viel konnte ein Knorr transportieren?
 
-Nach den Berechnungen des Wikingerschiffsmuseums etwa 20 Tonnen, andere Schätzungen nennen rund 24 Tonnen. Es handelt sich um Schätzwerte, nicht um gemessene Größen.
+Skuldelev 1 trug nach Angaben des Wikingerschiffsmuseums etwa 20 Tonnen, andere Schätzungen nennen 20 bis 25. Für das größere Frachtschiff Haithabu 3 werden rund 60 Tonnen angenommen.
 
 ### Wie unterscheidet sich ein Knorr vom Langschiff?
 
@@ -107,10 +117,10 @@ Er ist breiter, tiefer und hat höhere Bordwände, besitzt einen großen Laderau
 
 ### Wie kam man von Norwegen nach Grönland?
 
-Über Island, wobei der Seeweg von dort nach der *Landnámabók* etwa vier Tagesreisen dauerte. Navigiert wurde nach Sonne, Sternen und Naturzeichen.
+Entweder über Island, von wo die *Landnámabók* vier Tage Fahrt angibt, oder direkt: nördlich an Shetland vorbei, dann südlich an den Färöern und Island entlang nach Westen.
 
 ### Gibt es einen Nachbau?
 
-Ja. Das Wikingerschiffsmuseum in Roskilde hat mit der *Ottar* eine Rekonstruktion von Skuldelev 1 gebaut und damit Versuchsfahrten unternommen.
+Ja, mehrere. Das Wikingerschiffsmuseum in Roskilde baute 1999 bis 2000 *Ottar* nach dem Vorbild von Skuldelev 1. Die norwegische *Saga Siglar* segelte schon 1984 bis 1986 um die Welt.
 
-*Quellen: Wikingerschiffsmuseum Roskilde (Skuldelev-Schiffe, Ottar), Grænlendinga saga, Eiríks saga rauða, Landnámabók.*
+*Quellen: Wikingerschiffsmuseum Roskilde, [Datenblatt zu Ottar](https://www.vikingeskibsmuseet.dk/en/professions/the-boat-collection/ottar); Max Vinner, [The Seaworthiness of the Merchant Vessel](https://canadianmysteries.ca/sites/vinland/vikinglife/navigation/4580en.html); [Landnámabók, Segelanweisungen](https://canadianmysteries.ca/sites/vinland/vikinglife/navigation/4571en.html); Universität Cambridge, [Studie zum Walrosselfenbein](https://www.cam.ac.uk/stories/norsewalrus); Lísabet Guðmundsdóttir, Timber imports to Norse Greenland (Antiquity, 2023); Grænlendinga saga.*
