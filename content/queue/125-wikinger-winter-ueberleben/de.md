@@ -1,6 +1,6 @@
 ---
 title: "Wie überlebten Wikinger den Winter? Vorrat, Feuer, Kleidung"
-description: "Wie überlebten Wikinger den Winter? Vorräte, Torfwände, Feuer, Wollkleidung und Schlittschuhe aus Knochen: Was Funde und Sagas über die kalte Jahreszeit sagen."
+description: "Wie überlebten Wikinger den Winter? Vorräte, Grassodenwände, Feuer, Wolle und Schlittschuhe aus Knochen: Was Funde und Texte über die kalte Jahreszeit sagen."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikinger Winter", "Langhaus", "Wikinger Kleidung", "Wikinger Nahrung"]
@@ -15,48 +15,48 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-In Reykjavík geht die Sonne zur Wintersonnenwende nur gut vier Stunden lang auf, und genau dort, in Island, lebten die Nachfahren der Siedler seit dem späten 9. Jahrhundert. **Wie überlebten Wikinger den Winter?** Mit einer Mischung aus Planung, Schlachtfest, dicken Wänden, Wolle und einem Feuer, das praktisch nie ausging. Von Heldentum im Schneesturm lesen wir in den Quellen erstaunlich wenig. Es ging vor allem um Buchhaltung: Wie viele Tiere kann der Hof bis zum Frühling durchfüttern, und wie viele müssen vorher geschlachtet werden?
+**Wie überlebten Wikinger den Winter?** Mit Heu für das Vieh, einer Schlachtzeit im Herbst, getrockneten, geräucherten und in Molke eingelegten Vorräten, einem Herdfeuer im Haus und mehreren Schichten Wolle. In Reykjavík steht die Sonne zur Wintersonnenwende nur 4 Stunden und 7 Minuten über dem Horizont, und auf Island siedelten Nordleute seit dem späten 9. Jahrhundert. Die wichtigste Frage stellte sich dort schon im Herbst: Wie viele Tiere kann der Hof bis zum Frühling durchfüttern, und wie viele müssen vorher geschlachtet werden?
 
-Dieser Artikel setzt dort an, wo andere aufhören. Wie man Fisch und Fleisch haltbar machte, steht schon in [Wikinger Nahrung haltbar machen](/blog/wikinger-nahrung-haltbar-machen/). Hier geht es um das Gesamtsystem: Vorrat, Haus, Kleidung, Licht, Arbeit und die Frage, was man in der dunklen Zeit eigentlich den ganzen Tag tat.
+Wie man Fisch und Fleisch im Einzelnen haltbar machte, steht in [Wikinger Nahrung haltbar machen](/blog/wikinger-nahrung-haltbar-machen/).
 
 ## Der Winter begann mit dem Schlachtfest
 
-Im alten isländischen Kalender hieß der erste Wintermonat **Gormánuður**, der "Schlachtmonat", etwa von Mitte Oktober bis Mitte November. Der Name ist Programm. Wer im Herbst mehr Vieh hatte, als er mit Heu und Laub über den Winter bringen konnte, musste Tiere töten. Das Fleisch wurde gepökelt, geräuchert oder in Molke eingelegt, das Fett für Lampen und Küche aufbewahrt. Mehr zum Rhythmus der Monate findest du im Artikel über den [Wikinger-Kalender](/blog/wikinger-kalender-monate/).
+Im alten isländischen Kalender hieß der erste Wintermonat **Gormánuður**, der "Schlachtmonat", nach heutiger Rechnung etwa von Ende Oktober bis Ende November. *Gor* ist der halb verdaute Inhalt von Tierdärmen, also das, was beim Schlachten anfällt. Wer im Herbst mehr Vieh hatte, als er mit Heu über den Winter bringen konnte, musste Tiere töten. Das Fleisch wurde geräuchert, getrocknet oder gekocht in saure Molke gelegt, deren Milchsäure es vor dem Verderben schützte. Einsalzen war bekannt, aber viel seltener, denn auf Island fehlte das Salz. Mehr zum Rhythmus der Monate findest du im Artikel über den [Wikinger-Kalender](/blog/wikinger-kalender-monate/).
 
-Der Gedanke dahinter ist simpel und hart: Futter war der Engpass, nicht die Zahl der Tiere im Sommer. Ein Bauer, der zu viele Rinder in den Winter nahm, riskierte, im Frühjahr alle zu verlieren. Archäologische Tierknochen-Analysen von Hofstellen zeigen deshalb oft ein auffälliges Schlachtalter: viele junge Tiere, wenige alte Zuchttiere. Die Herde wurde vor der kalten Jahreszeit bewusst verkleinert.
+Der Engpass war das Futter. Ein Bauer, der zu viele Rinder in den Winter nahm, riskierte, im Frühjahr mehr zu verlieren als die überzähligen. Rinder waren dabei der teure Teil der Herde: Auf Island mussten sie den Winter über im Stall stehen, während Schafe die Kälte besser vertrugen und den größten Teil des Jahres draußen weiden konnten.
 
-Als Futter dienten Heu von den Wiesen, getrocknetes Laub und Zweige, Stroh und in Küstenregionen sogar Fisch und Algen. Das Laubfutter wird in der Forschung für Skandinavien viel diskutiert. Sicher ist, dass die Heuernte im Sommer zu den wichtigsten Arbeiten des Jahres gehörte, wie auch der Beitrag über den [Jahresablauf auf dem Wikingerhof](/blog/wikinger-bauernhof-jahresablauf/) zeigt.
+Heu war so kostbar, dass isländische Höfe ihre Heuwiesen nah am Haus anlegten und mit Mauern schützten, gegen fremdes Vieh, Wetter und Diebe. Wann gemäht wurde und was sonst anstand, zeigt der [Jahresablauf auf dem Wikingerhof](/blog/wikinger-bauernhof-jahresablauf/).
 
 ## Das Haus als Wärmespeicher
 
-Ein Wikingerhaus war kein Holzschuppen mit Strohdach. Besonders im baumarmen Island und Grönland wurden die Wände aus Torfsoden aufgeschichtet, oft auf einem Steinfundament, und waren so dick, dass sie die Kälte kaum durchließen. Die Grassoden isolierten ähnlich wie ein moderner Erdwall. In Grönland und Island sind solche Höfe ausgegraben worden, bei denen Wohnräume, Vorratsräume und Stall nah beieinander lagen. Die Körperwärme der Tiere half mit, das Gebäude zu heizen. Das ist eine alte Praxis, die sich in Nordeuropa bis in die Neuzeit hielt.
+Wo Bauholz knapp war, vor allem auf Island und Grönland, wurden die Wände aus Grassoden aufgeschichtet, oft auf einem Steinfundament. Dicke Soden halten Wind ab und dämmen. Stand das Vieh im selben Gebäude, half seine Körperwärme beim Heizen. Das war aber nicht überall so: Viele Höfe hatten getrennte Ställe.
 
-In Dänemark und Südschweden dominierten dagegen Holzbauten mit Wänden aus Pfosten und Flechtwerk, das mit Lehm verschmiert wurde. Wie diese Häuser innen aufgeteilt waren, beschreibt der Artikel zum [Leben im Langhaus](/blog/wikinger-langhaus-leben/). Für den Winter ist vor allem eines wichtig: die **Feuerstelle** in der Mitte des Raumes. Sie diente zum Kochen, Heizen und als einziges Licht. Der Rauch zog durch eine Öffnung im Dach ab, und was nicht abzog, räucherte nebenbei die Vorräte unter dem Dach.
+In Dänemark und Südschweden dominierten dagegen Holzbauten mit Wänden aus Pfosten und Flechtwerk, das mit Lehm verschmiert wurde. Wie diese Häuser innen aufgeteilt waren, beschreibt der Artikel zum [Leben im Langhaus](/blog/wikinger-langhaus-leben/). Für den Winter ist vor allem eines wichtig: die **Feuerstelle** in der Mitte des Raumes. Sie diente zum Kochen, zum Heizen und als Lichtquelle. Der Rauch zog durch eine Öffnung im Dach ab, und was nicht abzog, räucherte nebenbei die Vorräte unter dem Dach.
 
-Dass Feuer lebenswichtig war, weiß schon die Dichtung. In der **Hávamál**, dem "Spruch des Hohen" aus der Edda, heißt es sinngemäß gleich zu Beginn: Feuer braucht, wer hereinkommt und an den Knien erfroren ist. Der Spruch gehört zu den Gastregeln, und er zeigt, wie selbstverständlich Gastfreundschaft im Winter eine Frage von Wärme war.
-
-> Wer die Gastfreundschaft im Norden verstehen will, sollte sie im Januar betrachten: Ein Fremder an der Tür war im Winter schnell eine Frage von Leben und Tod.
+Dass Feuer lebenswichtig war, weiß schon die Dichtung. In den **Hávamál**, den "Sprüchen des Hohen" aus der Lieder-Edda, heißt es in Strophe 3 sinngemäß: Feuer braucht, wer mit kalten Knien von draußen hereinkommt, dazu Essen und Kleidung, wenn er über die Berge gekommen ist. Der Spruch gehört zu den [Gastregeln der Hávamál](/blog/havamal-sprueche-gastfreundschaft/). Wärme steht darin an erster Stelle, noch vor dem Essen.
 
 ## Wolle, Pelz und Nadelbindung: Was man im Winter trug
 
 Die Grundlage der Winterkleidung war Wolle, in mehreren Schichten getragen: ein Untergewand aus Leinen oder feiner Wolle, darüber Tunika und Hose aus Wolltuch, darüber Mantel oder Umhang. Pelz kam als Besatz und Futter dazu. Die genauen Stoffe und Farben behandelt der Artikel zu [Kleidung und Schmuck](/blog/wikinger-kleidung-schmuck/).
 
-Ein besonders schönes Winterfundstück stammt aus York: In der Grabung am **Coppergate** wurde ein Socken gefunden, der nicht gestrickt, sondern in **Nadelbindung** gefertigt ist. Bei dieser Technik wird mit einer dicken Nadel und kurzen Fadenstücken Schlinge um Schlinge gearbeitet. Das Ergebnis ist dicht, elastisch und warm, und es gehörte lange zum Standard für Handschuhe und Socken. Ob jeder Wikinger sie trug? Dazu fehlen Zahlen, doch das Fundstück zeigt, wie ausgereift die Technik war.
+Ein schönes Winterfundstück stammt aus York: In der Grabung am **Coppergate** kam eine Wollsocke aus der Mitte des 10. Jahrhunderts zutage, die nicht gestrickt, sondern in **Nadelbindung** gefertigt ist. Dabei zieht man mit einer Nadel kurze Fadenstücke Schlinge um Schlinge durch die vorherigen. Die Socke wurde an der Zehe begonnen und in Runden gearbeitet. Aus Arnheiðarstaðir auf Island ist ein Fäustling des 10. Jahrhunderts in derselben Technik erhalten.
 
-Dazu kamen Schuhe aus Leder mit Wollsocken, Mützen mit Pelzbesatz und Umhänge, die mit Fibeln geschlossen wurden. Wer im Freien arbeiten musste, wickelte sich Wadenbinden um die Beine. Eine Besonderheit des Nordens war außerdem das Wolltuch **Vadmal**, das in Island sogar als Zahlungsmittel galt, weil es dicht gewalkt und deshalb besonders wetterfest war.
+Dazu kamen Lederschuhe, Mützen und Umhänge, die mit Fibeln geschlossen wurden, für die Arbeit im Freien auch Wadenbinden. Der grobe, dichte Wollstoff **Vaðmál** wurde meist in Köper gewebt. Auf Island war er so wichtig, dass er frühestens ab dem 11. Jahrhundert als gesetzliches Zahlungsmittel diente.
 
-## Zeitleiste: Ein Wikingerwinter in sechs Stationen
+## Zeitleiste: Die sechs isländischen Wintermonate
 
-| Zeit | Was geschah | Hinweis |
+| Monat | Beginn heute etwa | Was dazu überliefert ist |
 |---|---|---|
-| Mitte Oktober | Winteranfang, Schlachtfest, Opfer "für ein gutes Jahr" | Gormánuður, Ynglinga saga |
-| November | Vorräte einlagern, Schiffe an Land ziehen | Bootshäuser, Schiffsfunde |
-| Dezember | Mittwinter, Julfest | [Julfest](/blog/julfest-wikinger-julbrot-rezept/) |
-| Januar | Þorri, kältester Monat, Handwerk im Haus | Þorrablót in Island |
-| Februar | Góa, Vorräte werden knapp | Heu und Fleisch zählen |
-| März bis April | Einmánuður, Hungerzeit vor dem Frühling | letzter Wintermonat |
+| Gormánuður | 23. Oktober | Winteranfang und Schlachtzeit |
+| Ýlir | 22. November | Name vielleicht mit Jul verwandt, das ist umstritten ([Julfest und Julbrot](/blog/julfest-wikinger-julbrot-rezept/)) |
+| Mörsugur | 22. Dezember | "Talgsauger", einer der dunkelsten Monate |
+| Þorri | 22. Januar | Namensgeber des heutigen Þorrablót, das im 19. Jahrhundert wiederbelebt wurde |
+| Góa | 21. Februar | In Uppsala nach Snorri Opferfest, Thing und Markt |
+| Einmánuður | 23. März | letzter Wintermonat, Heu und Vorräte müssen noch reichen |
 
-Die **Ynglinga saga** des Snorri Sturluson nennt drei große Opferfeste im Jahr: zu Beginn des Winters, zur Mittwinterzeit und im Sommer. Das passt zur Tabelle: Der Winter wurde nicht übersprungen, er wurde mit Ritualen gerahmt.
+Die Starttage verschieben sich von Jahr zu Jahr leicht, weil jeder Monat an einem festen Wochentag beginnt.
+
+Die **Ynglinga saga** des Snorri Sturluson nennt in Kapitel 8 drei Opferfeste: zum Winter für ein gutes Jahr, zur Wintermitte für eine gute Ernte und im Sommer für den Sieg. Snorri schrieb im 13. Jahrhundert, lange nach der Christianisierung.
 
 Zum Thema passt auch ein Musiktipp: Das Lied *Grim* von Eldruna fängt die Stimmung der langen Abende am Feuer recht gut ein.
 
@@ -64,35 +64,33 @@ Zum Thema passt auch ein Musiktipp: Das Lied *Grim* von Eldruna fängt die Stimm
 
 ## Licht, Spiele und Geschichten: Was tat man den ganzen Tag?
 
-Drinnen gab es genug zu tun. Der Winter war die Zeit der Handarbeit: Spinnen, Weben, Nähen, das Ausbessern von Netzen, das Schnitzen von Werkzeugstielen und Kämmen. Die vielen Webgewichte, die auf Hofstellen gefunden werden, erzählen von dieser Arbeit. Wie viel Zeit allein das Spinnen schluckte, ist im Kleidungs-Artikel nachzulesen.
+Drinnen gab es genug zu tun. Der Winter war die Zeit der Handarbeit: Spinnen, Weben, Nähen, das Ausbessern von Netzen, das Schnitzen von Werkzeugstielen und Kämmen. Wie der Webstuhl funktionierte, zeigt der Artikel zum [Gewichtswebstuhl](/blog/gewichtswebstuhl-wikinger-weben/).
 
-Dazu kamen Spiele. Brettspiele wie **Hnefatafl** sind in Gräbern und Siedlungen von Irland bis Schweden belegt, und die Spielsteine aus Glas, Knochen oder Gagat sind häufige Funde. Für lange Abende war das ein naheliegender Zeitvertreib. Und dann gab es das Erzählen: Skaldische Verse und Sagas wurden mündlich weitergegeben, bevor sie im 13. Jahrhundert aufgeschrieben wurden. Dass sie ausgerechnet in einer Gesellschaft entstanden, die ein halbes Jahr lang viel Zeit am Feuer verbrachte, ist sicher kein Zufall. Das ist unsere Einschätzung, ein Beleg dafür fehlt, aber sie ist plausibel.
+Dazu kamen Brettspiele wie [Hnefatafl](/blog/hnefatafl-wikinger-brettspiel/) und das Erzählen: Skaldische Verse wurden mündlich weitergegeben, lange bevor man sie aufschrieb. Dass lange Winterabende dabei halfen, liegt nahe, beweisen lässt es sich nicht.
 
-Für Licht sorgten das Herdfeuer und kleine Lampen. Von den Shetlandinseln und aus Norwegen sind Lampen aus Speckstein bekannt, die mit Tran oder Fett betrieben wurden. Kerzen aus Talg waren Luxus und rochen, nun ja, nach Talg.
+Für Licht sorgten das Herdfeuer und kleine Lampen: ausgehöhlte Steine, gefüllt mit Fischleberöl oder, wenn vorhanden, mit Robben- oder Walöl. Als Docht diente Wollgras.
 
 ## Reisen im Winter: Schiff an Land, Kufen unter den Füßen
 
-Das berühmte Langschiff lag im Winter meist an Land. Die Segelsaison reichte grob vom Frühjahr bis zum Herbst, und Schiffe wurden in Bootshäusern, norwegisch *naust*, geschützt. Mobil blieb man trotzdem. Aus dem Oseberg-Grab sind **Schlitten** erhalten, darunter ein reich verzierter Prunkschlitten, und aus Haithabu, Birka und York kennt man **Schlittschuhe aus Knochen**, meist aus Pferde- oder Rinderknochen geschliffen. Man band sie unter die Schuhe und stieß sich mit einem Stock ab. Für zugefrorene Seen und Flüsse war das ein schnelles Fortbewegungsmittel.
+Das berühmte Langschiff lag im Winter meist an Land. Der norwegische *Königsspiegel* aus dem 13. Jahrhundert rät, ab Oktober nicht mehr aufs offene Meer zu fahren und erst ab April wieder. Mobil blieb man trotzdem. Aus dem Oseberg-Grab sind vier mit Schnitzereien verzierte **Schlitten** erhalten, und aus Birka und York kennt man **Schlittschuhe aus Knochen**. Sie bestehen aus Mittelfußknochen von Pferd oder Rind, deren Unterseite flach geschliffen wurde. Manche haben Löcher für Riemen, nötig waren die nicht: Man hob die Füße nicht an, sondern stieß sich mit einem Stock ab.
 
-Auch Skier spielten im hohen Norden eine Rolle. Ski waren im Norden bekannt, wie die Götterfiguren Skadi und Ullr nahelegen. Mehr dazu im Beitrag über die [Göttin Skadi](/blog/skadi-goettin-jagd-winter/).
+Auch **Ski** gab es. Am Eisfeld Digervarden im norwegischen Reinheimen kam 2014 ein Ski mit erhaltener Bindung zutage, 2021 fünf Meter weiter das Gegenstück. Das Paar ist rund 1300 Jahre alt, stammt also aus der Zeit kurz vor den ersten Wikingerzügen. In der Mythologie laufen [Skadi](/blog/skadi-goettin-jagd-winter/) und [Ullr](/blog/ullr-gott-ski-bogen/) auf Ski.
 
 ## Mythos und Fakt: Was stimmt über den Wikingerwinter?
 
-- **Mythos: Wikinger erfroren reihenweise.** Fakt: Die Häuser, die Kleidung und die Vorratshaltung waren auf die Kälte abgestimmt. Gefährlicher war der Spätwinter, wenn die Vorräte zur Neige gingen.
-- **Mythos: Man hockte nur im Dunkeln.** Fakt: Winter war Arbeits- und Handwerkszeit, mit Märkten, Festen und Besuchen.
-- **Mythos: Alle zogen im Winter zur See.** Fakt: Die Seefahrt ruhte weitgehend, auch wenn es einzelne Winterfahrten gab.
-
-Eine redaktionelle Einschätzung zum Schluss: Das Erstaunlichste am Wikingerwinter ist nicht, dass er überlebt wurde, sondern wie systematisch. Die Grönland-Nordleute etwa zeigen in Isotopenanalysen, dass sie im Lauf der Zeit immer mehr Meerestiere wie Robben aßen. Die Anpassung an den Norden war kein Zufall, sondern Erfahrung.
+- **Mythos: Man hockte nur im Dunkeln.** Fakt: Winter war Arbeits- und Handwerkszeit. In Uppsala gab es laut Snorri im Monat Góa sogar einen Markt, der etwa eine Woche dauerte.
+- **Mythos: Im Winter ruhte jeder Krieg.** Fakt: Die Seefahrt ruhte weitgehend, Heere an Land nicht unbedingt. Im Januar 878 überfiel das dänische Heer in England das westsächsische Chippenham.
+- **Mythos: Die Ernährung blieb immer gleich.** Fakt: Auf Grönland aßen die Nordleute um das Jahr 1000 überwiegend Nahrung vom Land, gegen Ende der Siedlungen um 1450 überwiegend aus dem Meer. Das zeigen Isotopenanalysen an 27 Skeletten.
 
 ## Häufige Fragen
 
 ### Wie kalt war es in der Wikingerzeit?
 
-Die Wikingerzeit fiel in die sogenannte mittelalterliche Warmzeit. Der Winter blieb aber im Norden hart, vor allem in Island und Grönland, und die Dunkelheit war unabhängig vom Klima.
+Genaue Temperaturen kennt niemand. Die mittelalterliche Warmzeit wird meist auf etwa 950 bis 1250 datiert, überschneidet sich also nur mit der späteren Wikingerzeit, und sie verlief regional verschieden. Milde Winter bedeutete sie nicht automatisch: Isotopendaten deuten für Island nach der Besiedlung auf warme Sommer, aber kälter werdende Winter.
 
 ### Was aßen Wikinger im Winter?
 
-Haltbares: Trockenfisch, geräuchertes und gepökeltes Fleisch, Käse, Skyr, Brot und Brei aus Gerste, dazu eingelagerte Äpfel, Nüsse und Hülsenfrüchte, wo sie wuchsen.
+Haltbares: Trockenfisch, geräuchertes und in Molke eingelegtes Fleisch, Käse, Skyr, Brot und Brei aus Gerste, dazu eingelagerte Äpfel, Nüsse und Hülsenfrüchte, wo sie wuchsen.
 
 ### Wie heizten Wikinger ihre Häuser?
 
@@ -100,20 +98,20 @@ Mit einer offenen Feuerstelle in der Hausmitte. In baumarmen Gegenden brannte ma
 
 ### Fuhren Wikinger im Winter zur See?
 
-Selten. Die Schiffe lagen meist an Land, und Fahrten wurden auf Frühjahr bis Herbst gelegt.
+Selten. Der Königsspiegel aus dem 13. Jahrhundert empfiehlt für das offene Meer die Zeit von April bis Ende September.
 
 ### Gab es Wikinger-Ski und Schlittschuhe?
 
-Ja. Schlittschuhe aus Knochen sind aus mehreren Siedlungen bekannt, und Schlitten stammen etwa aus dem Oseberg-Grab.
-
-## Fazit
-
-Der Wikingerwinter war keine Heldenprobe, sondern eine Rechenaufgabe: Futter, Brennstoff, Wolle, Zeit. Wer sie im Herbst richtig löste, saß im Januar warm am Feuer. Wer sich verrechnete, hatte im April ein Problem.
+Ja, beides. Schlittschuhe aus Knochen sind etwa aus Birka und York bekannt. Das Skipaar von Digervarden in Norwegen ist rund 1300 Jahre alt und damit etwas älter als die Wikingerzeit.
 
 ## Quellen
 
-- Snorri Sturluson: Ynglinga saga (Heimskringla)
-- Hávamál, Edda
-- Funde aus Coppergate, York (Jorvik Viking Centre / York Archaeological Trust)
-- Funde aus dem Oseberg-Schiffsgrab (Kulturhistorisk Museum, Oslo)
-- Arneborg et al. 1999: Change of diet of the Greenland Vikings (Radiocarbon)
+- [Snorri Sturluson: Ynglinga saga, Kapitel 8](https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga) (englische Übersetzung)
+- [Hávamál, Strophe 3](https://www.gutenberg.org/cache/epub/73533/pg73533-images.html) (Übersetzung von Henry Adams Bellows, 1923)
+- [Historiska museet, Stockholm: Schlittschuhe der Wikingerzeit](https://historiska.se/en/explore-history/history-hub/viking-age-ice-skates/)
+- [Kulturhistorisk Museum, Oslo: Der Ski aus Reinheimen](https://khm.uio.no/english/collections/objects/the-ski-from-reinheimen.html)
+- York Archaeological Trust: Textilfunde von 16-22 Coppergate
+- Königsspiegel (Konungs skuggsjá), 13. Jahrhundert, Kapitel zur Seefahrt
+- Arneborg et al. 1999: Change of diet of the Greenland Vikings (Radiocarbon 41)
+
+*Bild: Symbolbild.*

@@ -1,6 +1,6 @@
 ---
 title: "How Did Vikings Survive Winter? Stores, Fire, Wool"
-description: "How did Vikings survive winter? Autumn slaughter, turf walls, open hearths, layered wool and bone ice skates: what finds and sagas tell us about the cold season."
+description: "How did Vikings survive winter? Autumn slaughter, turf walls, open hearths, layered wool and bone ice skates: what finds and texts tell us about the cold season."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Viking Winter", "Longhouse", "Viking Clothing", "Viking Food"]
@@ -15,48 +15,48 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-At the winter solstice the sun rises in Reykjavik for only about four hours, and Iceland is exactly where the descendants of Norse settlers had been living since the late 9th century. **How did Vikings survive winter?** Through planning, an autumn slaughter, thick walls, layered wool and a fire that hardly ever went out. The sources say surprisingly little about heroics in blizzards. Mostly it was bookkeeping: how many animals can the farm feed until spring, and how many have to be killed beforehand?
+**How did Vikings survive winter?** With hay for the livestock, an autumn slaughter, food that had been dried, smoked or stored in whey, a hearth fire indoors and several layers of wool. At the winter solstice Reykjavik gets just 4 hours and 7 minutes of daylight, and Norse settlers had been living in Iceland since the late 9th century. The big question there came up back in autumn: how many animals can the farm feed until spring, and how many have to be killed beforehand?
 
-Food preservation has its own article, [How Vikings Preserved Food](/en/blog/how-vikings-preserved-food/). This one looks at the whole system: stores, house, clothing, light, work, and what people actually did in the dark months.
+The details of preserving meat and fish have their own article, [How Vikings Preserved Food](/en/blog/how-vikings-preserved-food/).
 
 ## Winter began with the slaughter
 
-In the old Icelandic calendar the first winter month was **Gormánuður**, the "slaughter month", roughly mid-October to mid-November. The name says it all. A farmer with more livestock than he could carry through the winter on hay and leaf fodder had to kill animals. The meat was salted, smoked or stored in whey, and the fat was kept for lamps and cooking. The rhythm of the months is covered in [The Viking Calendar](/en/blog/viking-calendar-months/).
+In the old Icelandic calendar the first winter month was **Gormánuður**, the "slaughter month", roughly late October to late November by today's reckoning. *Gor* is the half-digested matter in an animal's guts, in other words what slaughtering leaves behind. A farmer with more livestock than the hay could carry through the winter had to kill animals. The meat was smoked, dried, or cooked and kept in sour whey, whose lactic acid stopped it spoiling. Salting was known but much less common, since Iceland lacked salt. The rhythm of the months is covered in [The Viking Calendar](/en/blog/viking-calendar-months/).
 
-The logic is simple and harsh: fodder, not summer herd size, set the limit. A farmer who kept too many cattle risked losing them all in spring. Analyses of animal bones from farm sites often show a telling pattern: many young animals, few old breeding stock. The herd was deliberately cut back before the cold set in.
+Fodder set the limit. A farmer who took too many cattle into winter risked losing more than the surplus by spring. Cattle were the expensive part of the herd: in Iceland they had to be housed all winter, while sheep coped better with the cold and could graze outside for most of the year.
 
-Fodder meant hay from the meadows, dried leaves and twigs, straw and, in coastal regions, even fish and seaweed. Leaf fodder is much debated in research on Scandinavia. What is certain is that the summer hay harvest was among the most important jobs of the year, as [Viking Farm Life Through the Year](/en/blog/viking-farm-life-year/) shows.
+Hay was precious enough that Icelandic farms kept their hayfields close to the house and walled them off against stray livestock, weather and thieves. When it was cut, and what else filled the calendar, is covered in [Viking Farm Life Through the Year](/en/blog/viking-farm-life-year/).
 
 ## The house as a heat store
 
-A Viking house was not a wooden shed with a thatched roof. Especially in tree-poor Iceland and Greenland, walls were built of stacked turf on a stone footing and were thick enough to keep out most of the cold, much like a modern earth bank. Farms with living rooms, storerooms and byre close together have been excavated in both places, and body heat from the animals helped warm the building. It is an old practice that survived in northern Europe into modern times.
+Where building timber was scarce, above all in Iceland and Greenland, walls were built of stacked turf, often on a stone footing. Thick turf blocks the wind and insulates. Where livestock stood under the same roof, their body heat helped warm the place. That was not universal, though: many farms had separate byres.
 
 In Denmark and southern Sweden, timber buildings with post-and-wattle walls daubed with clay dominated. How such halls were laid out inside is described in [Life in the Viking Longhouse](/en/blog/viking-longhouse-life/). For winter, one thing matters most: the **hearth** in the middle of the room. It served for cooking, heating and light. Smoke escaped through an opening in the roof, and what did not escape smoked the stores under the rafters.
 
-Poetry knew how vital fire was. The **Hávamál**, the "Sayings of the High One" in the Poetic Edda, says near its start that the man who comes in with cold knees needs a fire. It belongs to the rules of hospitality and shows how much hospitality in winter was a matter of warmth.
-
-> To understand Norse hospitality, look at it in January: a stranger at the door was quickly a question of life and death.
+Poetry knew how vital fire was. The **Hávamál**, the "Sayings of the High One" in the Poetic Edda, says in stanza 3 that anyone who comes in with cold knees needs a fire, and food and clothing too if they have crossed the mountains. It belongs to the poem's [rules for guests and hosts](/en/blog/havamal-sayings-odin-guests-hosts/). Warmth comes first, even before food.
 
 ## Wool, fur and needle binding: what people wore
 
 The basis of winter clothing was wool worn in layers: an undergarment of linen or fine wool, a tunic and trousers of woollen cloth on top, then a cloak. Fur came as trim and lining. Fabrics and colours are covered in [Viking Clothing and Jewelry](/en/blog/viking-clothing-jewelry/).
 
-One lovely winter find comes from York. The Coppergate excavation produced a sock that is not knitted but made in **nålebinding**, or needle binding. A thick needle and short lengths of yarn are used to work loop by loop. The result is dense, elastic and warm, and the technique long served for mittens and socks. Did every Viking wear them? We have no numbers, but the find shows how mature the technique was.
+One lovely winter find comes from York. The **Coppergate** excavation produced a wool sock from the mid-10th century that is not knitted but made in **nålebinding**, or needle binding. Short lengths of yarn are pulled through the previous loops with a needle, one loop at a time. The sock was started at the toe and worked in rounds. A 10th-century mitten in the same technique survives from Arnheiðarstaðir in Iceland.
 
-Add leather shoes over wool socks, fur-trimmed caps and cloaks closed with brooches. Anyone working outdoors wound strips of cloth around the legs. Another northern speciality was **vaðmál**, a woollen cloth so densely fulled that it was weatherproof and even served as currency in Iceland.
+Add leather shoes, caps and cloaks closed with brooches, plus strips of cloth wound around the legs for outdoor work. **Vaðmál**, a coarse, dense woollen cloth, was usually woven as a twill. It mattered so much in Iceland that from the 11th century at the earliest it served as legal currency.
 
-## Timeline: a Viking winter in six stages
+## Timeline: the six Icelandic winter months
 
-| When | What happened | Note |
+| Month | Starts today around | What we know about it |
 |---|---|---|
-| Mid-October | Winter begins, slaughter, sacrifice "for a good year" | Gormánuður, Ynglinga saga |
-| November | Stores laid in, ships hauled ashore | boat houses, ship finds |
-| December | Midwinter, Yule | [Yule bread](/en/blog/viking-yule-bread-recipe/) |
-| January | Þorri, coldest month, indoor crafts | Þorrablót in Iceland |
-| February | Góa, stores run low | hay and meat counted |
-| March to April | Einmánuður, the lean time before spring | last winter month |
+| Gormánuður | 23 October | Start of winter and slaughter season |
+| Ýlir | 22 November | Name possibly related to Yule, which is disputed ([Yule bread](/en/blog/viking-yule-bread-recipe/)) |
+| Mörsugur | 22 December | "Suet sucker", one of the darkest months |
+| Þorri | 22 January | Gave its name to today's Þorrablót, revived in the 19th century |
+| Góa | 21 February | Sacrifice, assembly and market at Uppsala, according to Snorri |
+| Einmánuður | 23 March | Last winter month, hay and stores still have to hold out |
 
-Snorri Sturluson's **Ynglinga saga** names three great sacrifices a year: at the start of winter, at midwinter and in summer. That fits the table: winter was not skipped, it was framed by ritual.
+The start dates shift slightly from year to year because each month begins on a fixed weekday.
+
+In chapter 8 of the **Ynglinga saga**, Snorri Sturluson names three sacrifices: towards winter for a good year, at midwinter for a good harvest, and in summer for victory. Snorri was writing in the 13th century, long after the conversion to Christianity.
 
 A music tip fits here: *Grim* by Eldruna captures the mood of long evenings by the fire rather well.
 
@@ -64,35 +64,33 @@ A music tip fits here: *Grim* by Eldruna captures the mood of long evenings by t
 
 ## Light, games and stories: what did people do all day?
 
-Indoors there was plenty to do. Winter was the season of handwork: spinning, weaving, sewing, mending nets, carving tool handles and combs. The many loom weights found on farm sites speak of this labour.
+Indoors there was plenty to do. Winter was the season of handwork: spinning, weaving, sewing, mending nets, carving tool handles and combs. How the loom worked is explained in our article on the [warp-weighted loom](/en/blog/viking-warp-weighted-loom/).
 
-Then came games. Board games such as **hnefatafl** are attested in graves and settlements from Ireland to Sweden, and gaming pieces of glass, bone or jet are common finds. For long evenings it was an obvious pastime. And there was storytelling: skaldic verse and sagas were passed on orally before being written down in the 13th century. That they arose in a society spending half the year by the fire is hardly a coincidence. That is our own assessment, with no direct proof, but it is plausible.
+Then there were board games such as [hnefatafl](/en/blog/hnefatafl-viking-board-game/), and storytelling: skaldic verse was passed on by word of mouth long before anyone wrote it down. Long winter evenings probably helped, though that cannot be proved.
 
-Light came from the hearth and small lamps. Soapstone lamps burning oil or fat are known from Shetland and Norway. Tallow candles were a luxury and smelled, well, of tallow.
+Light came from the hearth and from small lamps: hollowed stones filled with fish liver oil or, when available, seal or whale oil. Cottongrass served as the wick.
 
 ## Travel in winter: ships ashore, blades underfoot
 
-The famous longship usually lay ashore in winter. The sailing season ran roughly from spring to autumn, and ships were sheltered in boat houses, Norwegian *naust*. People stayed mobile anyway. The Oseberg burial yielded **sleds**, among them a richly carved ceremonial one, and **bone ice skates**, usually shaped from horse or cattle bones, are known from Hedeby, Birka and York. They were strapped under the shoes and you pushed off with a pole. On frozen lakes and rivers that was fast travel.
+The famous longship usually lay ashore in winter. The Norwegian *King's Mirror* of the 13th century advises against putting out to the open sea from October and allows it again from April. People stayed mobile anyway. The Oseberg burial yielded four **sleds** decorated with carving, and **bone ice skates** are known from Birka and York. They were made from the metatarsals of horses or cattle, with the underside ground flat. Some have holes for straps, but these were not essential: skaters kept their feet on the ice and pushed themselves along with a pole.
 
-Skis were known in the far north, as the figures of Skadi and Ullr suggest. More on that in the article on the [goddess Skadi](/en/blog/skadi-norse-goddess-hunting-winter/).
+There were **skis**, too. In 2014 a ski with its binding intact emerged at the Digervarden ice patch in Reinheimen, Norway, and in 2021 its partner turned up five metres away. The pair is about 1,300 years old, so it dates from shortly before the first Viking raids. In mythology, [Skadi](/en/blog/skadi-norse-goddess-hunting-winter/) and [Ullr](/en/blog/ullr-norse-god-skis-bow/) are the skiers.
 
 ## Myth or fact: what is true about the Viking winter?
 
-- **Myth: Vikings froze in droves.** Fact: houses, clothing and storage were tuned to the cold. The late winter, when stores ran low, was more dangerous.
-- **Myth: They just sat in the dark.** Fact: winter was a time of work and craft, with markets, feasts and visits.
-- **Myth: Everyone went raiding in winter.** Fact: seafaring largely rested, though individual winter voyages happened.
-
-An editorial view to close: the most remarkable thing is not that the winter was survived but how systematically. Isotope studies of the Greenland Norse show that they ate more and more marine food such as seals over time. Adapting to the north was not luck but experience.
+- **Myth: They just sat in the dark.** Fact: winter was a time of work and craft. According to Snorri, Uppsala even held a market lasting about a week in the month of Góa.
+- **Myth: War stopped for the winter.** Fact: seafaring largely did, armies on land not necessarily. In January 878 the Danish army in England seized Chippenham in Wessex.
+- **Myth: The diet never changed.** Fact: around the year 1000 the Greenland Norse ate mostly food from the land, and towards the end of the settlements, around 1450, mostly food from the sea. Isotope analysis of 27 skeletons shows the shift.
 
 ## FAQ
 
 ### How cold was it in the Viking Age?
 
-The Viking Age fell into the so-called Medieval Warm Period. Winters in the north were still hard, especially in Iceland and Greenland, and the darkness was independent of climate.
+Nobody knows exact temperatures. The Medieval Warm Period is usually dated to about 950 to 1250, so it overlaps only with the later Viking Age, and it varied by region. Nor did it guarantee mild winters: isotope records suggest that after the settlement of Iceland summers stayed warm while winters grew colder.
 
 ### What did Vikings eat in winter?
 
-Preserved food: dried fish, smoked and salted meat, cheese, skyr, bread and barley porridge, plus stored apples, nuts and pulses where they grew.
+Preserved food: dried fish, smoked meat and meat kept in whey, cheese, skyr, bread and barley porridge, plus stored apples, nuts and pulses where they grew.
 
 ### How did Vikings heat their houses?
 
@@ -100,20 +98,20 @@ With an open hearth in the middle of the house. In tree-poor regions they also b
 
 ### Did Vikings sail in winter?
 
-Rarely. Ships mostly lay ashore, and voyages were planned from spring to autumn.
+Rarely. For the open sea, the 13th-century King's Mirror recommends the months from April to the end of September.
 
 ### Did Vikings have skis and ice skates?
 
-Skis were known in the north. Bone ice skates come from several settlements, and sleds from the Oseberg grave.
-
-## Conclusion
-
-The Viking winter was less a trial of heroes than a sum: fodder, fuel, wool, time. Whoever got it right in autumn sat warm by the fire in January. Whoever miscalculated had a problem in April.
+Yes, both. Bone ice skates are known from Birka and York, among other places. The pair of skis from Digervarden in Norway is about 1,300 years old, slightly older than the Viking Age.
 
 ## Sources
 
-- Snorri Sturluson: Ynglinga saga (Heimskringla)
-- Hávamál, Poetic Edda
-- Finds from Coppergate, York (York Archaeological Trust)
-- Finds from the Oseberg ship burial (Museum of Cultural History, Oslo)
-- Arneborg et al. 1999: Change of diet of the Greenland Vikings (Radiocarbon)
+- [Snorri Sturluson: Ynglinga saga, chapter 8](https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga)
+- [Hávamál, stanza 3](https://www.gutenberg.org/cache/epub/73533/pg73533-images.html) (translated by Henry Adams Bellows, 1923)
+- [Swedish History Museum, Stockholm: Viking Age ice skates](https://historiska.se/en/explore-history/history-hub/viking-age-ice-skates/)
+- [Museum of Cultural History, Oslo: the ski from Reinheimen](https://khm.uio.no/english/collections/objects/the-ski-from-reinheimen.html)
+- York Archaeological Trust: textile finds from 16-22 Coppergate
+- King's Mirror (Konungs skuggsjá), 13th century, chapter on seafaring
+- Arneborg et al. 1999: Change of diet of the Greenland Vikings (Radiocarbon 41)
+
+*Illustrative image.*
