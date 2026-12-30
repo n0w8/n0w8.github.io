@@ -1,7 +1,7 @@
 ---
 title: "Viking Animals: Horses, Dogs and Cattle in Daily Life"
 description: "Viking animals in daily life: how horses, dogs and cattle shaped wealth, work and belief, from Icelandic horse fights to animals buried in ship graves."
-pubDate: 2026-01-01
+pubDate: 2026-12-30
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Viking Age", "Archaeology", "Iceland", "Ship Burial", "Norse Society"]
 heroImage: "/images/library/alltag/harbor.jpg"

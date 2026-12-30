@@ -1,7 +1,7 @@
 ---
 title: "Wikinger-Tiere: Pferd, Hund und Rind im Alltag"
 description: "Wikinger-Tiere im Alltag: Wie Pferde, Hunde und Rinder Reichtum, Arbeit und Glauben prägten, von Pferdekämpfen auf Island bis zu Tieren in Schiffsgräbern."
-pubDate: 2026-01-01
+pubDate: 2026-12-30
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikingerzeit", "Archäologie", "Island", "Schiffsgrab", "Nordische Gesellschaft"]
 heroImage: "/images/library/alltag/harbor.jpg"
