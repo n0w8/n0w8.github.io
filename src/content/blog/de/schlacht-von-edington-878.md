@@ -1,7 +1,7 @@
 ---
 title: "Schlacht von Edington 878: Der Sieg, der Wessex rettete"
 description: "Schlacht von Edington 878: Wie Alfred nach der Flucht in die Sümpfe von Somerset Guthrums Heer schlug, den Gegner zur Taufe brachte und Wessex rettete."
-pubDate: 2026-01-01
+pubDate: 2026-12-30
 category: "Krieger & Schlachten"
 tags: ["Alfred der Große", "Großes Heidnisches Heer", "Danelaw", "Angelsächsische Chronik", "Angelsachsen", "Wikingerzeit"]
 heroImage: "/images/library/schlachten/warrior-ridge.jpg"

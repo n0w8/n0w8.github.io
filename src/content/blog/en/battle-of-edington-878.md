@@ -1,7 +1,7 @@
 ---
 title: "Battle of Edington 878: The Victory That Saved Wessex"
 description: "Battle of Edington 878: how Alfred went from hiding in the Somerset marshes to defeating Guthrum, forcing his baptism and saving the kingdom of Wessex."
-pubDate: 2026-01-01
+pubDate: 2026-12-30
 category: "Krieger & Schlachten"
 tags: ["Alfred the Great", "Great Heathen Army", "Danelaw", "Anglo-Saxon Chronicle", "Anglo-Saxons", "Viking Age"]
 heroImage: "/images/library/schlachten/warrior-ridge.jpg"
