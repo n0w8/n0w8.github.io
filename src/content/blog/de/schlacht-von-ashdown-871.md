@@ -1,7 +1,7 @@
 ---
 title: "Schlacht von Ashdown 871: Alfreds erster Sieg"
 description: "Schlacht von Ashdown 871: Wie Alfred und König Æthelred auf den Berkshire Downs Bagsecg und die Dänen schlugen, und warum der Sieg das Jahr nicht rettete."
-pubDate: 2026-01-01
+pubDate: 2026-12-31
 category: "Krieger & Schlachten"
 tags: ["Alfred der Große", "Großes Heidnisches Heer", "Angelsächsische Chronik", "Angelsachsen", "Wikingerzeit"]
 heroImage: "/images/library/schlachten/shieldwall.jpg"

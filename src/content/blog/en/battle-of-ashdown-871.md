@@ -1,7 +1,7 @@
 ---
 title: "Battle of Ashdown 871: Alfred's First Victory"
 description: "Battle of Ashdown 871: how Alfred and King Æthelred beat King Bagsecg and the Danes on the Berkshire Downs, and why the win did not save Wessex that year."
-pubDate: 2026-01-01
+pubDate: 2026-12-31
 category: "Krieger & Schlachten"
 tags: ["Alfred the Great", "Great Heathen Army", "Anglo-Saxon Chronicle", "Anglo-Saxons", "Viking Age"]
 heroImage: "/images/library/schlachten/shieldwall.jpg"
