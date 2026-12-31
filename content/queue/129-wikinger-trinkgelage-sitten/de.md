@@ -1,5 +1,5 @@
 ---
-title: "Das Trinkgelage der Wikinger: Regeln, Hörner und Trinksprüche"
+title: "Trinkgelage der Wikinger: Regeln, Hörner und Trinksprüche"
 description: "Das Trinkgelage der Wikinger folgte festen Regeln: Wer saß wo, wem wurde zugetrunken, was verraten Hávamál und Sagas und was sagen Funde über Horn und Becher?"
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
@@ -15,75 +15,81 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-Mehrere Becher, die in fester Reihenfolge kreisten und jeweils einem Gott oder Toten gewidmet waren, beschreibt Snorri Sturluson für ein Opferfest des Königs Håkon im 10. Jahrhundert. Das **Trinkgelage der Wikinger** war also kein bloßes Besäufnis, sondern ein Ritual mit Sitzordnung, Reihenfolge, Gelübden und Gesichtswahrung. Dieser Artikel sortiert, was die Quellen wirklich hergeben, was Archäologen in Gräbern und Hallen gefunden haben und wo die Popkultur übertreibt.
+Beim **Trinkgelage der Wikinger** galten nach den Sagas feste Regeln: Der Platz in der Halle zeigte den Rang, man trank zu zweit oder in der Runde, und bei Opferfesten kamen die Becher für Odin, Njörd und Freyr zuerst. So beschreibt es die Heimskringla für die Feste des Jarls Sigurd im Trøndelag des 10. Jahrhunderts. Aufgeschrieben wurde das allerdings erst um 1230, und manches, was heute als Wikingersitte gilt, steht in keiner Quelle.
 
 ## Was die Quellen über das Gelage sagen
 
-Beschreibungen von Trinkgelagen finden sich vor allem in den **Sagas**, der **Edda** und den Königssagas der Heimskringla. Alle diese Texte wurden erst im 12. und 13. Jahrhundert aufgeschrieben, also Generationen nach der Wikingerzeit. Sie sind keine Protokolle, sondern erzählte Erinnerung, und sie zeigen ein Idealbild, das Isländer des Hochmittelalters von ihren Vorfahren hatten. Trotzdem stimmen die Grundzüge über viele Texte hinweg überein, und das macht sie brauchbar.
+Beschreibungen von Trinkgelagen finden sich vor allem in den **Sagas**, der **Edda** und den Königssagas der Heimskringla. Aufgeschrieben wurden sie überwiegend erst im 12. und 13. Jahrhundert, also Generationen nach der Wikingerzeit. Sie sind keine Protokolle, sondern erzählte Erinnerung.
 
-Der altnordische Begriff für das gemeinschaftliche Trinken ist **sumbl** (oder *sumbel*). Er steht für ein Fest, bei dem der Becher kreist und dabei geredet, gedichtet und geschworen wird. Das Wort ist eng verwandt mit dem altenglischen *symbel*, das im *Beowulf* vorkommt. Auch dort geht die Schale reihum, und die Gäste sprechen Gelübde aus. Der gemeinsame Hintergrund legt nahe, dass die Sitte älter ist als die Wikingerzeit.
+Ein altnordisches Wort für das Festgelage ist **sumbl**. Es ist mit dem altenglischen *symbel* verwandt, das im *Beowulf* vorkommt. Auch dort gehören Prahlreden und Eide zum Trinken in der Halle. Das spricht dafür, dass die Sitte älter ist als die Wikingerzeit.
 
-Wichtig ist der Rahmen: Man trank nicht allein und nicht unkontrolliert nebenher, sondern in der Halle eines Gastgebers, meist zu einem Anlass. Das konnte ein Opferfest (**blót**), ein Erbfest, eine Hochzeit oder die Wintermitte sein. Wie solche Hallen aussahen, beschreibt unser Artikel über das [Wikinger-Langhaus](/blog/wikinger-langhaus-leben/).
+Getrunken wurde bei solchen Festen in der Halle eines Gastgebers, etwa beim Opferfest (**blót**), beim Erbfest (*erfi*) oder zur Wintermitte. Wie solche Hallen aussahen, beschreibt unser Artikel über das [Wikinger-Langhaus](/blog/wikinger-langhaus-leben/).
 
-## Die Regeln: Sitzordnung, Reihenfolge, Gesichtswahrung
+## Die Regeln beim Trinken
 
-Aus den Sagas lässt sich ein Regelwerk zusammensetzen, das nirgends vollständig niedergeschrieben ist. Die folgenden Punkte tauchen aber immer wieder auf:
+Ein vollständiges Regelwerk ist nirgends überliefert. Einzelne Szenen zeigen aber, worauf es ankam:
 
-- **Sitzordnung:** Der Hausherr saß auf dem Hochsitz, die wichtigsten Gäste ihm gegenüber oder an seiner Seite. Wer wo saß, war eine öffentliche Aussage über Rang und Bündnis. Falsch platziert zu werden, konnte eine Beleidigung sein.
-- **Reihenfolge:** Das Trinkgefäß ging reihum, und jeder Gast sprach, bevor er trank, einen Spruch oder ein Gelübde. Wer zögerte oder nichts zu sagen hatte, verlor Ansehen.
-- **Zutrinken:** Man trank einander zu. Ein Zutrunk war eine Ehrung, die den Beschenkten zum Trinken verpflichtete. Ablehnen galt leicht als Affront.
-- **Gelübde:** Der berühmteste Fall ist der **Bragarfull**, der "Bragi-Becher". In der Ynglinga saga (Kapitel 40) sitzt ein Erbe auf dem Schemel vor dem Hochsitz, bis der Becher gebracht wird. Dann gelobt er etwas, trinkt aus und nimmt den Hochsitz ein. Wichtig ist: Ein Gelübde vor Zeugen und Alkohol band trotzdem. Das Gelage war auch ein öffentlicher Vertragsakt.
-- **Gastrecht:** Wer unter dem Dach eines Gastgebers trank, stand unter dessen Schutz, und er schuldete ihm im Gegenzug Benehmen. Über die Verpflichtungen von Gast und Gastgeber lesen Sie mehr im Artikel zu den [Hávamál](/blog/havamal-sprueche-gastfreundschaft/).
+- **Sitzordnung:** Der Gastgeber saß auf dem Hochsitz. Je näher man bei ihm saß, desto ehrenvoller war der Platz. Das führte auch zu Spannungen.
+- **Zu zweit trinken:** In der Egils saga lässt Jarl Arnfid auslosen, welcher Mann und welche Frau sich für den Abend ein Horn teilen. Egil bekommt die Tochter des Jarls zugelost.
+- **In der Runde trinken:** Für Wikinger auf Fahrt galt laut Ynglinga saga (Kapitel 41) das Gegenteil: Sie tranken in der Runde, nicht paarweise mit Frauen. Als König Granmars Tochter Hildigunn den Seekönig Hjörvard darauf hinweist, bricht er den Brauch, setzt sich zu ihr und hält am nächsten Tag um ihre Hand an.
+- **Zutrinken:** Beim Fest auf Atley in der Egils saga (Kapitel 44) gehört zu jedem Trinkspruch ein geleertes Horn. Wer nicht mehr konnte, ließ einen Gefährten einspringen. Egil trinkt dort für seinen Begleiter mit.
+- **Gelübde:** Der bekannteste Fall ist der **Bragarfull**. Nach der Ynglinga saga (Kapitel 40) sitzt der Erbe beim Erbfest auf dem Schemel vor dem Hochsitz, bis der Becher gebracht wird. Er steht auf, legt ein Gelübde ab, trinkt aus und nimmt erst dann den Platz des Vaters ein. König Ingjald schwört so, sein Reich in alle vier Himmelsrichtungen um die Hälfte zu vergrößern. Dann lässt er die Halle mit den betrunkenen Gästen anzünden.
 
-Die Hávamál selbst sind nüchterner, als man erwartet. In den Strophen 11 bis 14 warnt der Sprecher davor, dass Bier nicht so gut für Menschen sei, wie man sage, und dass der "Reiher des Vergessens" (*óminnishegri*) über dem Gelage kreise und dem Trinker den Verstand stehle. Das ist die vielleicht überraschendste Aussage der Quelle: Die Dichtung, die uns das Gelage überliefert, mahnt zugleich zur Mäßigung.
+Ob "Bragarfull" auf den Gott Bragi verweist oder einfach "bester Becher" heißt, ist unklar.
 
-## Wem wurde zugetrunken? Die Minni-Becher
+Die [Hávamál](/blog/havamal-sprueche-gastfreundschaft/) mahnen derweil zur Mäßigung. Bier sei nicht so gut, wie man sage (Strophe 12), und über dem Gelage schwebe der "Reiher des Vergessens" (*óminnishegri*), der den Trinkern den Verstand stiehlt (Strophe 13). Strophe 19 rät, Met in Maßen zu trinken, und versichert, dass niemand getadelt wird, der früh schlafen geht.
 
-Ein Kernstück des Gelages war das Trinken auf Namen, das **minni** (wörtlich "Erinnerung"). In der Saga von Håkon dem Guten (Heimskringla, Kapitel 14) beschreibt Snorri ein Opferfest, bei dem der Becher in einer festen Reihenfolge geweiht wurde. Zuerst trank man auf Odin, "für Sieg und die Macht des Königs", dann auf Njörd und Freyr "für Ernte und Frieden". Anschließend folgte ein Becher für den König selbst, und viele tranken auf ihre verstorbenen Verwandten, die man **minni** nannte.
+## Welche Trinksprüche hatten die Wikinger?
 
-Auch der christliche König Håkon wurde nach dieser Darstellung gezwungen, an dem Gelage teilzunehmen, und er bekreuzigte den Becher, was zu Streit führte. Daran sieht man, dass der Zutrunk religiös aufgeladen war: Wer ihn verweigerte, verweigerte die Gemeinschaft. Später, als das Christentum sich durchsetzte, wurden die Namen ausgetauscht. Aus Odin wurde Christus, aus Njörd und Freyr Maria oder Heilige, das Ritual blieb. Dieser Befund passt zu dem, was wir über den Wandel der Religion wissen, siehe auch unseren Beitrag zum [Thing](/blog/thing-versammlung-wikinger-recht/), wo Beschlüsse und Rechtsbräuche neben dem Glauben standen.
+Die Heimskringla beschreibt in der Saga von Håkon dem Guten die Opferfeste im Trøndelag. Die Becher wurden über das Feuer in der Hallenmitte gereicht, der Gastgeber weihte sie, und dann trank man in dieser Folge:
 
-## Zeitleiste: Das Gelage im Lauf der Jahrhunderte
+1. auf **Odin**, für Sieg und Macht des Königs
+2. auf **Njörd und Freyr**, für gute Ernte und Frieden
+3. den **Bragarfull**, den viele danach leerten
+4. das **minni**, den Gedächtnisbecher für verstorbene Angehörige und Freunde
 
-1. **Um 98:** Tacitus schildert in der *Germania* (Kapitel 22), dass die Germanen Gelage zum Beraten und Versöhnen nutzen. Das ist kein nordischer Text, aber ein früher Beleg für die Verbindung von Trinken und Politik.
-2. **Frühes 7. Jahrhundert:** Im Schiffsgrab von Sutton Hoo (England) lagen Trinkhörner mit Metallbeschlägen. Sie sind angelsächsisch, zeigen aber die gleiche Elitenkultur.
-3. **9. und 10. Jahrhundert:** In wikingerzeitlichen Gräbern Skandinaviens tauchen Becher, Hörner und Importgläser auf.
-4. **Um 1000:** Das Christentum setzt sich in Norwegen und Island durch, die Zutrunk-Namen wechseln.
-5. **Um 1230:** Snorri Sturluson schreibt die Heimskringla nieder und prägt unser Bild vom Gelage.
+Die altnordische Formel dazu lautet *til árs ok friðar*, "auf ein gutes Jahr und Frieden".
+
+Wie heikel das werden konnte, zeigt eine Szene in Lade. Der christliche König Håkon bekreuzigt das Horn, das Jarl Sigurd zuvor Odin geweiht hat. Als ein Bauer nachfragt, rettet Sigurd die Lage: Der König habe nur Thors Hammerzeichen gemacht. Am nächsten Tag drängen die Bauern Håkon, vom Opferpferd zu essen. Er hält schließlich nur den Mund über den Dampf des Kessels.
+
+Das Christentum schaffte den Brauch nicht ab. Man trank das *minni* nun auf Christus, Maria und Heilige wie Michael.
 
 ## Hörner, Becher und Gläser: Was Funde zeigen
 
-Das Trinkhorn ist das Symbol des Wikingers, aber wie viel stimmt davon? Wir sollten ehrlich sein: In den Quellen kommen **Trinkhörner** vor, auch in der Bildkunst. Auf einem Fund aus Hårby auf Fünen (Dänemark, 9. Jahrhundert) reicht eine kleine Silberfigur, meist als Walküre gedeutet, ein Horn dar. Das Motiv der Frau, die den Becher reicht, begegnet auch auf Bildsteinen aus Gotland.
+**Trinkhörner** gab es wirklich. Horn selbst vergeht meist im Boden, übrig bleiben die **Metallbeschläge** von Rand und Spitze. Im Grab Bj 523 in Birka lagen zwei verzierte Hörner mit Silberbeschlägen. Die meisten Hörner stammten wohl von Hausrindern und fassten weniger als einen halben Liter. Viel größer waren die Auerochsenhörner aus dem angelsächsischen Schiffsgrab von Sutton Hoo, das in die Jahre 610 bis 635 datiert wird.
 
-Horn selbst vergeht im Boden. Was man findet, sind meist die **Metallbeschläge**, also Mundrand und Spitze. Das erklärt, warum Archäologen Hörner seltener belegen, als die Popkultur vermuten lässt. Neben Hörnern gab es **Holzbecher**, **Keramik** und besonders bei Reichen importierte **Glasbecher** aus dem Rheinland. Ein bekanntes Stück ist der silberne **Jelling-Becher** aus dem Grab von Jelling (Dänemark), ein kleiner Trinkbecher mit Tierornamentik aus dem 10. Jahrhundert.
+Auf dem gotländischen Bildstein von Tjängvide reicht eine Frau einem Reiter auf achtbeinigem Pferd ein Horn. Meist deutet man sie als [Walküre](/blog/walkueren/), die einen Toten in Walhall oder Odin selbst empfängt.
 
-Ein praktischer Nachteil des Horns: Man kann es nicht abstellen, solange es gefüllt ist. Wer ein Horn nahm, musste es leeren oder halten. Das passt zur Regel, dass Zutrinken eine Verpflichtung war, ist aber eine Überlegung von uns und kein Quellenzitat.
+Daneben trank man aus Bechern von Holz, Metall und Glas. Glaswaren kamen aus Westeuropa nach Haithabu. Der silberne **Jelling-Becher**, der um 958/959 ins Grab kam, ist innen vergoldet und nur 4,3 Zentimeter hoch, also eher Schnapsglas als Humpen.
 
-## Das Winterfest: Jól und die Pflicht zum Bier
+Ein gefülltes Horn kann man nicht abstellen. Das passt gut zu Runden, in denen ausgetrunken oder weitergereicht wurde, ist aber unsere Überlegung und steht in keiner Quelle.
 
-Besonders wichtig war das Gelage in der dunklen Jahreshälfte. Das Fest **jól**, aus dem das deutsche Wort Julfest stammt, fiel in die Wintermitte. In der Saga von Håkon dem Guten heißt es, dass jeder Bauer zu diesem Fest eine bestimmte Menge Bier brauen sollte und dass das Fest so lange dauerte, wie das Bier reichte. Ob das wörtlich galt oder eine Zuspitzung des Erzählers ist, wissen wir nicht. Klar ist aber, dass Brauen eine Gemeinschaftspflicht war: Das Gelage wurde vorbereitet, über Wochen, und es band den ganzen Hof ein. Wie der Hof das Jahr über arbeitete, zeigt unser Beitrag zum [Jahresablauf auf dem Wikinger-Bauernhof](/blog/wikinger-bauernhof-jahresablauf/).
+## Jól: Bier als Pflicht
+
+Laut Heimskringla verlegte König Håkon das Fest **jól** auf den Termin des christlichen Weihnachtsfests. Jeder musste dafür bei Strafe Bier aus einer festgelegten Menge Malz brauen und feiern, solange das Bier reichte. Vorher begann jól in der Mittwinternacht und dauerte drei Tage. Auch das norwegische Gulathing-Gesetz schrieb später Julbier vor, nun geweiht im Namen Christi und Marias. Wann im Jahr gebraut und gearbeitet wurde, zeigt unser Beitrag zum [Jahresablauf auf dem Wikinger-Bauernhof](/blog/wikinger-bauernhof-jahresablauf/).
 
 ## Was wurde getrunken?
 
 | Getränk | Grundstoff | Wer trank es? |
 |---|---|---|
-| Bier (*öl*) | Gerste, Wasser, Hefe | Das Alltagsgetränk fast aller |
-| Met (*mjöðr*) | Honig, Wasser | Teurer, eher bei Festen und in Eliten |
-| Wein | Importierte Trauben | Selten, nur Reiche mit Handelskontakt |
+| Dünnbier (*öl*) | Gerste | Alltagsgetränk, auch für Kinder |
+| Starkbier (*öl*) | Gerste | Bei Festen |
+| Met (*mjöðr*) | Honig, Wasser, Gewürze | Bei Festen, oft neben Starkbier |
+| Wein | Importierte Trauben | Nur wenige Reiche |
 
-Bier war das Getränk der Gelage, und es war kein klares Pils: Es wurde nach heutigem Wissen trüb und eher leicht gebraut, teils mit Gagel oder anderen Kräutern gewürzt. Wer Met selbst nachbrauen möchte, findet unser Rezept in [Met selber machen](/blog/met-selber-machen/). Ein Stück Mythos steckt im Met der Dichtung, dazu der Artikel über den [Skaldenmet](/blog/skaldenmet-odin-dichtkunst/).
+Die Einteilung folgt dem dänischen Nationalmuseum. Zum Nachbrauen haben wir Rezepte für [Wikinger-Bier](/blog/wikinger-bier-brauen-rezept/) und [Met](/blog/met-selber-machen/). Welche Rolle der Met im Mythos spielt, erzählt der Artikel über den [Skaldenmet](/blog/skaldenmet-odin-dichtkunst/).
 
-## Mythos und Fakt
+## Drei Irrtümer
 
-**Mythos:** "Wikinger tranken aus den Schädeln ihrer Feinde." Fakt: Dieses Bild geht auf einen Übersetzungsfehler zurück, bei dem ein poetischer Ausdruck für Horn, "Bogen des Schädels", wörtlich genommen wurde. Belege für Schädelbecher gibt es nicht.
+**"Wikinger tranken aus den Schädeln ihrer Feinde."** Das geht auf einen Übersetzungsfehler zurück. Im Gedicht *Krákumál* trinken die Helden Bier aus den "krummen Zweigen der Schädel", also aus Hörnern. Ole Worm machte daraus im 17. Jahrhundert auf Latein die Schädel der Erschlagenen. Schädelbecher kennt nur die Sage: Wieland der Schmied fertigt sie dort aus den Köpfen der Königssöhne.
 
-**Mythos:** "Jedes Gelage endete in einer Schlägerei." Fakt: Die Sagas erzählen Streit, weil Streit gute Geschichten liefert. In der Egils saga etwa erbricht sich der junge Egil bei einem Gelage auf einen Mann, was ein Skandal ist, gerade weil es die Ausnahme war. Der Normalfall wird in den Sagas nicht erzählt.
+**"Schlechtes Benehmen gehörte dazu."** Die Egils saga (Kapitel 71) zeigt das Gegenteil. Egil drückt seinen Gastgeber Ármóð nach zu viel Bier gegen einen Pfosten und erbricht sich ihm ins Gesicht. Ármóðs Leute sind empört: Er hätte dafür hinausgehen müssen.
 
-**Mythos:** "Die Wikinger kannten keine Trinkregeln." Fakt: Das Gegenteil ist belegt, siehe Sitzordnung, Zutrunk und Gelübde oben.
+**"Beim Trinken wurde nur gefeiert."** Schon Tacitus schreibt um 98 über die Germanen, dass sie beim Gelage über Versöhnungen, Ehen, Anführer, Krieg und Frieden beraten und erst am nächsten Tag nüchtern entscheiden (*Germania*, Kapitel 22). Von Schlägereien mit Verletzten berichtet er im selben Kapitel. Nordisch ist diese Quelle nicht, aber das Muster passt zu den Sagas.
 
-## Unsere Einschätzung
+## Wie verlässlich ist das alles?
 
-Wer das Trinkgelage der Wikinger nur als Rausch liest, übersieht seine Funktion. Es war ein Ort, an dem **Bündnisse bestätigt, Erbfolgen öffentlich gemacht und Versprechen bezeugt** wurden. Die Hávamál mahnen zur Mäßigung, die Sagas zeigen Ausreißer, und die Funde zeigen, dass man für das Fest gern Aufwand betrieb. Wir halten das Bild vom ständig betrunkenen Wikinger für eine Verzerrung der Heldendichtung. Gleichzeitig dürfen wir die Quellen nicht überfordern: Alle Texte sind spät, Details wie die genaue Reihenfolge der Becher kennen wir nur aus einzelnen Stellen. Eine Wahrheit über jedes Gelage gibt es nicht, wohl aber ein erkennbares Grundmuster.
+Am sichersten sind die Gefäße, denn die liegen im Museum. Für die Trinkfolge beim Opferfest stützen wir uns dagegen vor allem auf einen einzigen Text, geschrieben mehr als 200 Jahre nach König Håkon von einem christlichen Autor. Wir halten den Rahmen aus Rang, Zutrunk und Gelübde für glaubwürdig, weil ihn mehrere Sagas und der *Beowulf* teilen. Die genaue Reihenfolge der Becher würden wir nicht auf jede Halle übertragen.
 
 Zur Stimmung passt ein Lied, das das Thema mit einem Augenzwinkern aufgreift:
 
@@ -91,9 +97,13 @@ Zur Stimmung passt ein Lied, das das Thema mit einem Augenzwinkern aufgreift:
 
 ## Quellen
 
-- Snorri Sturluson, *Heimskringla*: Ynglinga saga (Kapitel 40, Bragarfull) und Hákonar saga góða (Kapitel 14, Opfertrunk).
-- *Hávamál*, Strophen 11 bis 14 (Edda), zur Wirkung des Biers.
-- *Egils saga Skalla-Grímssonar* (Gelageszene des jungen Egil).
-- Tacitus, *Germania*, Kapitel 22.
-- *Beowulf* (symbel-Szenen) und Funde aus Sutton Hoo (British Museum).
-- Nationalmuseet Dänemark, Seiten zu Hårby-Figur und Jelling-Becher.
+Kapitelzahlen weichen je nach Ausgabe voneinander ab.
+
+- *Heimskringla*, meist Snorri Sturluson zugeschrieben: [Saga von Håkon dem Guten](https://en.wikisource.org/wiki/Heimskringla/Hakon_the_Good%27s_Saga) (in dieser Übersetzung Kapitel 15 bis 18) und [Ynglinga saga](https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga) (Kapitel 40 und 41)
+- *Egils saga*, [Kapitel 71 auf Altnordisch](https://bookdown.org/eythorbj/Egils_saga/kafli-egill-fann-armo-skegg-.html), dazu Kapitel 44 und 48
+- *Hávamál*, Strophen 11 bis 14 und 19
+- Tacitus, *Germania*, Kapitel 22
+- Nationalmuseet Dänemark, [Beer and mead](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/food/beer-and-mead)
+- James Andersen, "A Toast from the High Seat", University of Wisconsin-Madison (2019), zu Sitzordnung und Trinksprüchen
+- World Tree Project, Seite zum Schädelbecher-Mythos
+- Wikipedia, Artikel "Bragarfull", "Gorm's Cup", "Drinking horn", "Sutton Hoo" und "Tjängvide image stone"

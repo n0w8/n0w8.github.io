@@ -1,6 +1,6 @@
 ---
 title: "Viking Blood Eagle: Myth or Real Execution?"
-description: "Viking blood eagle myth: what Knútsdrápa, the Orkneyinga saga and Ragnarssona þáttr really say, why Roberta Frank objected, and where scholars stand today."
+description: "Was the Viking blood eagle real? What Knútsdrápa, Orkneyinga saga and Ragnarssona þáttr say, what an anatomy study found and why doubts remain."
 pubDate: 2026-01-01
 category: "Geschichte"
 tags: ["Blood Eagle", "Viking Age", "Sagas", "Ivar the Boneless", "Anglo-Saxon Chronicle", "Viking Myths"]
@@ -14,106 +14,95 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-# Viking Blood Eagle: Myth or Real Execution?
-
-Not a single text from the Viking Age clearly describes the blood eagle - the detailed accounts come from sagas written down around 1200 at the earliest, more than three centuries after the alleged deeds. Yet the **blood eagle** is widely treated as *the* signature of Viking cruelty: the victim is bound face down, the ribs are cut from the spine and spread outward like wings, and the lungs are pulled out. Television has spread the image to millions. Whether any real act lies behind it is one of the most heated debates in Viking studies, and the honest answer is: we do not know.
-
-This article sorts the sources, lays out the arguments of both camps and separates what is documented, what is interpretation and what is pure storytelling.
+Nobody has proved that Vikings ever executed anyone by **blood eagle**. There is no archaeological find, and the only Viking Age text that fits is one ambiguous stanza of poetry. The detailed accounts come from sagas composed some three centuries or more after the alleged deeds. In them an eagle is cut into the victim's back; in the goriest versions the ribs are severed from the spine and the lungs pulled out. It would have been anatomically possible, as a study in the journal Speculum has shown. That does not mean it happened.
 
 ## What the sources actually report
 
-The scene survives in only a few places. What matters is **how far** each source sits from the events.
+The Speculum study works through nine medieval accounts. The most important concern just two historical men, King Ælla and the king's son Hálfdan. What matters is **how far** each source sits from the events, and what it actually mentions.
 
 | Source | Date | Victim | What it says |
 |---|---|---|---|
-| Knútsdrápa (skaldic poem) | early 11th c. | King Ælla of Northumbria | An ambiguous stanza: an eagle is carved "on Ælla's back", or Ælla receives "the eagle" |
-| Orkneyinga saga | late 12th / 13th c. | Hálfdan háleggr (Halfdan Long-Leg) | Torf-Einarr kills him by cutting an eagle into his back |
-| Ragnarssona þáttr | 13th c. | King Ælla | Ivar's revenge for Ragnar: the eagle is cut into the back, ribs severed, lungs removed |
-| Anglo-Saxon Chronicle | 9th-11th c. | Ælla and Osberht | Both kings fall in 867 at York - no word about an execution |
+| Anglo-Saxon Chronicle | entry for 867 | Ælla and Osberht | Both kings fall in the fight for York, no word of an execution |
+| Knútsdrápa (skaldic poem by Sigvatr) | between 1020 and 1038 | King Ælla of Northumbria | Ivar has Ælla's back cut with an eagle, ambiguous; no ribs, no lungs |
+| Orkneyinga saga | late 12th / early 13th c. | Hálfdan háleggr (Halfdan Long-Leg) | Eagle, ribs, lung; Torf-Einarr offers the victim to Odin |
+| Saxo Grammaticus, Gesta Danorum | not finished before 1208 | Ælla | Eagle on the back, salt rubbed into the wounds |
+| Heimskringla (Snorri) | c. 1230 | Hálfdan háleggr | Eagle, ribs, lungs; no mention of Odin |
+| Ragnars saga loðbrókar | 13th c. | Ælla | A woodcarver marks the eagle; no ribs, no lungs |
+| Ragnarssona þáttr | c. 1300 | Ælla | Eagle, ribs, lungs |
 
-The table shows the core problem. The only source close in time to the ninth century is a skaldic poem from the early eleventh. The **Anglo-Saxon Chronicle**, our best contemporary witness for the conquest of Northumbria, says only that Ælla and Osberht died fighting at York in 867. No eagle, no torture.
+Then there is pure heroic legend: in the Eddic poem *Reginsmál* and in *Norna-Gests þáttr* the victim is a son of Hunding, the enemy of Sigurd.
+
+The **Anglo-Saxon Chronicle** stands closest to the events. It says the Northumbrians broke into York, were slaughtered inside and outside the town, and that both kings died on the spot. No eagle, no torture.
 
 ## The stanza everything hangs on
 
-The dispute turns on a single skaldic stanza in the **Knútsdrápa**, a praise poem for King Cnut the Great. Skaldic verse works with **kennings**, figurative circumlocutions, and that is exactly where the difficulty lies. Read literally, the stanza says Ivar "had an eagle carved on Ælla's back". Read figuratively, it says Ælla was defeated and killed and his body was left to the **eagles** as carrion, a standard skaldic motif in which ravens and eagles feed on the fallen.
+The dispute turns on a single skaldic stanza in the **Knútsdrápa** by the Icelander Sigvatr Þórðarson, a praise poem for King Cnut the Great. It runs:
 
-The scholar **Roberta Frank** argued in her much-cited 1984 article *"Viking Atrocity and Skaldic Verse: The Rite of the Blood-Eagle"* (English Historical Review) that later saga writers misread a poetic phrase literally and built a ritual out of it. She also pointed out that Christian martyr legends contained comparable images of torture that may have influenced medieval writers. Others, among them **Alfred Smyth**, treated the blood eagle as a real rite connected with offerings to Odin. The debate has never fully settled.
+> *Ok Ellu bak at lét hinns sat Ívarr ara Jórvík skorit.*
 
-> Read the stanza literally and you get a torture. Read it as a kenning and you get a defeated army and hungry birds. Grammar alone does not decide it.
+The usual translation is that Ivar, who sat at York, had Ælla's back cut with an eagle. But it can also be read as a battlefield image: Ælla fell, and an **eagle** tore at his back, the carrion bird that skaldic verse sets beside the slain.
 
-## The Hálfdan case: late saga, late details
+**Roberta Frank** argued in her much-cited 1984 article *"Viking Atrocity and Skaldic Verse: The Rite of the Blood-Eagle"* (English Historical Review) that later saga writers misunderstood phrases like this and made a ritual out of them. She linked the gorier details to Christian martyr stories such as that of Saint Sebastian. Her reading has one clear advantage: Ælla then dies on the battlefield, just as the Chronicle says. **Alfred Smyth**, by contrast, had argued in the 1970s for a real human sacrifice to Odin. The question is still open.
 
-The second scene is in the **Orkneyinga saga**, composed in the late twelfth or thirteenth century. There Earl **Torf-Einarr** of Orkney avenges his father by capturing the king's son Hálfdan háleggr and cutting "the eagle into his back". Again, the saga is a work of literature. It tells of events around the end of the ninth century, knows earlier texts and was reworked over generations. As proof of a real practice it is weak; as proof that people in **Iceland and Orkney around 1200** could tell such a story, it is excellent.
+## The Hálfdan case: what Einarr's own verses say
 
-Note the difference between sources: the Orkneyinga saga mentions only the carving of the eagle. The infamous details about ribs and lungs come from later tradition. With each retelling the scene becomes **more precise, not more certain** - a classic mark of literary embellishment.
+In the **Orkneyinga saga**, Earl **Torf-Einarr** avenges his father on Hálfdan háleggr, a son of Harald Fairhair. He captures him, has an eagle cut into his back, the ribs severed and a lung drawn out, and gives him to Odin for victory. Snorri, who used this saga as a source, tells it in much the same way in Heimskringla, but leaves Odin out.
 
-## Myth box: three claims fact-checked
+The strongest counter-argument comes from Einarr himself. Five stanzas on the feud survive under his name, and in them Hálfdan seems to die in a volley of spears. An eagle does appear, but only as a carrion bird. That may be what gave the saga writers their blood eagle. The *Historia Norvegiæ* also reports Hálfdan's death in Orkney without saying how he died.
 
-**Claim 1: "The blood eagle was a common Viking ritual."** False or unproven. There are two or three individual cases, all in late sagas. No regular practice is described anywhere.
+There is no neat escalation from text to text, by the way. Ribs and lungs are already there in the Orkneyinga saga, yet missing from Ragnars saga. Storytellers used the motif in different ways.
 
-**Claim 2: "It was a sacrifice to Odin."** A modern interpretation. The sources say nothing of a sacrifice; they tell revenge stories. The link to Odin was made by scholars, not by the texts.
+## Was the blood eagle anatomically possible?
 
-**Claim 3: "Archaeology confirmed it."** False. No skeleton is known that clearly shows such an act. Whether the procedure would even be anatomically possible as described is debated, even among those who accept its historicity.
+Yes, but not the way television shows it. Luke John Murphy, Heidi Fuller, Peter Willan and Monte Gates modelled the procedure with anatomy software for the journal *Speculum*. With the tools of the time it would have been difficult but feasible. The victim would have known little of it: once the blade opens the chest, blood loss or suffocation kills within seconds. Ribs and lungs would have been worked on a corpse, and the lungs would not have fluttered. The authors expressly leave open whether the ritual was ever performed.
+
+## Three claims fact-checked
+
+**"The blood eagle was a common Viking ritual."** Unproven. The texts describe individual acts of revenge on high-ranking men, not a regular practice.
+
+**"It was a sacrifice to Odin."** Only the Orkneyinga saga says so outright. In the other versions the point is revenge.
+
+**"Archaeology has confirmed it."** False. No skeletal find documents a blood eagle. The Gotland picture stone Stora Hammars I is often cited: it shows a person on a kind of altar with a large bird of prey above. The National Museum of Denmark reads the scene as a possible sacrifice to Odin. It cannot be securely identified as a blood eagle.
 
 ## Ivar, Ælla and revenge for Ragnar
 
-Why does the legend cling to Ivar the Boneless? Because it fits saga logic so well. In the story **Ragnar Lothbrok** was thrown into a snake pit by Ælla, and his sons sailed to England for revenge. The blood eagle crowns that tale: a punishment matched to the crime, carried out by the son who could not walk. For the historical core, read our articles on [Ivar the Boneless](/en/blog/ivar-the-boneless-viking-history/) and on the [legend of Ragnar Lothbrok](/en/blog/ragnar-lothbrok-legend-truth/).
+Why does the legend cling to Ivar the Boneless? Because it fits saga logic so well. In the story **Ragnar Lothbrok** was thrown into a snake pit by Ælla, and his sons sailed to England for revenge. The blood eagle is the climax of that tale, the answer to a father's agonising death. In Saxo, though, it is Ivar's brothers Björn and Sigurd who kill Ælla. For the historical core, read our articles on [Ivar the Boneless](/en/blog/ivar-the-boneless-viking-history/) and on the [legend of Ragnar Lothbrok](/en/blog/ragnar-lothbrok-legend-truth/).
 
-What is secure is the frame: the **Great Heathen Army** landed in East Anglia in 865, took York in 866, and in 867 Ælla and Osberht fell trying to retake the city. Exactly how Ælla died, we do not know. The wider context is in our article on the [Great Heathen Army](/en/blog/great-heathen-army/).
+What is secure is the frame: the **Great Heathen Army** came to England in 865 and wintered in East Anglia, took York in November 866, and in March 867 Ælla and Osberht fell trying to retake the city. The wider context is in our article on the [Great Heathen Army](/en/blog/great-heathen-army/).
 
 Listen to *Ívarr hinn Beinlausi* while you read on:
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/zkNzKsIwAuc" title="Ívarr hinn Beinlausi (Ivar the Boneless)" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
-## Timeline: from 867 to the TV series
+## Our verdict
 
-- **867:** Ælla and Osberht fall at York (Anglo-Saxon Chronicle).
-- **early 11th c.:** The Knútsdrápa mentions the eagle in an ambiguous stanza.
-- **around 1200:** The Orkneyinga saga tells the Hálfdan story.
-- **13th c.:** Ragnarssona þáttr describes ribs and lungs.
-- **1984:** Roberta Frank challenges the literal reading.
-- **21st c.:** Popular culture makes the blood eagle world famous.
+We think the blood eagle is more likely a storyteller's motif than a real method of execution. For both historical victims the older tradition contradicts the saga: Ælla falls in battle according to the Chronicle, and Hálfdan dies by spears according to Einarr's verses. In both cases the eagle belongs to the battlefield. The ritual still cannot be ruled out, because Sigvatr's stanza allows the literal reading and the act was technically possible.
 
-It is striking that the most detailed version is also the youngest. The further a source sits from 867, the better it knows what supposedly happened.
-
-## Why the story works so well
-
-You need not believe in the ritual to see why it survived. First, it feeds a stereotype: Vikings as **barbarians** who do terrible things to enemies, which matches monastic chronicles that painted them as pagans. Second, the image is vivid - an eagle made of flesh and bone is not easily forgotten. Third, popular culture eagerly picked up the scene and elaborated it until many now regard it as "fact".
-
-Our view: the evidence is not enough to treat the blood eagle as a real practice, and it is not enough to rule it out entirely. More likely it arose in storytelling, a blend of misread skaldic poetry and the wish to express revenge symbolically. Presenting it as established fact is wrong. Dismissing it as pure invention overlooks that specialists still disagree.
-
-## What remains: how to work with such sources
-
-The blood eagle is a lesson in handling Viking sources generally. Skaldic verses are old but hard to read. Sagas are readable but late. Chronicles are close in time but Christian in outlook and barely know the Norse side. To test any dramatic claim about the Viking Age, ask three questions: **When was it written down? By whom? Is there a second, independent source?** For the blood eagle the answers are: centuries later, by Icelanders and Orcadians with literary ambitions, and no.
-
-Similar cases appear with berserkers, horned helmets or Ragnar's death. It always pays to ask what the source really says and what reception later made of it.
+For a similar case, where later images have buried the finds, see our article on the [horned helmet myth](/en/blog/viking-horned-helmet-myth/).
 
 ## Frequently asked questions
 
 ### Did the blood eagle really exist?
 
-That is open. All we can prove is that saga authors of the twelfth and thirteenth centuries told the scene. Proof of a real execution in the ninth century is missing.
+That is open. We know that medieval authors told the story. Proof of a real execution in the ninth century is missing.
 
 ### Who was supposedly killed by the blood eagle?
 
-According to the sagas, King Ælla of Northumbria (by Ivar) and Hálfdan háleggr (by Torf-Einarr). In both cases the sources are much later than the events.
+King Ælla of Northumbria, by Ivar or his brothers depending on the text, and Hálfdan háleggr, by Torf-Einarr. In heroic legend a son of Hunding suffers it too.
 
-### What does the Anglo-Saxon Chronicle say?
+### How long would the victim have survived?
 
-Nothing. It only reports that Ælla and Osberht fell in the fight for York in 867.
+Only seconds once the chest was opened, according to the Speculum study. The drawn-out agony of film and television does not hold up medically.
 
 ### Was the blood eagle a sacrifice to Odin?
 
-That is a modern interpretation. The sources describe revenge, not sacrifice.
-
-### Why is it shown so often in films?
-
-Because the image is strong and unambiguous. Dramatically, a ritual works better than an open source situation.
+Only in the Orkneyinga saga. The other texts describe revenge.
 
 ## Sources and further reading
 
 - Roberta Frank: *Viking Atrocity and Skaldic Verse: The Rite of the Blood-Eagle*, English Historical Review 99 (1984)
-- Orkneyinga saga; Ragnarssona þáttr; Knútsdrápa (skaldic verse)
-- Anglo-Saxon Chronicle, entry for 867
-- [Wikipedia: Blood eagle](https://en.wikipedia.org/wiki/Blood_eagle)
-- [Encyclopaedia Britannica: Blood eagle](https://www.britannica.com/topic/blood-eagle)
+- Luke John Murphy et al.: *An Anatomy of the Blood Eagle*, Speculum 97 (2022), with the [Keele University press release](https://www.keele.ac.uk/about/news/2021/december/blood-eagle/viking-ritual-anatomy.php)
+- [Ragnarssona þáttr in Old Norse and English](https://germanicmythology.com/FORNALDARSAGAS/ThattrRagnarsSonar.html), including the Knútsdrápa stanza
+- [Heimskringla, Harald Fairhair's saga](https://en.wikisource.org/wiki/Heimskringla/Harald_Harfager%27s_Saga), chapter 31
+- [Anglo-Saxon Chronicle](https://www.gutenberg.org/ebooks/657), entry for 867
+- [Wikipedia: Blood eagle](https://en.wikipedia.org/wiki/Blood_eagle), overview of the accounts

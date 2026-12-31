@@ -15,75 +15,81 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-Several cups passed in a fixed order, each dedicated to a god or to the dead: that is how Snorri Sturluson describes a sacrificial feast held by King Håkon in the 10th century. The **Viking drinking feast** was not simply a binge. It was a ritual with seating order, sequence, vows and saving face. This article sorts out what the sources actually say, what archaeologists have found in graves and halls, and where pop culture exaggerates.
+According to the sagas, a **Viking drinking feast** had firm rules: your place in the hall showed your rank, people drank in pairs or in a circle, and at sacrificial feasts the cups for Odin, Njörd and Freyr came first. That is how Heimskringla describes the feasts of Earl Sigurd in 10th century Trøndelag, Norway. It was only written down around 1230, though, and some of what passes for Viking custom today appears in no source at all.
 
 ## What the sources say about the feast
 
-Descriptions of drinking feasts come mostly from the **sagas**, the **Eddas** and the kings' sagas of the *Heimskringla*. All of these were written down in the 12th and 13th centuries, generations after the Viking Age. They are not minutes of real events but remembered stories, and they show an ideal that medieval Icelanders held of their ancestors. Still, the basic outline agrees across many texts, which makes them usable.
+Descriptions of drinking feasts come mostly from the **sagas**, the **Eddas** and the kings' sagas of the *Heimskringla*. Most were written down in the 12th and 13th centuries, generations after the Viking Age. They are not minutes of real events but remembered stories.
 
-The Old Norse word for communal drinking is **sumbl**. It means a feast where the cup goes round while people talk, recite poetry and swear oaths. It is closely related to Old English *symbel*, which appears in *Beowulf*, where the cup also goes around and guests make vows. That shared background suggests the custom is older than the Viking Age.
+One Old Norse word for such a feast is **sumbl**. It is related to Old English *symbel*, which appears in *Beowulf*, where boasts and oaths are likewise part of drinking in the hall. That suggests the custom is older than the Viking Age.
 
-The setting matters: people did not drink alone or casually on the side, but in a host's hall, usually on an occasion such as a sacrificial feast (**blót**), an inheritance feast, a wedding or midwinter. For what such halls looked like, see our article on the [Viking longhouse](/en/blog/viking-longhouse-life/).
+The setting was a host's hall and an occasion such as a sacrificial feast (**blót**), an inheritance feast (*erfi*) or midwinter. For what such halls looked like, see our article on the [Viking longhouse](/en/blog/viking-longhouse-life/).
 
-## The rules: seating, order, saving face
+## The rules of drinking
 
-No source lays out a complete rulebook, but a pattern can be assembled from the sagas. These points come up again and again:
+No complete rulebook survives, but individual scenes show what mattered:
 
-- **Seating:** The host sat in the high seat, the most important guests opposite or beside him. Where you sat was a public statement about rank and alliance. Being seated wrongly could be an insult.
-- **Order:** The vessel went round, and each guest spoke a line or a vow before drinking. Hesitating or having nothing to say cost prestige.
-- **Toasting:** People drank to one another. A toast was an honour that obliged the recipient to drink. Refusing easily counted as an affront.
-- **Vows:** The most famous case is the **Bragarfull**, the "Bragi cup". In the Ynglinga saga (chapter 40) an heir sits on the footstool in front of the high seat until the cup is brought. Then he makes a vow, drinks, and takes the high seat. A vow made before witnesses and over drink still bound the man. The feast was also a public act of contract.
-- **Guest right:** Whoever drank under a host's roof stood under his protection, and owed him decent behaviour in return. More on the duties of guest and host in our article on the [Hávamál](/en/blog/havamal-sayings-odin-guests-hosts/).
+- **Seating:** The host sat in the high seat. The closer you sat to him, the more honourable your place, and that caused friction.
+- **Drinking in pairs:** In Egil's saga, Earl Arnfid has lots drawn to decide which man and woman will share a horn for the evening. Egil draws the earl's daughter.
+- **Drinking in a circle:** For Vikings on campaign the Ynglinga saga (chapter 41) describes the opposite: they drank in one round, not paired off with women. When King Granmar's daughter Hildigunn points this out to the sea-king Hjörvard, he breaks the custom, sits with her and asks for her hand the next day.
+- **Toasting:** At the feast on Atley in Egil's saga (chapter 44), every toast calls for an emptied horn. If you could take no more, a companion could step in. Egil drinks his companion's share there.
+- **Vows:** The best-known case is the **bragarfull**. According to the Ynglinga saga (chapter 40), the heir at an inheritance feast sits on the footstool before the high seat until the cup is brought in. He stands, makes a vow, drains it, and only then takes his father's place. King Ingjald swears in this way to enlarge his kingdom by half in all four directions. Then he has the hall set alight with his drunken guests inside.
 
-The Hávamál itself is more sober than you might expect. In stanzas 11 to 14 the speaker warns that ale is not as good for men as people say, and that the "heron of forgetfulness" (*óminnishegri*) hovers over the feast and steals the drinker's wits. That is perhaps the most surprising point: the poetry that hands the feast down to us also urges moderation.
+Whether "bragarfull" refers to the god Bragi or simply means "best cup" is unclear.
 
-## Who was toasted? The minni cups
+The [Hávamál](/en/blog/havamal-sayings-odin-guests-hosts/), meanwhile, urges restraint. Ale is not as good as people say (stanza 12), and over the drinking hovers the "heron of forgetfulness" (*óminnishegri*), which steals men's wits (stanza 13). Stanza 19 advises drinking mead in moderation and promises that nobody will blame you for going to bed early.
 
-A core element was drinking to names, the **minni** (literally "memory"). In Håkon the Good's saga (Heimskringla, chapter 14) Snorri describes a sacrificial feast where the cup was blessed in a set order. First came Odin, "for victory and the king's power", then Njörd and Freyr "for harvest and peace". A cup for the king followed, and many drank to their dead kinsmen, also called minni.
+## What toasts did the Vikings make?
 
-According to that account, even the Christian King Håkon was pressed to take part and made the sign of the cross over his cup, which caused a quarrel. So the toast was religiously charged: refusing it meant refusing the community. Later, once Christianity took hold, the names were swapped. Odin became Christ, Njörd and Freyr became Mary or saints, and the ritual stayed. That fits what we know about the religious change; see also our piece on the [Thing](/en/blog/viking-thing-assembly-law/), where decisions and legal customs stood beside belief.
+In the saga of Håkon the Good, Heimskringla describes the sacrificial feasts of Trøndelag. The cups were passed across the fire in the middle of the hall, the host blessed them, and people drank in this order:
 
-## Timeline: the feast across the centuries
+1. to **Odin**, for victory and power to the king
+2. to **Njörd and Freyr**, for good harvests and peace
+3. the **bragarfull**, which many drained next
+4. the **minni**, the memorial cup for departed kin and friends
 
-1. **Around 98:** Tacitus writes in the *Germania* (chapter 22) that the Germanic peoples used feasts for counsel and reconciliation. It is not a Nordic text, but an early link between drinking and politics.
-2. **Early 7th century:** The ship burial at Sutton Hoo (England) held drinking horns with metal fittings. They are Anglo-Saxon, but show the same elite culture.
-3. **9th and 10th centuries:** Viking Age graves in Scandinavia yield cups, horns and imported glass.
-4. **Around 1000:** Christianity takes hold in Norway and Iceland, and the toast names change.
-5. **Around 1230:** Snorri Sturluson writes down the Heimskringla and shapes our picture of the feast.
+The Old Norse formula that goes with it is *til árs ok friðar*, "for a good year and peace".
+
+A scene at Lade shows how delicate this could get. The Christian King Håkon makes the sign of the cross over the horn that Earl Sigurd has just dedicated to Odin. When a farmer asks questions, Sigurd saves the day: the king, he says, was only making the sign of Thor's hammer. The next day the farmers press Håkon to eat the sacrificed horse. In the end he merely holds his mouth over the steam of the kettle.
+
+Christianity did not abolish the custom. The *minni* was now drunk to Christ, to Mary and to saints such as Michael.
 
 ## Horns, cups and glass: what finds show
 
-The drinking horn is the symbol of the Viking, but how much of it holds up? Honestly: **drinking horns** appear in the sources and in art. On a find from Hårby on Funen (Denmark, 9th century), a small silver figure, usually read as a valkyrie, offers a horn. The motif of a woman handing over the cup also appears on picture stones from Gotland.
+**Drinking horns** were real. Horn itself usually rots in the ground, leaving the **metal fittings** of rim and tip. Grave Bj 523 at Birka held two decorated horns with silver mounts. Most horns probably came from domestic cattle and held less than half a litre. The aurochs horns from the Anglo-Saxon ship burial at Sutton Hoo, dated to 610-635, were far larger.
 
-Horn itself rots in the ground. What survives is mostly the **metal fittings**, the rim and the tip. That is why archaeologists document horns less often than pop culture suggests. Besides horns there were **wooden cups**, **pottery** and, among the wealthy, imported **glass beakers** from the Rhineland. A well-known piece is the silver **Jelling cup** from the royal grave at Jelling (Denmark), a small drinking cup with animal ornament from the 10th century.
+On the Tjängvide picture stone from Gotland a woman offers a horn to a rider on an eight-legged horse. She is usually read as a [valkyrie](/en/blog/valkyries/) receiving a dead man in Valhalla, or Odin himself.
 
-One practical drawback of a horn: you cannot set it down while it is full. Whoever took a horn had to empty it or hold it. That suits the rule that a toast was an obligation, but it is our own reflection and not a quotation from a source.
+People also drank from cups of wood, metal and glass. Glassware reached Hedeby from Western Europe. The silver **Jelling cup**, placed in the grave around 958/959, is gilded inside and only 4.3 centimetres high, closer to a shot glass than a tankard.
 
-## Midwinter: jól and the duty to brew
+You cannot set down a full horn. That suits rounds in which you drained it or passed it on, but this is our own thought and stands in no source.
 
-The feast mattered most in the dark half of the year. The festival **jól**, source of the word Yule, fell in midwinter. Håkon the Good's saga says that every farmer was to brew a set amount of ale for it, and that the feast lasted as long as the ale did. Whether that was literal or a narrator's flourish, we do not know. What is clear is that brewing was a communal duty: the feast was prepared for weeks and drew in the whole farm. How the farm worked through the year is shown in our piece on the [Viking farm year](/en/blog/viking-farm-life-year/).
+## Jól: ale by law
+
+Heimskringla says King Håkon moved the festival of **jól**, or Yule, to the date of Christian Christmas. On pain of a penalty, everyone had to brew ale from a set measure of malt and keep the feast for as long as the ale lasted. Before that, jól had begun on midwinter night and run for three days. Norway's Gulathing law later required Yule ale as well, now blessed in the name of Christ and Mary. Our piece on the [Viking farm year](/en/blog/viking-farm-life-year/) shows how the work was spread across the seasons.
 
 ## What did they drink?
 
 | Drink | Base | Who drank it? |
 |---|---|---|
-| Ale (*öl*) | Barley, water, yeast | The everyday drink of nearly everyone |
-| Mead (*mjöðr*) | Honey, water | More costly, mainly at feasts and among elites |
-| Wine | Imported grapes | Rare, only the wealthy with trade contacts |
+| Weak ale (*öl*) | Barley | Everyday drink, for children too |
+| Strong ale (*öl*) | Barley | At feasts |
+| Mead (*mjöðr*) | Honey, water, spices | At feasts, often alongside strong ale |
+| Wine | Imported grapes | Only a wealthy few |
 
-Ale was the drink of the feast, and it was no clear lager: as far as we know it was cloudy and fairly light, sometimes flavoured with bog myrtle or other herbs. If you want to brew mead yourself, our recipe is in [How to Make Mead](/en/blog/how-to-make-mead/). Part of the myth lies in the mead of poetry; see the article on the [Mead of Poetry](/en/blog/mead-of-poetry-odin-kvasir/).
+The breakdown follows the National Museum of Denmark. If you want to brew your own, we have recipes for [Viking ale](/en/blog/viking-ale-brewing-recipe/) and [mead](/en/blog/how-to-make-mead/). For mead in mythology, see the article on the [Mead of Poetry](/en/blog/mead-of-poetry-odin-kvasir/).
 
-## Myth versus fact
+## Three misconceptions
 
-**Myth:** "Vikings drank from the skulls of their enemies." Fact: This image comes from a mistranslation in which a poetic phrase for horns, "curved branches of the skull", was taken literally. There is no evidence for skull cups.
+**"Vikings drank from the skulls of their enemies."** This goes back to a mistranslation. In the poem *Krákumál* the heroes drink ale from the "curved branches of skulls", meaning horns. In the 17th century Ole Worm's Latin version turned these into the skulls of the slain. Skull cups belong to legend: Wayland the Smith makes them from the heads of a king's sons.
 
-**Myth:** "Every feast ended in a brawl." Fact: The sagas tell of quarrels because quarrels make good stories. In Egil's saga, for instance, the young Egil vomits on another man at a feast, a scandal precisely because it was an exception. The ordinary evening goes unrecorded.
+**"Bad behaviour was part of it."** Egil's saga (chapter 71) shows the opposite. After too much ale Egil pins his host Ármóð against a post and vomits in his face. Ármóð's household is outraged: he should have gone outside for that.
 
-**Myth:** "Vikings had no drinking rules." Fact: The opposite is attested; see seating, toasts and vows above.
+**"Drinking was only about having fun."** Around AD 98 Tacitus already writes that the Germanic peoples discussed reconciliations, marriages, leaders, war and peace over drink, then decided the next day when sober (*Germania*, chapter 22). He reports bloody brawls in the same chapter. The source is not Norse, but the pattern fits the sagas.
 
-## Our take
+## How reliable is all this?
 
-Reading the Viking drinking feast only as intoxication misses its function. It was a place where **alliances were confirmed, inheritances made public and promises witnessed**. The Hávamál urges moderation, the sagas show the outliers, and the finds show that people spent real money on the occasion. We consider the picture of the permanently drunk Viking a distortion from heroic fiction. At the same time we must not overload the sources: every text is late, and details such as the exact order of the cups survive only in single passages. There is no single truth about every feast, but there is a recognisable basic pattern.
+The vessels are the safest evidence, because they are in museums. For the order of toasts at the sacrificial feast we depend mainly on a single text, written more than 200 years after King Håkon by a Christian author. We find the framework of rank, toasts and vows credible because several sagas and *Beowulf* share it. We would not apply the exact order of the cups to every hall.
 
 A song that takes up the theme with a wink fits the mood:
 
@@ -91,9 +97,13 @@ A song that takes up the theme with a wink fits the mood:
 
 ## Sources
 
-- Snorri Sturluson, *Heimskringla*: Ynglinga saga (chapter 40, Bragarfull) and Hákonar saga góða (chapter 14, sacrificial toasts).
-- *Hávamál*, stanzas 11 to 14 (Poetic Edda), on the effect of ale.
-- *Egils saga Skalla-Grímssonar* (the young Egil's feast scene).
-- Tacitus, *Germania*, chapter 22.
-- *Beowulf* (symbel scenes) and the Sutton Hoo finds (British Museum).
-- National Museum of Denmark, pages on the Hårby figure and the Jelling cup.
+Chapter numbers vary between editions.
+
+- *Heimskringla*, usually attributed to Snorri Sturluson: [Saga of Håkon the Good](https://en.wikisource.org/wiki/Heimskringla/Hakon_the_Good%27s_Saga) (chapters 15 to 18 in this translation) and [Ynglinga saga](https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga) (chapters 40 and 41)
+- *Egil's saga*, [chapter 71 in Old Norse](https://bookdown.org/eythorbj/Egils_saga/kafli-egill-fann-armo-skegg-.html), plus chapters 44 and 48
+- *Hávamál*, stanzas 11 to 14 and 19
+- Tacitus, *Germania*, chapter 22
+- National Museum of Denmark, [Beer and mead](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/food/beer-and-mead)
+- James Andersen, "A Toast from the High Seat", University of Wisconsin-Madison (2019), on seating and toasts
+- World Tree Project, page on the skull cup myth
+- Wikipedia, articles "Bragarfull", "Gorm's Cup", "Drinking horn", "Sutton Hoo" and "Tjängvide image stone"

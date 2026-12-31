@@ -14,85 +14,61 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-In Ribe, der ältesten Stadt Dänemarks, fanden Archäologen im Marktbereich mehrere Kilo Bernstein, großenteils Rohmaterial und halbfertige Perlen - mehr, als eine einzelne Schmuckmacherin je gebraucht hätte. Damit ist der **Bernstein der Wikinger** weit mehr als ein hübscher Stein am Halsband: Er war eine Handelsware, die über Werkstätten, Märkte und Gräber hinweg Spuren hinterlassen hat. Dieser Artikel zeigt, woher das fossile Harz kam, wo es verarbeitet wurde, wofür man es nutzte und wo die Forschung ehrlich zugeben muss, dass vieles offen bleibt.
+Der **Bernstein der Wikinger** kam von den Stränden der Ostsee und der jütländischen Nordseeküste und wurde in Handelsstädten wie Ribe, Haithabu, York und Dublin zu Perlen, Anhängern und Spielsteinen verarbeitet. Allein im Marktbereich von Ribe, der ältesten Stadt Dänemarks, fanden Archäologen mehrere Kilo davon, großenteils Rohstücke und halbfertige Perlen. Ob ein einzelnes Stück aus dem Baltikum oder aus Jütland stammt, lässt sich dagegen meist nicht beweisen.
 
 ## Was Bernstein eigentlich ist
 
-Bernstein ist fossiles Baumharz, entstanden vor rund 40 Millionen Jahren. Das berühmte **Baltische Bernstein** (Succinit) stammt aus Wäldern, die damals im Gebiet der heutigen Ostsee standen. Das Harz ist leicht, warm in der Hand und lässt sich mit einfachen Werkzeugen schneiden, bohren und schleifen, denn seine Härte liegt nur bei 2 bis 2,5 auf der Mohs-Skala. In Salzwasser mit genügend Salz schwimmt es, und genau deshalb spülen Herbststürme noch heute Stücke an die Ostseeküsten und auch an die Nordseeküste Jütlands.
+Bernstein ist fossiles Baumharz. Der **Baltische Bernstein** (Succinit) wird meist auf etwa 35 bis 47 Millionen Jahre geschätzt und stammt aus Wäldern, die große Teile Nordeuropas bedeckten. Meer, Flüsse und Eiszeitgletscher haben ihn weit verfrachtet. Mit einer Mohs-Härte von 2 bis 3 lässt er sich mit einfachem Werkzeug schneiden, bohren und schleifen. Er ist nur wenig schwerer als Wasser und schwimmt in stark salzigem Wasser sogar. Deshalb können Stürme ihn an die Strände spülen.
 
-Der deutsche Name erzählt von einer weiteren Eigenschaft: **Bernstein** geht auf das niederdeutsche "börnsteen" zurück, den "Brennstein". Wer ein Stück anzündet, riecht Harz. Genau diese Eigenschaft ist für die Wikingerzeit nicht unwichtig, wie wir gleich sehen werden.
+Der deutsche Name verweist auf eine weitere Eigenschaft: **Bernstein** kommt vom mittelniederdeutschen *bernen*, "brennen". Es ist der brennbare Stein.
 
-Bernstein war schon lange vor den Wikingern begehrt. Er wird seit der Bronzezeit aus dem Ostseeraum gehandelt, und der römische Geschichtsschreiber Tacitus beschreibt um das Jahr 98 in seiner *Germania* (Kapitel 45) die Aesti an der Ostsee, die das Harz am Strand sammelten und es "glesum" nannten. Die Wikinger setzten also eine uralte Tradition fort, nur dass sie das Netz dichter, schneller und weiter spannten.
+Begehrt war er lange vor den Wikingern. In Understed in Nordjütland wurden um 1400 v. Chr. 3,3 Kilo unbearbeiteter Bernstein in einem Tongefäß niedergelegt, und in der Bronzezeit gelangte Bernstein aus dem Norden bis nach Griechenland. Tacitus beschreibt um das Jahr 98 in seiner *Germania* (Kapitel 45) die Aesti an der Ostsee, die das Harz im flachen Wasser und am Strand sammelten und es "glesum" nannten.
 
 ## Woher kam der Bernstein der Wikingerzeit?
 
-Zwei Küsten kommen infrage. Die große Masse stammt von der **südlichen und östlichen Ostseeküste**, dem klassischen Bernsteinland. Daneben gibt es Strandfunde an der **jütländischen Westküste**, also direkt vor der Haustür der dänischen Wikinger. Und hier beginnt die erste Unschärfe: Forscher können Bernstein aus verschiedenen Nordsee- und Ostseelagerstätten chemisch kaum sicher unterscheiden, weil alles letztlich aus denselben gewaltigen Lagerstätten stammt. Ob ein Perlenfund in York aus Baltikum oder Jütland kommt, lässt sich im Einzelfall also meist nicht beweisen.
+Zwei Küsten kommen vor allem infrage: die **südliche und östliche Ostsee** und die **Westküste Jütlands**, also die Haustür der dänischen Wikinger. Nach Angaben des dänischen Nationalmuseums findet man an der jütländischen Westküste und an den Küsten der baltischen Staaten heute die größten Mengen. Auch an der englischen Ostküste kommt solcher Bernstein vor.
 
-Was sich sagen lässt: Die Übersichtsliteratur zum Wikingerhandel nennt Bernstein neben Walrosszahn, Honig und Pelzen als Handelsware, und Birka wird in diesem Zusammenhang ausdrücklich als Umschlagplatz für Bernstein genannt. Der Rohstoff reiste also über dieselben Knotenpunkte wie Silber und Tuch. Wie diese Routen verliefen, beschreibt unser Artikel über die [Handelswege der Wikinger](/blog/wikinger-handelswege/).
+Analysen von Perlen aus York und Dorestad ergaben überwiegend "baltischen" Bernstein. Das klingt eindeutiger, als es ist: Chemisch lässt sich Ostseebernstein nicht von dem der Nordseeküsten trennen, weil alles aus denselben Lagerstätten stammt. Die Archäologin Katie Haworth hält die Ostsee trotzdem für die Hauptquelle und örtliche Strandfunde für eine mögliche Ergänzung.
+
+Ein Handelsplatz direkt im Bernsteinland war **Truso** beim heutigen Elbląg in Polen. Dort wurde Bernstein in Werkstätten verarbeitet, und um 890 segelte der Kaufmann Wulfstan in etwa sieben Tagen von Haithabu dorthin. Mehr zu solchen Routen steht im Artikel über die [Handelswege der Wikinger](/blog/wikinger-handelswege/).
 
 ## Werkstätten: Wo aus Harz Schmuck wurde
 
-Archäologisch lässt sich Bernstein am besten dort fassen, wo er bearbeitet wurde. Abfall, Rohlinge und Bruchstücke verraten die Werkstatt.
+Abfall, Rohlinge und Bruchstücke verraten, wo Bernstein bearbeitet wurde.
 
-- **Ribe (Dänemark):** Im Marktbereich kamen mehrere Kilo Bernstein zutage, meist Rohmaterial oder halbfertige Perlen. Das spricht für Herstellung und Handel in großem Stil. Das Ribe Vikingecenter nennt das Material "das Gold des Nordens". Mehr zur Stadt lesen Sie in unserem Porträt von [Ribe](/blog/ribe-wikinger-aelteste-stadt/).
-- **Haithabu (Schleswig-Holstein):** Die Perlenmacher der Stadt arbeiteten mit Glas und Bernstein. Die Stadt lag genau dort, wo Ostseewaren auf den Landweg zur Nordsee trafen, siehe [Haithabu](/blog/haithabu-handelsstadt-wikinger/).
-- **York, Dublin, Dorestad:** Eine Fachpublikation zum frühmittelalterlichen Handel nennt diese drei Orte als Zentren mit Belegen für Bernsteinverarbeitung. Der Rohstoff kam also an die Irische See und bis in die Niederlande, weit entfernt von jeder Bernsteinküste.
+| Ort | Was gefunden wurde |
+|---|---|
+| [Ribe](/blog/ribe-wikinger-aelteste-stadt/), Dänemark | Mehrere Kilo Bernstein, meist Rohstücke und halbfertige Perlen |
+| [Haithabu](/blog/haithabu-handelsstadt-wikinger/), Schleswig-Holstein | Werkstattreste, meist kleine Rohstücke unter 5 Gramm |
+| [Birka](/blog/birka-schwedens-erste-stadt/), Schweden | Sehr große Mengen Bernstein, der im Mälarsee sonst kaum vorkommt |
+| Kaupang, Norwegen | Werkstattreste |
+| York, England | Rohbernstein des 9. und 10. Jahrhunderts und Werkstattabfall |
+| Dublin, Irland | Haus eines Bernsteinhandwerkers in der Fishamble Street, der Boden bedeckt mit mehreren Hundert Splittern |
+| Dorestad, Niederlande | Bearbeitungsspuren und ein großer Rohbrocken |
 
-Bemerkenswert sind verkohlte Bernsteinreste aus Ribe. Sie deuten darauf hin, dass das Harz nicht nur für Schmuck diente, sondern womöglich auch als Lack oder als Räuchermaterial verbrannt wurde. Das ist eine Deutung, kein Beweis, aber sie passt zum "Brennstein" im Namen.
+In Birka gab der Bernstein sogar den Anstoß zur Forschung: Die ungewöhnliche Menge ließ Hjalmar Stolpe vermuten, dass die Insel Björkö ein Handelsplatz gewesen war.
 
-## Fundübersicht auf einen Blick
+Aus Ribe stammt außerdem verkohlter Bernstein. Das Ribe VikingeCenter hält es für möglich, dass das Harz auch als Lack oder als Räucherwerk diente. Das ist eine Deutung, kein Beweis.
 
-| Ort | Land | Was belegt ist | Deutung |
-|---|---|---|---|
-| Ribe | Dänemark | Mehrere Kilo Rohbernstein und halbfertige Perlen | Werkstatt und Handelsplatz |
-| Haithabu | Deutschland | Perlenmacher arbeiteten mit Glas und Bernstein | Verarbeitung am Knotenpunkt |
-| Birka | Schweden | Bernstein als Handelsware in der Forschung genannt | Umschlag im Ostseehandel |
-| York | England | Bernsteinverarbeitung in der Fachliteratur genannt | Schmuckherstellung für Stadt und Umland |
-| Dublin | Irland | Bernsteinverarbeitung in der Fachliteratur genannt | Fernhandel bis zur Irischen See |
-| Dorestad | Niederlande | Bernsteinverarbeitung in der Fachliteratur genannt | Handelsplatz kurz vor und zu Beginn der Wikingerzeit |
+## Vom Strandfund zur Perle
 
-Die Tabelle fasst nur zusammen, was sich aus den genannten Quellen belegen lässt. Zahlen zu einzelnen Perlen oder Gewichten nennen wir bewusst nicht, weil sie in der Literatur stark schwanken.
+Der Ablauf lässt sich an Rohlingen und Abfall ablesen: Rohstück auswählen, größere Brocken zersägen, mit dem Messer grob formen, bohren, nachschleifen, polieren. In York blieben Kreidestücke zurück, die wahrscheinlich zum Polieren dienten.
 
-## Vom Strandfund zur Perle: Was Handwerker leisteten
+Wie lange das dauert, hat Haworth 2025 mit 76 nachgebauten Perlen getestet. Vorbild waren englische Gräber des 5. und 6. Jahrhunderts, also Stücke vor der Wikingerzeit, das Material ist aber dasselbe. Ein Bohrloch brauchte meist 4 bis 16 Minuten, das Polieren mindestens 25. Weniger als jede fünfte Perle zersprang beim Bohren, obwohl die Beteiligten keine Erfahrung hatten. Bernstein ist also gutmütiger als sein Ruf, eine ganze Kette bleibt trotzdem viele Stunden Arbeit.
 
-Die Verarbeitung von Bernstein ist weniger aufwendig als die von Metall, verlangt aber Geschick. Das Harz splittert leicht, und ein falscher Schlag ruiniert das Stück. Deshalb arbeiteten Perlenmacher in Etappen: erst grob zurechtschneiden, dann bohren, dann schleifen und polieren. Gerade die halbfertigen Perlen aus Ribe erlauben es, diese Schritte nachzuvollziehen, denn sie bleiben an verschiedenen Stellen des Prozesses stehen. Das ist ein seltener Glücksfall, weil fertiger Schmuck meist nur aus Gräbern oder Verlusten stammt, Werkstattabfall aber den Arbeitsablauf zeigt.
+## Wofür die Wikinger Bernstein nutzten
 
-Dass Handwerker und Händler oft am selben Ort saßen, passt zum Bild der Handelsstädte. Wer Rohmaterial einkaufte, konnte es vor Ort verarbeiten lassen und das fertige Produkt direkt weiterverkaufen. So blieb ein Teil der Wertschöpfung in der Stadt, und das erklärt, warum Orte wie Ribe und Haithabu so schnell wuchsen.
+- **Schmuck:** In Dublin wurden im 10. und 11. Jahrhundert Halsketten aus Bernstein, Glas und Stein getragen, dazu gab es Anhänger und Fingerringe. Wie Schmuck zur Tracht gehörte, zeigt der Artikel über [Wikingerkleidung und Schmuck](/blog/wikinger-kleidung-schmuck/).
+- **Spielsteine:** Im Bootsgrab von Skamby in Östergötland lagen 23 Spielsteine aus Bernstein, wahrscheinlich aus dem 9. Jahrhundert. Das Waffengrab 524 in Birka enthielt 15. Gespielt wurde damit vermutlich [Hnefatafl](/blog/hnefatafl-wikinger-brettspiel/).
+- **Amulette:** Thorshämmer waren meist aus Silber oder Eisen, gelegentlich aber auch aus Bernstein, wie das Historische Museum in Stockholm schreibt. Mehr dazu unter [Thorshammer-Amulette](/blog/thorshammer-amulett-funde/).
 
-## Was wir nicht wissen
+Ob auch einfache Bernsteinperlen als Schutzzeichen galten, wissen wir nicht. Geriebener Bernstein zieht kleine Fasern an, von dieser Eigenschaft hat die Elektrizität über das griechische *elektron* ihren Namen. Dass die Wikinger darin Magie sahen, ist eine naheliegende Vermutung, für die wir keinen Beleg gefunden haben.
 
-Ehrlichkeit gehört zu gutem Wikingerwissen. Offen sind vor allem diese Punkte:
+## War Bernstein so wertvoll wie Gold?
 
-- **Mengen:** Wie viel Bernstein pro Jahr über die Ostsee ging, wissen wir nicht. Einzelne Fundplätze sind Momentaufnahmen.
-- **Preise:** Es gibt keine belastbaren Preisangaben für die Wikingerzeit.
-- **Herkunft:** Ob ein bestimmtes Stück aus dem Baltikum oder von der jütländischen Küste stammt, lässt sich meist nicht klären.
-- **Bedeutung:** Ob Bernsteinperlen ein Statussymbol, ein Schutzzeichen oder schlicht hübsch waren, bleibt Auslegungssache.
+Dafür fehlen Belege, denn Preisangaben für Bernstein aus der Wikingerzeit haben wir nicht gefunden. "Gold des Nordens" ist ein modernes Schlagwort. Auch wie viel Bernstein pro Jahr über die Ostsee ging, ist unbekannt.
 
-## Mehr als Schmuck: Wofür man Bernstein nutzte
-
-Die offensichtlichste Verwendung ist **Perlenschmuck**. Bernsteinperlen saßen an Halsketten zwischen Glas- und Karneolperlen, wie sie auch zur Tracht gehörten, die wir in unserem Artikel über [Wikingerkleidung und Schmuck](/blog/wikinger-kleidung-schmuck/) beschreiben. Daneben sind Anhänger bekannt. Wichtig ist hier die Quellenlage: Verallgemeinerungen wie "jede Wikingerfrau trug Bernstein" sind nicht belegt, denn Bernstein ist im Boden vergleichsweise vergänglich und erhält sich nur unter günstigen Bedingungen.
-
-Spannender ist die Frage nach dem Glauben. Bernstein reibt sich elektrisch auf und zieht dann kleine Fasern an, was Menschen bis in die Neuzeit als magisch empfanden. Ob die Wikinger diese Wirkung gezielt nutzten, lässt sich für die Wikingerzeit nicht sicher belegen. Wir halten es für plausibel, aber nicht für gesichert, dass Bernsteinperlen auch als Amulette getragen wurden, genau wie Thorshämmer.
-
-## Zeitleiste: Bernstein von der Bronzezeit bis zur Wikingerzeit
-
-1. **Bronzezeit:** Baltischer Bernstein wird bereits über weite Strecken gehandelt.
-2. **Um 98 n. Chr.:** Tacitus beschreibt in der *Germania* das Sammeln von "glesum" an der Ostsee.
-3. **Frühes 8. Jahrhundert:** Ribe entsteht und wird früh zu einem Handelsplatz.
-4. **8. bis 11. Jahrhundert:** In Haithabu, Birka, York und Dublin wird Bernstein gehandelt und verarbeitet.
-5. **Nach der Wikingerzeit:** Der Handel mit Bernstein bleibt im Ostseeraum wirtschaftlich bedeutend.
-
-## Mythos und Fakt
-
-**Mythos:** "Die Wikinger holten sich Bernstein auf Raubzügen." Fakt: Die Funde in Handelsstädten, die Werkstattabfälle und das Fehlen jeder Quelle für Raub sprechen für Handel und Tauschverkehr. Wikinger plünderten Silber und Gefangene, aber der Bernsteinhandel lief über Märkte.
-
-**Mythos:** "Man kann die Herkunft jeder Bernsteinperle bestimmen." Fakt: Chemisch ist das bei Bernstein aus der Nord- und Ostseeregion kaum möglich, wie oben beschrieben.
-
-**Mythos:** "Bernstein war so wertvoll wie Gold." Fakt: Für diese Aussage gibt es keine belastbaren Preisangaben aus der Wikingerzeit. Poetisch ist "Gold des Nordens" als Bezeichnung des Ribe Vikingecenters, mehr nicht.
-
-## Unsere Einschätzung
-
-Bernstein ist ein gutes Beispiel dafür, wie das Bild vom reinen Plünderer-Volk bröckelt. Wo mehrere Kilo Rohmaterial in Ribe, Perlenmacher in Haithabu und Verarbeitungsbelege bis Dublin zusammenkommen, sehen wir ein Netz von **Händlern, Handwerkern und Märkten**, das den Rohstoff vom Strand zur Kundin brachte. Gleichzeitig sollten wir nicht übertreiben: Die Herkunft einzelner Perlen bleibt meist unklar, Preise kennen wir nicht, und viele Zuschreibungen zur Symbolik sind Vermutungen. Wer in einem Museum vor einer Bernsteinperle steht, sieht also keinen Beleg für Magie oder Reichtum, sondern ein Zeugnis eines gut vernetzten Alltags.
+Auffällig ist eher, wie alltäglich der Stoff in den Handelsstädten wirkt. Wo Hunderte Splitter auf einem Werkstattboden liegen blieben und halbfertige Perlen im Abfall landeten, ging man nicht mit einem Schatz um. Wir lesen Bernstein deshalb als begehrte, aber gut verfügbare Handelsware. Für Beute aus Raubzügen spricht in diesen Funden nichts.
 
 Passend zum Weiterlesen hören Sie *Scar*, eine Hymne von Eldruna:
 
@@ -100,13 +76,19 @@ Passend zum Weiterlesen hören Sie *Scar*, eine Hymne von Eldruna:
 
 ## Wo man Bernstein der Wikinger heute sehen kann
 
-Wer die Funde selbst sehen will, findet in Museen zu Ribe, Haithabu und York Schmuck und Werkstattreste. Das Wikinger Museum Haithabu zeigt Alltagsfunde der Handelsstadt, das Ribe Vikingecenter vermittelt das Handwerk in der Praxis. Ein Tipp für Strandspaziergänger: Auch heute spült die Ostsee nach Stürmen Bernstein an. Wer sucht, tut es wie vor tausend Jahren.
+Die Dubliner Funde gehören zur Wikingersammlung des irischen Nationalmuseums, darunter Rohbernstein, Anhänger, Ringe und Perlen. Das Wikinger Museum Haithabu zeigt Handwerk und Handel der Stadt, das Ribe VikingeCenter stellt den Beruf des Bernsteinschleifers vor. Fragen Sie vor einer Reise nach, ob Bernstein gerade ausgestellt ist.
+
+Wer selbst am Strand sucht, sollte eine Gefahr kennen: Angespülter **weißer Phosphor** aus Brandbomben des Zweiten Weltkriegs sieht Bernstein sehr ähnlich, ist hochgiftig und kann sich beim Trocknen selbst entzünden. Betroffen ist vor allem Usedom. Fachleute des Landes Schleswig-Holstein raten, Funde in einem Metallbehälter zu sammeln und nie in die Hosentasche zu stecken.
 
 ## Quellen
 
-- Tacitus, *Germania*, Kapitel 45 (zu den Aesti und "glesum").
-- Søren M. Sindbæk, Aufsätze zu Fernhandel und Knotenpunkten der Wikingerzeit (Universität York).
-- Ribe Vikingecenter, Beitrag "The gold of the North" (Bernsteinverarbeitung).
-- Nationalmuseet Dänemark, Seiten zu Importen der Wikingerzeit.
-- Übersichtsartikel "Trade during the Viking Age" (Wikipedia).
+- Katie Haworth, [Experimental Approaches to Amber Bead Production](https://exarc.net/ark:/88735/10807), EXARC Journal 2025/2 (Werkstattorte, Herkunft, Bohrversuche)
+- Ribe VikingeCenter, [The amber polisher](https://www.ribevikingecenter.dk/en/viden/fakta/crafts/amber-polisher)
+- Nationalmuseet Dänemark, [What is amber?](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-mesolithic-period/magical-amber-animals/what-is-amber/) und "Amber - the gold of the North"
+- National Museum of Ireland, Wikingersammlung (Fishamble Street)
+- Aardvarchaeology, Blog des Ausgräbers von Skamby, [Viking Period Amber Gaming Pieces](https://scienceblogs.com/aardvarchaeology/2007/02/09/viking-period-amber-gaming-pie) (Skamby und Birka)
+- Historiska museet Stockholm, Seite zu Thorshammerringen
+- Tacitus, *Germania*, Kapitel 45
+- Wikipedia, Artikel "Truso" und "Birka"
+- Land Schleswig-Holstein, [Warnung vor Phosphor am Strand](https://www.schleswig-holstein.de/uxo/DE/Strandfunde/_documents/strand_Phosphor.html)
 
