@@ -1,7 +1,7 @@
 ---
 title: "How Did Vikings Survive Winter? Stores, Fire, Wool"
 description: "How did Vikings survive winter? Autumn slaughter, turf walls, open hearths, layered wool and bone ice skates: what finds and texts tell us about the cold season."
-pubDate: 2026-01-01
+pubDate: 2026-12-31
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Viking Winter", "Longhouse", "Viking Clothing", "Viking Food"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"

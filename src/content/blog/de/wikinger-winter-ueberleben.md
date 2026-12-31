@@ -1,7 +1,7 @@
 ---
 title: "Wie überlebten Wikinger den Winter? Vorrat, Feuer, Kleidung"
 description: "Wie überlebten Wikinger den Winter? Vorräte, Grassodenwände, Feuer, Wolle und Schlittschuhe aus Knochen: Was Funde und Texte über die kalte Jahreszeit sagen."
-pubDate: 2026-01-01
+pubDate: 2026-12-31
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Wikinger Winter", "Langhaus", "Wikinger Kleidung", "Wikinger Nahrung"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"
