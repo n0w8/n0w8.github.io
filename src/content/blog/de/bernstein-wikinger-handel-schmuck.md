@@ -1,7 +1,7 @@
 ---
 title: "Bernstein der Wikinger: Handel, Schmuck und Fundorte"
 description: "Bernstein der Wikinger: Woher das Harz kam, wo es verarbeitet wurde, was Ribe, Haithabu und York verraten und warum sich die Herkunft kaum beweisen lässt."
-pubDate: 2026-01-01
+pubDate: 2027-01-01
 category: "Geschichte"
 tags: ["Handelswege", "Fernhandel", "Wikingerzeit", "Wikinger Schmuck", "Ribe", "Haithabu"]
 heroImage: "/images/library/geschichte/fjord-vista.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Viking Amber: Trade, Jewelry and Find Sites"
 description: "Viking amber explained: where the resin came from, which towns worked it, what Ribe, Hedeby and York reveal, and why its origin is so hard to prove."
-pubDate: 2026-01-01
+pubDate: 2027-01-01
 category: "Geschichte"
 tags: ["Trade Routes", "Long-Distance Trade", "Viking Age", "Hedeby", "Ribe", "Viking Jewelry"]
 heroImage: "/images/library/geschichte/fjord-vista.jpg"
