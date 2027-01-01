@@ -14,7 +14,7 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-The third rune of the Elder Futhark is called Thurisaz everywhere today, yet that name appears in no inscription at all: it was reconstructed from three later rune poems, a ninth-century alphabet from St Gall and historical linguistics. Anyone searching for the **Thurisaz rune meaning** mostly finds slogans about protection, destruction or raw power. The sources are plainer, and on one point they disagree: in the North the rune is a dangerous giant, in England a sharp thorn. This article sorts out what is attested and what the modern era added.
+Thurisaz means "giant", and a malevolent one at that. This is what the third rune of the futhark was called in Scandinavia, while in England it became the "thorn". The form *Thurisaz* itself is a reconstruction, worked out mainly from later rune poems and related words. Look up the **Thurisaz rune meaning** and you will mostly find slogans about protection, destruction or raw power. The medieval sources talk about sickness, misfortune and sharp points.
 
 ## One sign, two names: giant and thorn
 
@@ -22,7 +22,9 @@ The rune ᚦ stands for the sound þ, the voiceless fricative of English "thin".
 
 In Anglo-Saxon England, however, the name changed. The Old English rune poem calls the rune *þorn*, "thorn". The sources do not say why; it is plausible that an everyday object made a better memory aid than a being from the pagan past. The switch shows that rune names were not sacred fixtures but mnemonics. They could move as long as the initial sound stayed put.
 
-The word *þurs* is related to the **jötunn** of mythology, though the two are not identical: the *þurs* is often the cruder, wilder kind of giant. The variety of giant beings in the Edda is covered in our article on the [jötnar](/en/blog/jotnar-giants-norse-mythology/).
+The evidence is not unanimous. A ninth-century manuscript, Codex Vindobonensis 795, calls the corresponding Gothic letter *thyth*. That is usually read as Gothic *þiuþ*, "the good", which fits neither the giant nor the thorn. The Proto-Germanic name is therefore probable rather than certain.
+
+In meaning *þurs* is close to **jötunn**, the more common Old Norse word for a giant, but the two are not related as words: jötunn goes back to *\*etunaz*, *þurs* to *\*þurisaz*. In the Edda both can refer to the same beings, though *þurs* is the more hostile term. The variety of giant beings in the Edda is covered in our article on the [jötnar](/en/blog/jotnar-giants-norse-mythology/).
 
 ## Thurisaz at a glance
 
@@ -38,7 +40,7 @@ The table also shows what changed in the Viking Age. In the Younger Futhark, wit
 
 ## What the three rune poems say
 
-The rune poems are our main source for the names, and all three are much younger than the Elder Futhark inscriptions. The Old English poem survived in a manuscript destroyed in the 1731 Cotton library fire, so we know it only from a 1705 print. The Norwegian poem dates to about the 13th century, and the Icelandic one is preserved in still later manuscripts.
+The rune poems are our main source for the names, and all three are much younger than the Elder Futhark inscriptions. The Old English poem survived in a manuscript destroyed in the 1731 Cotton library fire, so we know it only from a 1705 print. The Norwegian poem stood in a 13th-century manuscript that is now lost and survives only in a 17th-century copy. The oldest manuscript of the Icelandic one dates from around 1500.
 
 - **Old English:** the thorn is "exceedingly sharp, evil for any warrior to grasp". An everyday image, nothing supernatural.
 - **Norwegian:** the giant causes sickness in women, and few are cheerful after misfortune. The giant is a threat.
@@ -48,37 +50,41 @@ The rune poems are our main source for the names, and all three are much younger
 
 That is the key finding for anyone who knows Thurisaz as a "protection rune": it cannot be derived from the medieval texts. What the poems actually stress is threat and pain, whether from the giant or the thorn.
 
-A further witness is the **Abecedarium Nordmannicum**, a ninth-century alphabet in a St Gall manuscript. It names the third rune *thuris*, which strongly supports the reconstruction: scholars in the Frankish world apparently recorded the rune with the word for giant.
+A further witness is the **Abecedarium Nordmannicum**, a ninth-century alphabet in a St Gall manuscript. It names the third rune *thuris*, which supports the giant. The original can no longer be read, because chemicals meant to preserve it destroyed the text in the 19th century. What we have is a drawing published by Wilhelm Grimm in 1828.
 
 ## The giant in the curse: a stanza of the Edda
 
-Perhaps the most revealing passage is in the Edda. In *Skírnismál*, the divine messenger Skírnir threatens the giant's daughter Gerðr that, unless she yields to Freyr, he will carve for her a *þurs* and three staves: lust, madness and impatience (stanza 36).
+Perhaps the most revealing passage is in the Edda. In *Skírnismál*, Freyr's servant Skírnir threatens the giant's daughter Gerðr in case she refuses his master. He is carving her a *þurs* and three staves, he says: lust, madness and restlessness (stanza 36, or 37 in some translations). Then he offers to scrape the carving off again if she gives in.
 
-It is one of the few places where a rune is named in a curse, and explicitly the thurs rune. Whether this reflects a real practice is disputed among scholars. The text is a poem, not a manual. But it shows that in the literary mind of the period the rune belonged to harm and magic, not to blessing.
+Here the thurs rune is explicitly named in a curse. The text is a poem, not a manual, and it does not prove a real practice. It does show that in poetry the rune was credited with harm, not with blessing.
+
+## The thurs as a disease: charms of the 11th century
+
+The word *þurs* also turns up in actual charms, as the name of the enemy. A copper plate from **Sigtuna** in Sweden addresses the "thurs of wound-fever", the lord of the thurses, and tells him to flee because he has been found. The **Canterbury charm**, written in runes in the margin of an English manuscript around 1073, sounds much the same. There Thor is called on against the lord of the thurses, who is behind a festering complaint.
+
+Both texts are healing charms. In them the thurs is the illness that has to go, not the power that protects. That matches the Norwegian poem, in which he makes women ill.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/sBoUPoExEWE" title="Jǫtunn Vaknar - The Giant Awakens" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
 ## Thurisaz, Thor and a coincidence of sound
 
-The rune is often linked to **Thor** because both begin with þ: *Þórr* and *þurs*. That is a link of sound, not of myth. In the Edda Thor is precisely the enemy of the giants, the one who slays the *þursar*. In *Þrymskviða*, Þrymr is explicitly called "lord of the thurses". That the rune stands for Thor's strength or hammer is a modern connection. For Thor himself see the article on [Thor and Mjölnir](/en/blog/thor-norse-god-mjolnir/).
+The rune is often linked to **Thor** because both begin with þ: *Þórr* and *þurs*. That is a link of sound, not of myth. In the Edda Thor is precisely the enemy of the giants, the one who slays the *þursar*. In *Þrymskviða* the victim is Þrymr, "lord of the thurses", who has stolen Thor's hammer. That the rune stands for Thor's strength or hammer is a modern connection. For Thor himself see the article on [Thor and Mjölnir](/en/blog/thor-norse-god-mjolnir/).
 
 ## Where the rune appears in inscriptions
 
-Because þ is a common sound in Old Norse, the rune occurs in very ordinary words. A well-known example is the great Jelling stone, where King Harald declares that he had the monument made for his parents Gorm and Thyra. The name Thyra begins with the rune, and so does the verb *baþ* ("ordered"). The stone shows how unmagical the rune's daily life was: it sits in names and verbs.
+Because þ is a common sound in Old Norse, the rune occurs in very ordinary words. A well-known example is the [great Jelling stone](/en/blog/jelling-stones-denmark/), where King Harald declares that he had the monument made for his parents Gorm and Thyra. The name Thyra begins with the rune, and it also sits inside *baþ* ("ordered"), *faþur* ("father") and *muþur* ("mother").
 
-The whole row, with Thurisaz in third place, survives on the **Kylver stone** from Gotland (around 400) and on the bracteates of Vadstena and Grumpan. There it is part of the alphabet, not of a message. How to read such inscriptions step by step is shown in [Reading Runes: A Rune Inscription in 6 Steps](/en/blog/how-to-read-runes-inscription/).
+The whole row, with Thurisaz in third place, survives on the **Kylver stone** from Gotland (around 400) and on the Vadstena bracteate (around 500). There it is part of the alphabet, not of a message. How to read such inscriptions step by step is shown in [Reading Runes: A Rune Inscription in 6 Steps](/en/blog/how-to-read-runes-inscription/).
 
 ## How to spot Thurisaz in an inscription
 
-The sign is easy to find: a staff with a triangle on the right. On rune stones the size and height of the triangle vary from carver to carver. As always, context decides. The sign stands for þ, as in *þessi* ("this") or in names such as Þórr or Þyrví.
-
-The formula on many rune stones, "had this stone raised", contains the sign several times, in the word for "this". Thurisaz is therefore one of the most frequent runes of the Viking Age, not as a magic sign but as an ordinary letter.
+The sign is easy to find: a staff with a triangle on the right. On rune stones the size and height of the triangle vary from carver to carver. As always, context decides. The sign stands for þ or ð, for instance in names such as Þórr or Þyrví. A good place to look is the formula on many rune stones, "had this stone raised": the Old Norse word for "this" begins with þ.
 
 ## Myth or fact: Thurisaz today
 
 | Claim | Assessment |
 |---|---|
-| The rune means "giant" | Attested (reconstructed name, Abecedarium, rune poems) |
+| The rune means "giant" | Attested for Scandinavia (two rune poems, Abecedarium); Proto-Germanic name reconstructed |
 | The rune also means "thorn" | Attested in the Old English poem |
 | It is a protection rune | Not attested, modern interpretation |
 | It stands for Thor's hammer | Not attested, modern link via the initial sound |
@@ -87,11 +93,7 @@ The formula on many rune stones, "had this stone raised", contains the sign seve
 
 ## From rune to letter: the thorn
 
-The rune has a remarkable afterlife. The Anglo-Saxons adopted it as the letter *thorn* (þ) in their Latin alphabet, because Latin had no letter for the sound. Modern Icelandic still uses it. In English it disappeared in the Middle Ages, but in manuscripts it looked like a y. That is the origin of "Ye Olde Shoppe": the *ye* was really *þe*, simply "the".
-
-## Our assessment
-
-Thurisaz shows how far modern rune interpretation has drifted from the sources. What we know for certain is little: a sound, a name, a threat. That the giant was later read as a protective force is easy to explain, since a being that can bring harm also seems able to ward it off. It is not attested, though. Anyone who wants to take the rune seriously should read the three poems and the Skírnir passage, and will find that the reality is more interesting than any list of meanings.
+The rune has a remarkable afterlife. The Anglo-Saxons adopted it as the letter *thorn* (þ) in their Latin alphabet, because Latin had no letter for the sound. Modern Icelandic still uses it. In English it was gradually pushed out by *th* from the 12th century onwards. In late manuscripts it had come to look just like a y, and printers then used a y for it. That is the origin of "Ye Olde Shoppe": the *ye* was really *þe*, simply "the".
 
 ## Frequently asked questions
 
@@ -110,4 +112,4 @@ A vertical staff with a triangle pointing right. The form stayed essentially the
 ### Does Thurisaz have anything to do with Thor?
 Only through the shared initial sound. In myth, Thor is the enemy of the thurses, not their relative.
 
-*Main sources: the Old English, Norwegian and Icelandic rune poems, Abecedarium Nordmannicum, Skírnismál and Þrymskviða of the Poetic Edda, the Jelling stone, the Kylver stone (Gotland).*
+*Main sources: the Old English, Norwegian and Icelandic rune poems ([texts with translation](https://en.wikisource.org/wiki/Rune_poems)), [Abecedarium Nordmannicum](https://en.wikipedia.org/wiki/Abecedarium_Nordmannicum), Skírnismál and Þrymskviða ([Poetic Edda, translated by H. A. Bellows](https://www.gutenberg.org/files/73533/73533-h/73533-h.htm)), the [Sigtuna amulet](https://en.wikipedia.org/wiki/Sigtuna_amulet_I), the Canterbury charm, the great Jelling stone (DR 42), the Kylver stone (Gotland).*
