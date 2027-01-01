@@ -1,7 +1,7 @@
 ---
 title: "Blutadler der Wikinger: Mythos oder Hinrichtung?"
 description: "Gab es den Blutadler der Wikinger wirklich? Was Knútsdrápa, Orkneyinga saga und Ragnarssona þáttr sagen, was die Anatomie hergibt und warum Zweifel bleiben."
-pubDate: 2026-01-01
+pubDate: 2027-01-01
 category: "Geschichte"
 tags: ["Blutadler", "Wikingerzeit", "Sagas", "Ivar der Knochenlose", "Angelsächsische Chronik", "Wikinger Mythen"]
 heroImage: "/images/library/geschichte/monastery-cliff.jpg"

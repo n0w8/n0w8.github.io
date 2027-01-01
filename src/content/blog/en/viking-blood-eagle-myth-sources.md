@@ -1,7 +1,7 @@
 ---
 title: "Viking Blood Eagle: Myth or Real Execution?"
 description: "Was the Viking blood eagle real? What Knútsdrápa, Orkneyinga saga and Ragnarssona þáttr say, what an anatomy study found and why doubts remain."
-pubDate: 2026-01-01
+pubDate: 2027-01-01
 category: "Geschichte"
 tags: ["Blood Eagle", "Viking Age", "Sagas", "Ivar the Boneless", "Anglo-Saxon Chronicle", "Viking Myths"]
 heroImage: "/images/library/geschichte/monastery-cliff.jpg"
