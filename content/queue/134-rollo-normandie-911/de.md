@@ -1,6 +1,6 @@
 ---
-title: "Rollo und die Normandie: Wie Wikinger 911 Herzöge wurden"
-description: "Rollo und die Normandie: Was 911 in Saint-Clair-sur-Epte wirklich vereinbart wurde, was Dudo erfand und wie aus Wikingern normannische Herzöge wurden."
+title: "Rollo und die Normandie: Was 911 wirklich geschah"
+description: "Rollo und die Normandie: Was der König 911 wirklich abtrat, warum eine Urkunde von 918 der beste Beleg ist und was der Chronist Dudo dazuerfand."
 pubDate: 2026-01-01
 category: "Geschichte"
 tags: ["Rollo", "Normandie", "Wikingerzeit", "Karl der Einfältige", "Normannen", "Danegeld"]
@@ -14,40 +14,40 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-Ein einziger Vertrag im Jahr 911 machte aus einem Wikingerführer den Herrn über Rouen, und sein Name steht bis heute in jedem Geschichtsbuch: Rollo und die Normandie gehören zusammen wie kaum ein anderes Paar der Wikingerzeit. Dabei wissen wir über den Vertrag selbst erstaunlich wenig. Die Urkunde ist verloren, und die ausführlichste Erzählung stammt von einem Geistlichen, der mehr als hundert Jahre später für Rollos Nachkommen schrieb.
-
-Dieser Artikel trennt, was die Quellen tatsächlich hergeben, von dem, was spätere Chronisten daraus gemacht haben. Das lohnt sich, denn aus dieser Vereinbarung entstand ein Herzogtum, das 1066 England eroberte.
+Um 911 überließ der westfränkische König Karl der Einfältige dem Wikingerführer Rollo Land um Rouen. Daraus wuchs die Normandie. Ein Vertragstext ist nicht erhalten, vielleicht gab es nie einen: Womöglich wurde die Abmachung nur mündlich getroffen. Der beste Beleg ist eine Königsurkunde vom 14. März 918, die das Land im Nebensatz erwähnt. Die berühmten Szenen mit Fußkuss und Königstochter stehen dagegen erst bei einem Geistlichen, der rund hundert Jahre später für Rollos Nachkommen schrieb.
 
 ## Ausgangslage: Wikinger an der Seine
 
-Seit der Mitte des 9. Jahrhunderts fuhren dänische und norwegische Flotten immer wieder die Seine hinauf. Sie plünderten Rouen, belagerten Paris (siehe [die Belagerung von Paris 885](/blog/belagerung-von-paris-885/)) und ließen sich ihre Abzüge teuer bezahlen, ein Muster, das auch in England als [Danegeld](/blog/danegeld-wikinger-tribut/) bekannt ist. Das westfränkische Königtum war schwach, die Grafen im Westen handelten weitgehend auf eigene Faust.
+Im 9. Jahrhundert fuhren Wikingerflotten immer wieder die Seine hinauf. Sie plünderten, belagerten Paris (siehe [die Belagerung von Paris 885](/blog/belagerung-von-paris-885/)) und ließen sich ihre Abzüge teuer bezahlen, ein Muster, das auch in England als [Danegeld](/blog/danegeld-wikinger-tribut/) bekannt ist. Das westfränkische Königtum war schwach, die Grafen im Westen handelten weitgehend auf eigene Faust.
 
-Um 911 stand ein Heerführer namens **Rollo** (altnordisch vermutlich Hrólfr) mit seinen Leuten im unteren Seinetal. Er hatte sich bei Chartres eine Niederlage gegen eine Koalition westfränkischer Großer eingehandelt. Genau das dürfte den König bewogen haben, eine Verhandlungslösung zu suchen, statt weiter zu kämpfen. Das ist die nüchterne Lesart, und sie passt zu allem, was wir über die späte Karolingerzeit wissen. Ein Wikingerführer, der sich an einen Ort binden ließ, war für ihn wertvoller als ein toter Gegner, den er ohnehin nicht besiegen konnte.
+Im Juli 911 erlitt ein großes Wikingerheer vor Chartres eine schwere Niederlage gegen westfränkische Große. Danach kam es zur Abmachung mit den Nordmännern an der Seine, an deren Spitze **Rollo** stand (altnordisch vermutlich Hrólfr). Ob er selbst vor Chartres kämpfte, ist unsicher: Nur Dudo macht ihn dort zum Anführer, und Dudo schreibt ihm fast jeden großen Wikingerzug in Frankreich zu. Vor 911 nennt ihn keine zeitgenössische Quelle.
 
-## Was die Quellen sagen: Flodoard gegen Dudo
+## Was die Quellen sagen: Urkunde, Flodoard, Dudo
 
-Zwei Quellen prägen das Bild, und sie könnten kaum unterschiedlicher sein.
+Drei Quellen tragen das Bild, und sie sind sehr verschieden viel wert.
 
-- **Flodoard von Reims** schrieb im 10. Jahrhundert Annalen, die zeitnah zu den Ereignissen entstanden. Er erwähnt die Normannen und Gebietsübertragungen, aber nicht die ausgeschmückte Geschichte vom Vertragsschluss.
-- **Dudo von Saint-Quentin** verfasste um das Jahr 1000 für die normannischen Herzöge eine Geschichte ihrer Dynastie. Sein Werk ist die Hauptquelle für Rollos Biografie, aber auch ein Loblied auf seine Auftraggeber.
-
-Eine einzige Quelle für die Details, geschrieben von einem Hofgeschichtsschreiber: Das sollte jeden misstrauisch machen. Wo Dudo erzählt, ist Vorsicht angebracht, wo er mit Flodoard übereinstimmt, wird die Sache belastbarer.
+- **Die Urkunde von 918:** Karl der Einfältige schenkt der Abtei Saint-Germain-des-Prés Land und nimmt einen Teil davon aus, nämlich das, was er den Normannen der Seine überlassen habe, "Rollo und seinen Gefährten". Das ist die älteste Erwähnung Rollos.
+- **Flodoard von Reims** schrieb im 10. Jahrhundert, also nah an den Ereignissen. Er berichtet, dass die Nordmänner nach dem Kampf bei Chartres Küstengaue und Rouen erhielten und den christlichen Glauben annahmen. Von einer feierlichen Szene weiß er nichts.
+- **Dudo von Saint-Quentin** schrieb seine Geschichte der normannischen Herrscher im Auftrag von Rollos Enkel Richard I., fertig wurde sie vermutlich um 1015. Fast alles, was man über Rollos Leben lesen kann, stammt von ihm, und fast nichts davon lässt sich überprüfen.
 
 ### Mythos und Fakt
 
 | Behauptung | Einschätzung |
 |---|---|
-| Rollo und König Karl III. schlossen 911 einen Vertrag bei Saint-Clair-sur-Epte | Das Jahr 911 und das Ergebnis gelten als gesichert, der genaue Ort stammt aus späterer Überlieferung |
-| Rollo wurde unter dem Namen Robert getauft | Spätere Quellen berichten es, die Taufe selbst ist plausibel, Details sind unsicher |
-| Rollo weigerte sich, dem König den Fuß zu küssen | Eine bekannte Anekdote, die eher zur Legende gehört |
-| Rollo heiratete Gisela, die Tochter des Königs | Gilt in der Forschung als sehr zweifelhaft |
-| Rollo war Däne | Dudo sagt es, die nordischen Sagen nennen ihn Norweger |
+| Rollo und König Karl III. schlossen 911 einen Vertrag bei Saint-Clair-sur-Epte | Die Landvergabe ist durch die Urkunde von 918 gesichert, das Jahr 911 ist erschlossen, das Treffen an der Epte erzählt Dudo |
+| Rollo wurde unter dem Namen Robert getauft | Den Übertritt der Nordmänner nennt Flodoard, Taufname und Taufjahr 912 stammen aus der normannischen Überlieferung |
+| Rollo weigerte sich, dem König den Fuß zu küssen | Steht nur bei Dudo |
+| Rollo heiratete Gisela, die Tochter des Königs | Sehr zweifelhaft, sie wäre höchstens ein kleines Kind gewesen |
+| Rollo war Däne | Dudo sagt es, die isländischen Sagas nennen ihn Norweger |
+| Rollo war der erste Herzog der Normandie | Den Titel führten erst seine Nachfahren um das Jahr 1000 |
 
 ## 911: Was vereinbart wurde
 
-Nach der Überlieferung erhielt Rollo Land um Rouen und an der Küste. Im Gegenzug sollte er die Seinemündung gegen andere Wikingerverbände verteidigen und sich taufen lassen. Aus Sicht des Königs war das eine geschickte Lösung: Ein Wikingerführer, der selbst Land besaß, hatte plötzlich ein Interesse daran, dass keine anderen Wikinger dort plünderten.
+Rollo und seine Gefährten bekamen Land um Rouen und an der Küste, vermutlich etwa das Roumois und das Pays de Caux. Karten, die schon für 911 die ganze Normandie einfärben, haben keine Grundlage. Im Gegenzug wurden die Nordmänner Christen und sollten andere Wikinger von der Seine fernhalten. Für den König war das geschickt: Wer selbst Land an der Mündung besaß, wollte dort keine fremden Plünderer.
 
-Wichtig ist, dass dies nicht das Ende der Geschichte war. Das ursprünglich überlassene Gebiet war klein. Flodoard berichtet, dass die Normannen später weitere Landstriche erhielten, etwa 924 das Bessin und die Region Maine, 933 dann Cotentin und Avranchin unter Rollos Sohn Wilhelm Langschwert. Die Normandie wuchs also schrittweise, durch Verhandlung und Druck, nicht durch einen einzigen Federstrich.
+Dudo erzählt großzügiger. Bei ihm bietet der König zuerst Flandern an, das Rollo wegen der Sümpfe ablehnt, und legt dann zum Land zwischen Epte und Meer noch die ganze Bretagne dazu.
+
+Tatsächlich wuchs das Gebiet in Schritten. 924 wurden den Nordmännern laut Flodoard Maine und das Bessin zugestanden, 933 erhielt Rollos Sohn Wilhelm Langschwert das "Land der Bretonen an der Küste", wohl Cotentin und Avranchin. Das waren eher Erlaubnisse als Übergaben, denn der König hatte dort selbst kaum noch etwas zu sagen. Die Bischöfe von Avranches trauten sich erst 1030 aus dem Exil in Rouen zurück.
 
 Hör dir *Koma Jarlsins* an, während du weiterliest:
 
@@ -55,58 +55,76 @@ Hör dir *Koma Jarlsins* an, während du weiterliest:
 
 ## Der Fußkuss und andere Geschichten
 
-Die berühmteste Anekdote stammt aus der späteren Überlieferung: Als Rollo dem König zum Zeichen der Huldigung den Fuß küssen sollte, habe er das verweigert und stattdessen einen seiner Krieger geschickt. Dieser habe den Fuß so hoch gehoben, dass der König nach hinten kippte. Die Szene ist unterhaltsam und passt perfekt zum Selbstbild stolzer Nordmänner, doch genau das macht sie verdächtig. Geschichten dieser Art dienten dazu, die Herrscher der Normandie als gleichrangig mit dem König darzustellen.
+Die berühmteste Anekdote steht bei Dudo. Rollo soll dem König den Fuß küssen und weigert sich: Er werde vor niemandem knien und niemandes Fuß küssen. Ein Krieger übernimmt die Aufgabe, zieht den Fuß im Stehen an den Mund, und der König kippt nach hinten um. Keine andere frühe Quelle kennt die Szene. Sie schmeichelt den Herrschern, für die Dudo schrieb, und genau das macht sie verdächtig.
 
-Auch die Heirat mit einer Königstochter gehört in diese Kategorie. Sie würde den Vertrag als Bund unter Ebenbürtigen erscheinen lassen. Die Forschung hält sie überwiegend für eine spätere Erfindung oder Zuspitzung. Bemerkenswert ist, wie viel Mühe die Chronisten darauf verwandten: Die Normandie brauchte eine Gründungserzählung, die ihre Herrschaft als legitim und ehrenvoll darstellte.
+Bei der Königstochter Gisela hilft ein Kalender. Karl der Einfältige heiratete zum ersten Mal 907, eine eheliche Tochter wäre 911 also noch ein Kleinkind gewesen. Dudo beschreibt sie dagegen als hochgewachsene, elegante Frau. Manche Historiker retten die Geschichte mit einer unehelichen Tochter oder einer Kinderverlobung. Der Genealoge Settipani hält die Ehe für eine Verwechslung.
+
+Besser belegt ist, dass Wilhelm Langschwert eine andere Mutter hatte. Ein Klagelied, kurz nach seinem Tod gedichtet, nennt sie eine Christin aus Übersee. Die normannischen Chronisten machen aus ihr Popa, eine fränkische Grafentochter.
 
 ## Wer war Rollo wirklich?
 
-Hier wird es schwierig. Dudo macht ihn zu einem dänischen Adligen, der aus seiner Heimat vertrieben wurde. Die isländischen Sagen kennen einen **Göngu-Hrólfr** (Hrolf den Gänger), Sohn eines Jarls von Møre in Norwegen, der zu groß für ein Pferd gewesen sein soll und deshalb zu Fuß ging. Ob beide dieselbe Person sind, ist offen. Die Sagen wurden Jahrhunderte später aufgeschrieben, und die Identifikation ist eine Hypothese.
+Hier wird es schwierig. Dudo macht ihn zu einem vertriebenen Dänen. Snorris *Heimskringla* aus dem 13. Jahrhundert kennt dagegen **Göngu-Hrólfr** (Hrolf den Gänger), Sohn des Jarls Rögnvald von Møre in Norwegen. Er war angeblich so groß, dass ihn kein Pferd tragen konnte. König Harald ächtete ihn, weil er im Viken Vieh geraubt hatte, und er gewann danach die Normandie. Beide Fassungen sind spät. Viele Historiker halten die norwegische Herkunft für wahrscheinlicher, entschieden ist die Frage nicht.
 
-Sicher ist: Rollo ist historisch, sein Sohn Wilhelm Langschwert ebenfalls, und die Herrschaft in Rouen ging an ihn und danach an Richard I. über. Rollos Todesjahr wird meist um 930 angesetzt, genau lässt es sich nicht sagen.
+Auch die Genetik half nicht weiter. 2016 öffneten norwegische Forscher das Grab, das Rollos Urenkel Richard II. zugeschrieben wird. Die Knochen dort und im Grab Richards I. waren deutlich älter als Rollo und können keine Nachfahren von ihm sein.
+
+Gestorben ist Rollo zwischen 928 und 933: 928 nennt ihn Flodoard zum letzten Mal, 933 tritt Wilhelm als Fürst der Nordmänner auf.
 
 ## Vom Wikinger zum Normannen
 
-Der Wandel vollzog sich überraschend schnell. Schon in der Generation von Rollos Enkel sprachen die Herzöge Französisch, bauten Kirchen und Klöster und heirateten in fränkische Adelsfamilien ein. Der Name selbst verrät die Herkunft: **Normandie** kommt von "Nordmänner". Der Begriff **Normannen** wurde zum Kollektivnamen für die Nachkommen der Siedler, die sich kulturell zunehmend als Franzosen verstanden.
+Der Wandel dauerte einige Generationen. Nach Flodoard plünderten die Nordmänner von Rouen noch 925 Beauvais, Amiens und Noyon, und der Erzbischof von Rouen fragte um Rat, was mit Getauften zu tun sei, die zum alten Glauben zurückkehrten. Rollos Enkel Richard I. heiratete 960 Emma, die Tochter des mächtigen Hugo des Großen. Altnordisch wurde in der Normandie wohl bis ins frühe 11. Jahrhundert gesprochen. Der Name selbst verrät die Herkunft: **Normandie** kommt von "Nordmänner".
 
-Und trotzdem blieb Skandinavisches erhalten, etwa Ortsnamen auf -tot, -bec und -dalle oder Fachwörter der Seefahrt im Französischen. Wie schnell sich diese Gruppe sonst veränderte, zeigt der Unterschied zu ihren Verwandten: Die sprachliche Seite dieser Geschichte beleuchtet der Artikel über den [Unterschied zwischen Wikingern und Nordmännern](/blog/wikinger-nordmaenner-unterschied/).
+Geblieben sind vor allem Ortsnamen: -tot für einen Hof, -bec für einen Bach, -dalle für ein Tal. Dazu kommen Seefahrtswörter wie *warec*, das alte Strandrecht. Die sprachliche Seite dieser Geschichte beleuchtet der Artikel über den [Unterschied zwischen Wikingern und Nordmännern](/blog/wikinger-nordmaenner-unterschied/).
 
 ### Zeitleiste
 
 1. **885-886:** Belagerung von Paris, Wikinger zeigen, wie weit sie die Seine hinaufkommen.
-2. **911:** Niederlage bei Chartres und Abkommen mit Karl dem Einfältigen, Rollo erhält Land um Rouen.
-3. **924 und 933:** Erweiterungen des normannischen Gebiets nach Flodoard.
-4. **um 930:** Rollo stirbt, Wilhelm Langschwert folgt.
-5. **942:** Wilhelm wird ermordet, sein Sohn Richard I. folgt als Kind.
-6. **1066:** Wilhelm der Eroberer, ein direkter Nachfahre Rollos, gewinnt die Schlacht bei Hastings.
+2. **911:** Niederlage der Wikinger bei Chartres, danach erhalten die Nordmänner Land um Rouen.
+3. **918:** Eine Königsurkunde nennt zum ersten Mal Rollo und seine Gefährten.
+4. **924 und 933:** Weitere Zugeständnisse im Westen nach Flodoard.
+5. **928 bis 933:** In diesen Jahren stirbt Rollo, Wilhelm Langschwert folgt.
+6. **942:** Wilhelm wird ermordet, sein Sohn Richard I. folgt mit etwa zehn Jahren.
+7. **1066:** Wilhelm der Eroberer, Rollos Nachfahre in der fünften Generation, gewinnt die Schlacht bei Hastings.
 
 ## Was die Archäologie ergänzt
 
-Anders als in York oder Haithabu sind in der Normandie nur wenige eindeutig wikingerzeitliche Siedlungsspuren bekannt. Das spricht dafür, dass die Siedler vergleichsweise klein an Zahl waren und sich schnell mit der einheimischen Bevölkerung vermischten. Ortsnamen und Lehnwörter liefern daher mehr Hinweise als Grabungsfunde. Einen Beleg im Sinne eines Massengräberfeldes gibt es nicht, und genau deshalb bleibt die Frage offen, wie viele Nordmänner tatsächlich kamen. Manche Forscher denken eher an eine Kriegerelite als an eine Massenwanderung.
+Im Boden der Normandie fehlen die Wikinger fast ganz. Als einziges gesichertes Wikingergrab gilt ein Fund von 1865 aus Pîtres südlich von Rouen: eine Bestattung mit einem Paar Ovalfibeln, also wohl eine Frau in skandinavischer Tracht. Dazu kommen Äxte, Schwerter und Speerspitzen aus dem Bett der unteren Seine, von denen nur etwa die Hälfte sicher nordisch ist. Ausgegrabene Siedlungen des 9. und 10. Jahrhunderts zeigen keine skandinavische Bauweise.
+
+Selbst das Paradestück fiel weg. Der Erdwall Hague-Dike auf dem Cotentin galt lange als Wikingerfestung, neue Datierungen von 2004 weisen ihn der Bronzezeit zu. Die Archäologen Carpentier und Marcigny rechnen deshalb mit nur wenigen Tausend Skandinaviern, die rasch in der fränkischen Gesellschaft aufgingen. Eine genaue Zahl kann niemand nennen.
 
 ## Rouen als Machtzentrum
 
-Rouen war schon in römischer Zeit ein Bischofssitz, und die Wikinger übernahmen die vorhandene Verwaltung, statt sie zu zerschlagen. Das ist ein entscheidender Punkt. Wo sie ein funktionierendes System vorfanden, nutzten sie es. Kirchen wurden wiederaufgebaut, Klöster erhielten ihren Besitz zurück, und der Handel auf der Seine kam wieder in Gang. Damit stützten sich die neuen Herren auf genau die Institutionen, die sie zuvor geplündert hatten.
+Rouen war schon in römischer Zeit ein Bischofssitz, und Rollo arrangierte sich mit dem Erzbischof. Er ließ auch Reliquien in die Abtei Saint-Ouen zurückbringen. Ein Klosterfrühling war das noch nicht: Selbst am Ende der Herrschaft seines Enkels Richard I. im Jahr 996 bestanden nach einer Zählung erst vier Klöster.
 
-Unter Wilhelm Langschwert wurde dieser Kurs fortgesetzt. Er stärkte die Bindung an den fränkischen Hof und an die Kirche, geriet aber auch in die Machtkämpfe der westfränkischen Großen. Seine Ermordung 942 zeigt, wie unsicher die Lage blieb. Dass das Herzogtum diese Krise überstand, obwohl Richard I. beim Amtsantritt noch ein Kind war, spricht für die Stabilität, die Rollos Nachfolger aufgebaut hatten.
+Wilhelm Langschwert mischte in den Machtkämpfen der westfränkischen Großen mit und überfiel ab 939 das Land des Grafen Arnulf von Flandern, wofür er exkommuniziert wurde. Am 17. Dezember 942 lockten ihn Arnulfs Leute zu einem Treffen und brachten ihn um. Die Herrschaft seiner Familie überstand auch das, obwohl der Erbe ein Kind war.
 
 ## Warum das Modell funktionierte
 
-Man kann den Vertrag von 911 als frühes Beispiel dafür lesen, wie Reiche mit mobilen Gegnern umgingen: Statt einen Gegner zu bekämpfen, den man nicht schlagen kann, wird er zum Grenzwächter gemacht. Das funktionierte, weil beide Seiten etwas gewannen. Rollo bekam Legitimität und feste Besitzungen, der König einen Puffer an der Küste.
+Der König machte einen Gegner, den er nicht dauerhaft vertreiben konnte, zum Grenzwächter. Rollo bekam anerkannten Besitz, Karl einen Puffer an der Küste.
 
-Meine Einschätzung: Der Vertrag war weniger ein Triumph der Diplomatie als ein Eingeständnis, dass die militärische Lösung nicht erreichbar war. Gerade deshalb ist er historisch so aufschlussreich. Er zeigt, dass die Wikingerzeit nicht nur aus Plünderung bestand, sondern auch aus Staatsbildung, und dass Integration manchmal der stabilere Weg ist als Abschreckung.
+Meine Einschätzung: Ein Triumph der Diplomatie war das nicht. Karl gab Land her, das er kaum noch kontrollierte, und bekam dafür ein Friedensversprechen, das 925 mit neuen Plünderzügen endete. Dass daraus ein stabiles Fürstentum wurde, konnte 911 niemand wissen.
 
 ## Das Erbe
 
-Die Normandie blieb nach 911 kein Fremdkörper, sondern wurde ein Kernland des französischen Mittelalters. Das Beispiel lässt sich mit anderen Siedlungsgebieten vergleichen: In England entstand das Danelag, im Osten die Rus, in der Normandie ein Herzogtum. Nur das letzte Modell überdauerte als Staat, vermutlich weil es sich an bestehende Strukturen anlehnte und früh die Sprache und Religion der Umgebung annahm. Das ist keine Selbstverständlichkeit, sondern ein Ergebnis kluger Politik über mehrere Generationen.
+1204 eroberte der französische König Philipp II. die Normandie zurück. Bis dahin hatten Normannen England erobert und in Süditalien und Sizilien eigene Herrschaften gegründet. Wie sich das in die ganze Epoche einfügt, zeigt die [Zeitleiste der Wikingerzeit 793-1066](/blog/wikingerzeit-zeitleiste-793-1066/).
 
-Die normannischen Herzöge wurden zu einer der erfolgreichsten Dynastien des Mittelalters. Ihre Nachfahren eroberten 1066 England, gründeten das Königreich Sizilien und stellten Kreuzfahrerfürsten. Für die Chronologie dieser ganzen Epoche lohnt ein Blick auf die [Zeitleiste der Wikingerzeit 793-1066](/blog/wikingerzeit-zeitleiste-793-1066/).
+## Häufige Fragen
 
-Der Wikinger, der 911 ein paar Flussdörfer bekam, ist damit eine Weichenstellung der europäischen Geschichte. Ob er wirklich Robert hieß, den Fuß des Königs küsste oder Däne war, spielt dafür eine geringere Rolle als die Frage, warum seine Nachkommen so schnell zu Franzosen wurden. Die Antwort liegt vermutlich in der Taufe, im Land und in den Ehen, die Rollos Familie in die fränkische Elite führten.
+### War Rollo der Bruder von Ragnar Lodbrok?
+
+Nein, das ist eine Erfindung der Fernsehserie *Vikings*. Weder Flodoard noch Dudo noch Snorri machen ihn zu Ragnars Bruder, und die Serie verlegt Rollo in Ereignisse, die vor seiner Geburt liegen.
+
+### War Rollo der erste Herzog der Normandie?
+
+Nach heutiger Zählung ja, nach damaligem Sprachgebrauch nein. Der Herzogstitel setzte sich erst zwischen 987 und 1006 durch, sicher geführt hat ihn Rollos Urenkel Richard II.
+
+### Ist Rollo mit Wilhelm dem Eroberer verwandt?
+
+Ja. Die Linie läuft über Wilhelm Langschwert, Richard I., Richard II. und Robert I. zu Wilhelm dem Eroberer.
 
 ## Quellen
 
-- Flodoard von Reims: Annales (10. Jahrhundert)
-- Dudo von Saint-Quentin: De moribus et actis primorum Normanniae ducum (um 1000)
-- Snorri Sturluson: Heimskringla, Erwähnung des Göngu-Hrólfr
-- Allgemeine Überblicksdarstellungen zur Geschichte der Normandie und der Normannen
+- Dudo von Saint-Quentin: [Gesta Normannorum, englische Übersetzung von Felice Lifshitz](https://sourcebooks.web.fordham.edu/source/dudu-stquentin-gesta-trans-lifshitz.asp), Kapitel 12 und 13
+- ORB Encyclopedia: [Rollo und die Nordmänner von Rouen](https://the-orb.arlima.net/encyclop/high/normandy/normhist/n10th2-3.html), mit den Angaben aus Flodoard und der Urkunde von 918
+- Foundation for Medieval Genealogy: Medieval Lands, Normandy, Auszüge aus Urkunde, Flodoard und Chroniken
+- Snorri Sturluson: [Heimskringla, Saga von Harald Schönhaar](https://en.wikisource.org/wiki/Heimskringla/Harald_Harfager%27s_Saga), Kapitel 24
+- Carpentier und Marcigny: [Aufsatz zur Archäologie der Wikinger in der Normandie](https://journals.openedition.org/nordiques/5294) (Nordiques, 2015)

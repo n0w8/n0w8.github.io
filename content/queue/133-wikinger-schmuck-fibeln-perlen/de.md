@@ -1,6 +1,6 @@
 ---
 title: "Wikinger Ovalfibeln: Was Schalenfibeln verraten"
-description: "Wikinger Ovalfibeln saßen paarweise auf dem Trägerrock. Was Schalenfibeln, Perlenketten und ihre Fundorte über Handel, Status und Herkunft ihrer Trägerinnen zeigen."
+description: "Wikinger Ovalfibeln hielten paarweise den Trägerrock. Was Machart, Perlen und rund 3.600 bekannte Funde über Handel, Status und reisende Frauen verraten."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Wikinger Schmuck", "Fibeln", "Birka", "Wikingerzeit", "Wikinger Frauen", "Glasperlen"]
@@ -14,75 +14,74 @@ author: "Die Nordweg-Redaktion"
 draft: false
 ---
 
-**Wikinger Ovalfibeln** gehören zu den am häufigsten gefundenen Objekten in Frauengräbern der Wikingerzeit: Schalenförmige Gussstücke aus Kupferlegierung, die fast immer paarweise auftreten und von denen sich Archäologen seit fast hundert Jahren in Typen einordnen lassen. Dass ausgerechnet ein Kleidungsverschluss so viel über Handel, Rang und Herkunft verrät, überrascht erst auf den zweiten Blick. Wer eine solche Fibel in der Hand hält, hält zugleich ein Stück Mode, Werkstattwissen und Statuszeichen.
+**Wikinger Ovalfibeln** sind gewölbte Spangen aus Kupferlegierung, mit denen Frauen paarweise die Träger ihres Überkleids befestigten. Mindestens 3.600 Stück zählte der Archäologe Ingmar Jansson 1985, von Island bis Russland. Weil sie so häufig sind und sich nach Typen ordnen lassen, verraten sie mehr über Handel, Wohlstand und Reisen von Frauen als mancher Goldschatz.
 
 ## Was sind Ovalfibeln eigentlich?
 
-Ovalfibeln, auch **Schalenfibeln** oder Schildkrötenfibeln genannt, sind gewölbte, ovale Spangen von meist rund 10 Zentimetern Länge, auf der Unterseite hohl und mit einer Nadelkonstruktion versehen. Sie wurden im 9. und 10. Jahrhundert in weiten Teilen Skandinaviens getragen. Die Oberseite besteht oft aus einer durchbrochenen Schale, unter der sich eine zweite Platte mit Tier- und Bandornamentik befindet.
+Ovalfibeln, auch **Schalenfibeln** oder Schildkrötenfibeln genannt, sind unten hohl und tragen dort eine Nadel. Zwei Stücke aus englischen Funden im British Museum messen 10,7 und 11,6 Zentimeter. Die ersten, noch dünn und schlicht, tauchen um 700 auf. Ab der zweiten Hälfte des 9. Jahrhunderts gibt es Modelle mit zwei Schalen: Durch die durchbrochene obere schimmert die untere hindurch. Gegen Ende des 10. Jahrhunderts kommen die Ovalfibeln außer Gebrauch.
 
-Getragen wurden sie nach heutiger Deutung an den Trägern des **Trägerrocks**, eines ärmellosen Überkleids, das über einem Leinenhemd saß. Eine Fibel pro Schulter, dazwischen hingen Perlenschnüre. Wie das Kleid im Ganzen aussah, beschreibt unser Artikel über [Wikinger-Kleidung und Schmuck](/blog/wikinger-kleidung-schmuck/). Hier geht es um die Spangen selbst und um das, was sie über ihre Besitzerinnen sagen.
+Getragen wurden sie am **Trägerrock**, einem Überkleid mit Stoffschlaufen. Die hinteren Schlaufen liefen über die Schulter, die vorderen saßen unten an der Fibel. In den Gräbern liegen die meisten Paare auf der oberen Brust, nicht auf der Schulter selbst. Wie das Kleid im Ganzen aussah, beschreibt unser Artikel über [Wikinger-Kleidung und Schmuck](/blog/wikinger-kleidung-schmuck/). Hier geht es um die Spangen selbst und um das, was sie über ihre Besitzerinnen sagen.
 
-Eine Einordnung gelang dem norwegischen Archäologen **Jan Petersen**, der 1928 in seinem Werk zum wikingerzeitlichen Schmuck die norwegischen Funde nach Typen ordnete. Bis heute sprechen Fachleute von "P-Typen" nach seiner Nummerierung. Das ist kein Detail für Spezialisten: Erst solche Typologien erlauben es, zwei Gräber an weit entfernten Orten miteinander zu vergleichen.
+Die bis heute benutzte Ordnung stammt von **Jan Petersen**, der 1928 in "Vikingetidens smykker" die Typen durchnummerierte. P 37 ist im 9. Jahrhundert häufig, P 51 erscheint um 900 und beherrscht das 10. Jahrhundert. So lassen sich Gräber an weit entfernten Orten vergleichen. Allein nach der Fibel sollte man ein Grab trotzdem nicht datieren, denn Fibeln wurden vererbt und nachgegossen.
 
 ## Wie wurden die Fibeln hergestellt?
 
-Gegossen wurde in einer Kupferlegierung, meist Bronze oder Messing. Die Formen entstanden nach Modellen, nicht jede Fibel war ein Einzelstück. Häufig wurde das Modell aus Wachs oder Ton geformt, in eine Gussform eingebettet und ausgeschmolzen. Dabei bekamen mehrere Fibeln desselben Typs ähnliche Proportionen, sie waren aber nie identisch.
+Gegossen wurde in Formen aus Ton, dem Pferdehaar und Dung beigemischt waren. Jede Form taugte für genau einen Guss. Ein Modell aus Wachs gab die Gestalt vor, ein Stück Stoff die Wandstärke. Dessen Abdruck ist bei manchen Fibeln bis heute auf der Unterseite zu sehen.
 
-Viele Stücke wurden zusätzlich **vergoldet**, andere erhielten Verzierungen aus Silberdraht. Die Nadel aus Eisen oder Bronze wurde in einer Scharnierkonstruktion unter der Schale befestigt. Dass sich Gewebereste auf der Rückseite vieler Fibeln erhalten haben, ist ein Glücksfall: Das Metall konservierte durch seine Korrosionsprodukte Fasern von Wolle und Leinen, die sonst längst vergangen wären. So wissen wir, aus welchem Stoff der Trägerrock bestand, den die Fibeln hielten.
+"Bronzefibel" ist dabei oft ungenau. Bei Analysen von Kupferlegierungen aus dem schwedischen Uppland war klassische Zinnbronze selten, und 17 vergoldete Ovalfibeln aus Birka fielen durch einen hohen Kupferanteil auf. Manche Stücke bekamen zusätzlich Silberdraht, so das Paar aus Santon Downham in England.
 
-Auf Werkstätten weisen Funde in Handelsplätzen wie [Haithabu](/blog/haithabu-handelsstadt-wikinger/) hin, wo Gussformen, Tiegel und Fehlgüsse gefunden wurden. Das spricht dafür, dass Fibeln nicht nur im Hof, sondern auch als Handwerkerware in Städten entstanden.
+Lange galten Ovalfibeln als frühe Massenware. Eine 2026 in der Zeitschrift *Antiquity* erschienene Studie von Derek Parrott widerspricht. Er verglich 3D-Scans von 105 Fibeln der sogenannten Berdal-Gruppe mit 244 Gussformresten aus **Ribe** in Dänemark. Nur sieben Fibeln, zwei Paare und drei Einzelstücke, passten zu den Formen. Bei Exemplaren aus dem norwegischen Gimmeland war das Randmuster erst nach dem Guss ins Metall graviert worden. Parrott schließt daraus auf viele Werkstätten mit eigenen Gewohnheiten. Ein Teil der fehlenden Treffer kann aber auch daran liegen, dass vieles nicht erhalten ist.
+
+An den Fibeln haben sich außerdem Stoffreste erhalten. In Birka fanden sich in mehr als 100 von 128 Gräbern mit Ovalfibeln Fragmente des Trägerrocks. Die Schlaufen waren meist aus Leinen, in 22 Gräbern aus Seide und in 14 aus Wolle.
 
 ## Perlen: Das zweite Schmuckstück zwischen den Fibeln
 
-Zwischen den beiden Fibeln spannten sich ein oder mehrere Perlenstränge. Die meisten Perlen bestanden aus **Glas**, daneben gab es Bernstein, Bergkristall und **Karneol**. Karneolperlen stammen aus Werkstätten im Orient und Südasien, sie kamen über die östlichen Handelswege in den Norden, auf denen auch Silbermünzen aus dem Kalifat flossen. Mehr zu diesem Geld finden Sie im Artikel über [Hacksilber](/blog/hacksilber-wikinger-bezahlung/).
+Zwischen den beiden Fibeln konnten Perlen hängen oder eine Kette mit Kamm und anderem Gerät. Die meisten Perlen bestanden aus **Glas**, daneben gab es Bernstein, Bergkristall und **Karneol**, einen rötlichen Schmuckstein.
 
-Glasperlen wurden zum Teil im Norden selbst hergestellt. Die dänische Handelssiedlung **Ribe** gilt als einer der frühesten bekannten Orte mit Perlenproduktion, schon im frühen 8. Jahrhundert. Auch in Haithabu und anderen Plätzen fanden Archäologen Werkstattspuren. Andere Perlen kamen als Fertigware von weit her, etwa mehrschichtige Millefiori-Perlen.
+Glasperlen entstanden auch im Norden. In **Ribe** arbeitete schon um 700 eine Perlenwerkstatt, und ihr Rohstoff war Abbruchmaterial: bunte Glaswürfel aus römischen und byzantinischen Mosaiken. Für weiße Perlen zerstießen die Handwerker durchsichtige Würfel mit Goldauflage, schmolzen sie bei niedriger Temperatur und rührten Luftblasen ein, bis das Glas undurchsichtig wurde. Winzige Goldtröpfchen in den Perlen haben das Rezept verraten.
 
-Der Wert einer Perle lag nicht allein im Material. Wer lange Ketten trug, zeigte, dass er oder ihr Haushalt Zugang zu Fernhandelsware hatte. Wer ganze Stränge ins Grab mitnehmen konnte, besaß Überfluss.
+Karneol kam dagegen von weit her. Das Historische Museum in Stockholm zeigt eine Kette aus einem Kammergrab in Birka, deren Karneol und Bergkristall es dem Kaukasus zuordnet. Die Archäologin Cat Jarman hält bei einer Perle aus dem englischen Repton eher das indische Gujarat für wahrscheinlich. Eine einzige Herkunft für alle Karneolperlen lässt sich daraus nicht ableiten. Wie Silber aus dem Osten nach Norden gelangte, steht im Artikel über [Hacksilber](/blog/hacksilber-wikinger-bezahlung/).
 
 ## Was die Fundorte über Mobilität und Herkunft verraten
 
-Typen von Ovalfibeln tauchen weit außerhalb ihres Kerngebiets auf. Ein Überblick über die bekannten Verbreitungsräume:
+Jansson hat die bekannten Ovalfibeln 1985 nach Regionen gezählt. Die Zahlen sind Stückzahlen, keine Gräber, und seither sind Funde dazugekommen:
 
-| Region | Was gefunden wurde | Was es nahelegt |
+| Region | Bekannte Ovalfibeln (Stand 1985) | Anmerkung |
 |---|---|---|
-| Norwegen, Schweden, Dänemark | Kernverbreitung in Frauengräbern | Standardtracht der Region |
-| Birka (Mälarsee) | Zahlreiche Paare in Gräbern, ausgegraben ab 1870er Jahren durch Hjalmar Stolpe | Händlerinnen und Haushalte eines Handelsplatzes |
-| Britische Inseln, besonders Danelaw, Schottland, Orkney | Einzelne Paare in Grabfunden | Skandinavische Frauen, die mit auswanderten oder deren Tracht übernommen wurde |
-| Island | Fibeln aus heidnischen Gräbern | Besiedlung im 9. und 10. Jahrhundert |
-| Russland und Osteuropa, etwa Gnezdovo und Staraja Ladoga | Skandinavische Fibeln in Gräbern | Frauen im Osthandel |
+| Norwegen | etwa 1.500 | Kerngebiet |
+| Schweden | etwa 1.500 | Kerngebiet, mit Birka |
+| Dänemark mit Haithabu | etwa 170 | 50 davon aus Haithabu, neuere Zählung für Dänemark: fast 400 |
+| Russland | 160 bis 170 | mehr als doppelt so viele wie auf den Britischen Inseln |
+| Britische Inseln | etwa 75 | in England selten |
+| Island | 35 | Siedlerinnen aus verschiedenen Regionen |
 
-Entscheidend ist der Grabkontext. Wo ein Fibelpaar liegt, sehen Archäologen in aller Regel das Grab einer Frau mit skandinavischer Tracht. Männer trugen Mantelnadeln und Ringfibeln, aber keine Ovalfibeln. Die Verbreitung zeigt also, dass **Frauen** an der Ausbreitung der Wikinger beteiligt waren. Das widerspricht dem Bild, nur Männer hätten Fahrten unternommen. Wie Frauen im Alltag der Wikingerzeit lebten, erzählt der Artikel [Wikinger-Frauen im Alltag](/blog/wikinger-frauen-rolle-alltag/).
+Selbst im Kerngebiet trug sie nicht jede Frau. In [Haithabu](/blog/haithabu-handelsstadt-wikinger/) lagen Ovalfibeln nur in 16 der untersuchten Gräber, etwa einem Prozent.
+
+Außerhalb Skandinaviens gelten die Fibeln als Hinweis auf Frauen mit skandinavischer Tracht, und damit darauf, dass **Frauen** an der Ausbreitung der Wikinger beteiligt waren. In England stützt das auch anderer Schmuck: Die Archäologin Jane Kershaw zählt dort über 500 Stücke skandinavischer Art aus der Zeit um 870 bis 950, vor allem aus Norfolk und Lincolnshire. Wie Frauen im Alltag der Wikingerzeit lebten, erzählt der Artikel [Wikinger-Frauen im Alltag](/blog/wikinger-frauen-rolle-alltag/).
 
 ## Dreipassfibeln: Beute oder Mode?
 
-Neben Ovalfibeln finden sich in Frauengräbern oft **Dreipassfibeln** mit drei kleeblattartigen Lappen. Sie gehen auf karolingische Vorbilder zurück: Ursprünglich waren es Beschläge von Gürteln oder Büchern, die im Frankenreich gefertigt wurden. In Skandinavien wurden sie zu Fibeln umgearbeitet, also mit einer Nadel auf der Rückseite versehen.
+Neben Ovalfibeln kommen in Frauengräbern, etwa in Birka, auch **Dreipassfibeln** mit drei Lappen vor, besser bekannt als Kleeblattfibeln. Ihr Vorbild war ein fränkisches Männerstück: ein Riemenverteiler, der das Schwertgehänge am Gurt hielt. Im Norden wurden solche Beschläge zu Broschen umgebaut. Ein prächtiges Beispiel liegt im [Hoen-Schatz](/blog/hoen-schatz-norwegens-goldfund/).
 
-Das wird gern als Beweis für Plünderung gelesen. Plausibler ist ein breiteres Bild: Beute, Handel und Tausch lassen sich im Einzelfall schwer trennen. Sicher ist nur, dass die Träger fränkische Zierformen übernahmen und neu nutzten. Auch das zeigt, wie wenig geschlossen die "nordische" Tracht war.
+Als Beweis für Plünderung taugt eine Kleeblattfibel trotzdem nicht. Nordische Handwerker gossen die Form bald selbst nach, mit eigenen Mustern. Und ob ein fränkisches Original geraubt oder gekauft war, sieht man ihm nicht an.
 
 ## Mythos und Fakt
 
-**Mythos: Wikingerschmuck war grob und schwer.** Fakt: Viele Stücke sind fein gearbeitet, mit Filigran, Granulation und Tierstil. Die Gussformen verlangten Präzision.
+**Mythos: Ovalfibeln waren der Schmuck der Elite.** Fakt: Die Forschung verbindet sie eher mit wohlhabenden freien Bauern. Viele Stücke haben Gussfehler, und die Vergoldung ließ Kupfer wie Gold aussehen.
 
-**Mythos: Alle trugen dasselbe.** Fakt: Neben Ovalfibeln gab es Ringfibeln, Kreuzfibeln und regionale Formen, zum Beispiel auf Gotland. Wer wo welchen Typ trug, hing von Region, Zeit und Rang ab.
+**Mythos: Jede Wikingerin trug sie.** Fakt: Von 833 norwegischen Frauengräbern, die eine Studie von Solberg 1985 auswertete, enthielten 34 Prozent zwar Perlen oder Textilgerät, aber keine Ovalfibel.
 
-**Mythos: Frauen trugen ihren Schmuck nur als Zierde.** Fakt: Die Fibeln hatten eine praktische Aufgabe, sie hielten das Kleid. An ihnen hingen oft Schlüssel, Messer, Nadelbüchse und Schere. Der Schlüssel ist dabei mehr als Alltagsgerät, er steht für die Verantwortung über Haus und Vorräte.
-
-## Warum dieser Schmuck den Archäologen so viel erzählt
-
-Die Gräber von **Birka** auf der Insel Björkö im Mälarsee wurden seit den 1870er Jahren von Hjalmar Stolpe ausgegraben, über tausend Gräber allein durch ihn. Das Material bildet bis heute einen Grundstock der Wikingerforschung. Mehr dazu im Artikel über [Birka](/blog/birka-schwedens-erste-stadt/). Der Wert solcher Fundplätze liegt in der schieren Menge: Wer tausend Gräber vergleicht, erkennt, welche Fibel wann in Mode war, welche Perlenfarben beliebt waren und welche Kombinationen selten blieben.
-
-Neuere Methoden gehen weiter. Chemische Analysen der Legierungen zeigen, ob Metall wiederverwendet wurde. Untersuchungen der Perlen verraten ihre Herkunft. Isotopenanalysen an Skeletten können zeigen, ob jemand dort aufwuchs, wo sie begraben wurde. Zusammen lassen sich daraus in günstigen Fällen Lebenswege nachzeichnen. Solche Einzelfälle dürfen aber nicht verallgemeinert werden, denn die meisten Gräber geben nur einen Bruchteil dieser Informationen preis.
+**Mythos: An jeder Fibel hing der Schlüssel der Hausherrin.** Fakt: Das dänische Nationalmuseum nennt Schlüssel in nur etwa 5 Prozent der wikingerzeitlichen Frauengräber, und viele davon hätten gar nicht geschlossen. Ob sie für die Macht über Haus und Vorräte standen, ist deshalb umstritten.
 
 ## Wie liest man ein Fibelpaar im Grab?
 
-Archäologen achten bei einem Fund auf mehrere Dinge zugleich. Erstens auf die **Lage**: Liegen die beiden Fibeln auf Höhe der Schultern, trug die Tote vermutlich ihr Kleid, als sie bestattet wurde. Liegen sie im Grab verstreut oder als Beigabe neben dem Körper, wurden sie womöglich nur mitgegeben. Zweitens auf die **Abnutzung**: Eine stark abgeriebene Nadelrast spricht für jahrelangen Gebrauch, ein makelloses Stück für eine Neuanfertigung oder eine Beigabe aus der Werkstatt. Drittens auf **Reparaturen**, denn viele Fibeln wurden geflickt, bevor man sie wegwarf.
+Zuerst zählt die **Lage**. Liegen die Fibeln auf der oberen Brust, wurde die Tote vermutlich in ihrem Kleid bestattet. In einigen Gräbern von [Birka](/blog/birka-schwedens-erste-stadt/), wo Hjalmar Stolpe im 19. Jahrhundert rund 1.100 Gräber freilegte, lagen sie tiefer. Die Textilforschung streitet darüber: Nach Hägg rutschten sie beim Verwesen der sitzend Bestatteten nach unten, nach Larsson saßen sie tatsächlich auf den Brüsten. Häggs Erklärung ist die stärkere, weil die meisten Fibeln anderswo weiter oben liegen.
 
-Hinzu kommt der Vergleich mit den übrigen Beigaben. Ein Paar Fibeln mit Perlenschnur, Schlüssel und Spinnwirtel erzählt von einer Hausfrau mit Textilarbeit. Ein Paar mit Silberschmuck, Waagen oder Gewichten deutet eher auf den Handel. Eindeutig ist das selten, und gerade deshalb lohnt sich die vorsichtige Lesart.
+Dann kommen die **Gebrauchsspuren**. Viele Fibeln sind auf der Schauseite blank gerieben, manche wurden mit Eisennieten grob geflickt. Nicht jedes Paar passt zusammen: Frida Espolin Norstein hat für Britannien, Irland und Island ungleiche Paare, Einzelstücke und Bruchstücke untersucht. Gegossen wurden die Fibeln als Paar, getragen und begraben nicht immer.
 
-## Unsere Einschätzung
+Schwierig wird es beim **Geschlecht**. Viele Gräber gelten als Frauengräber, weil Ovalfibeln darin liegen. Der Satz "Ovalfibeln finden sich nur bei Frauen" ist also teilweise ein Zirkelschluss. In Grabhügel 74 von Gnezdovo in Russland lag eine Ovalfibel neben Waffen und Bootsnieten. Das Historische Museum in Moskau vermutet, dass dort mit dem Krieger eine Frau bestattet wurde.
 
-Schmuckfunde gelten oft als Nebensache gegenüber Schwertern und Schiffen. Das halten wir für einen Irrtum. Eine Ovalfibel ist ein Massenprodukt der Wikingerzeit mit klarer Typologie, und damit ein besseres **Datierungs- und Handelsindiz** als manches Prunkstück. Gleichzeitig sollten wir vorsichtig bleiben: Wer eine Fibel in einem Grab findet, weiß nicht automatisch, wer die Frau war. Gräber zeigen, wie Hinterbliebene jemanden bestatten wollten, nicht unbedingt, wie sie im Alltag aussah.
+Ein Grab zeigt, wie Hinterbliebene jemanden bestatten wollten. Ob die Frau ihre Fibeln jeden Tag trug oder nur an Festen, verrät es nicht.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/3XA6Lyp8dag" title="Eldruna - Grim - Epic Viking Folk Song" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
@@ -90,27 +89,29 @@ Schmuckfunde gelten oft als Nebensache gegenüber Schwertern und Schiffen. Das h
 
 ### Was sind Wikinger Ovalfibeln?
 
-Ovalfibeln sind schalenförmige Spangen aus Kupferlegierung, die Frauen paarweise an den Trägern ihres Trägerrocks trugen. Sie stammen vor allem aus dem 9. und 10. Jahrhundert und sind in ganz Skandinavien verbreitet.
+Ovalfibeln sind schalenförmige Spangen aus Kupferlegierung, mit denen Frauen paarweise ihren Trägerrock befestigten. Die meisten stammen aus dem 9. und 10. Jahrhundert, aus Norwegen und Schweden.
 
 ### Wie trug man Schalenfibeln?
 
-Eine Fibel saß auf jeder Schulter und hielt die Träger des Überkleids. Zwischen beiden hingen Perlenketten, an den Fibeln selbst oft kleine Alltagsgegenstände wie Schlüssel oder Messer.
+Je eine Fibel saß links und rechts auf der oberen Brust und hielt die Schlaufen des Überkleids zusammen. Dazwischen konnten Perlen hängen, an den Schlaufen auch Messer, Schere oder Kamm.
 
 ### Woher kamen die Perlen?
 
-Ein Teil der Glasperlen entstand in nordischen Werkstätten wie Ribe, andere kamen als Fertigware von weither. Karneolperlen stammen aus dem Orient und Südasien und wurden über östliche Handelswege eingeführt.
+Glasperlen wurden unter anderem in Ribe hergestellt, aus wiederverwendetem Mosaikglas. Karneol und Bergkristall kamen aus dem Osten, je nach Fund werden der Kaukasus oder Indien genannt.
 
-### Trugen auch Männer Fibeln?
+### Trugen auch Männer Ovalfibeln?
 
-Ja, aber andere. Männer verschlossen ihre Mäntel mit Nadeln und Ringfibeln. Ovalfibeln erscheinen nach heutigem Forschungsstand nur in Frauengräbern.
+Dafür gibt es keinen überzeugenden Beleg. Ovalfibeln gelten als Teil der Frauentracht. Männer verschlossen ihren Mantel mit anderen Fibeln, [meist einer Ringfibel](/blog/wikinger-kleidung-schmuck/).
 
-### Waren Fibeln aus Silber?
+### Waren Ovalfibeln aus Silber?
 
-Die meisten Ovalfibeln bestehen aus Kupferlegierung, teils vergoldet. Silberschmuck gab es durchaus, besonders bei Ringen und Anhängern, doch er war Wohlhabenden vorbehalten.
+Fast nie. Nahezu alle bestehen aus Kupferlegierung, manche sind vergoldet oder versilbert. Als Ausnahme gilt ein silbernes Paar aus Haithabu.
 
 ## Quellen
 
-- Jan Petersen: Vikingetidens smykker (1928), Typologie wikingerzeitlicher Fibeln
-- Birka-Gräberforschung seit Hjalmar Stolpe, später Anne-Sofie Gräslund
-- Funde und Werkstattbefunde aus Ribe und Haithabu
-- Museumsbestände zur Wikingerzeit, etwa im Historischen Museum Stockholm und in Norwegens Museen
+- Hilde Thunem: [Viking Age brooches](https://urd.priv.no/viking/brooches.html), mit den Zahlen und Typen nach Jansson (1985), Petersen (1928) und Solberg (1985)
+- Hilde Thunem: [Viking Women: Trägerrock (smokkr)](https://urd.priv.no/viking/smokkr.html), Textilfunde aus Birka und Haithabu nach Hägg
+- Medievalists.net: [Bericht zur Gussformstudie von Derek Parrott](https://www.medievalists.net/2026/12/viking-jewellery-reveals-the-creativity-of-medieval-craftspeople/) (Antiquity, 2026)
+- Universität Aarhus: [Perlenmacher in Ribe und römisches Glas](https://nat.au.dk/en/about-the-faculty/news/show/artikel/fortidens-upcycling-vikingetidens-perlemagere-tryllede-med-romersk-glas)
+- Nord, Ullén, Tronner: Analysis of copper-alloy artefacts from the Viking Age (Journal of Nordic Archaeological Science 19, 2020)
+- Dänisches Nationalmuseum: Women in the Viking Age, zu Schlüsseln in Gräbern

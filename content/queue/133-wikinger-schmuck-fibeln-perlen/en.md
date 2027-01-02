@@ -1,6 +1,6 @@
 ---
 title: "Viking Oval Brooches: What Pairs and Beads Reveal"
-description: "Viking oval brooches were worn in pairs on a strap dress. What tortoise brooches, bead strings and their find spots show about trade, rank and the women who wore them."
+description: "Viking oval brooches pinned the strap dress in pairs. What casting, beads and some 3,600 known finds say about trade, status and women on the move."
 pubDate: 2026-01-01
 category: "Alltag & Kultur"
 tags: ["Viking jewelry", "Brooches", "Birka", "Viking Age", "Viking women", "Glass beads"]
@@ -14,75 +14,74 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-**Viking oval brooches** turn up in so many Scandinavian women's graves of the 9th and 10th centuries that archaeologists have sorted them into numbered types for nearly a century. These dome-shaped copper-alloy castings almost always come in pairs, and that is the first clue: a clothing fastener that tells us how women dressed, what they could afford and, sometimes, how far they travelled. A brooch looks like a small thing. Dug out of a grave, it becomes a document.
+**Viking oval brooches** are domed copper-alloy clasps that women wore in pairs to fasten the straps of an overdress. In 1985 the archaeologist Ingmar Jansson counted at least 3,600 of them, from Iceland to Russia. Because they are so common and fall into clear types, they tell us more about trade, prosperity and travelling women than many a gold hoard.
 
 ## What exactly is an oval brooch?
 
-Oval brooches, also called **tortoise brooches** or shell brooches, are convex oval clasps, typically around 10 centimetres long, hollow underneath and fitted with a pin mechanism. Many have an openwork outer shell over a second plate decorated with animal and ribbon patterns.
+Oval brooches, also called **tortoise brooches**, are hollow underneath, where the pin sits. Two examples found in England and now in the British Museum measure 10.7 and 11.6 centimetres. The first ones, thin and plain, appear around 700. From the second half of the 9th century there are double-shelled models, with an openwork upper shell that lets the lower one show through. Towards the end of the 10th century oval brooches drop out of use.
 
-They were worn on the straps of the **apron dress**, a sleeveless overdress worn over a linen undergarment, one brooch on each shoulder, with strings of beads slung between them. For the full outfit see our article on [Viking clothing and jewelry](/en/blog/viking-clothing-jewelry/). This piece is about the brooches themselves and what they let us conclude.
+They fastened the **apron dress** (or strap dress), an overdress with fabric loops. The back loops ran over the shoulder, the front loops hooked onto the bottom of the brooch. In graves, most pairs lie on the upper chest rather than on the shoulder itself. For the full outfit see our article on [Viking clothing and jewelry](/en/blog/viking-clothing-jewelry/). This piece is about the brooches themselves.
 
-The Norwegian archaeologist **Jan Petersen** laid the groundwork in 1928, when he published a typology of Viking Age jewelry based on Norwegian finds. Researchers still speak of "P-types" after his numbering. That is more than academic housekeeping: only a shared typology lets you compare two graves hundreds of kilometres apart.
+The numbering still in use comes from **Jan Petersen**, who classified the types in "Vikingetidens smykker" in 1928. P 37 is common in the 9th century, while P 51 appears around 900 and dominates the 10th. That makes graves comparable over long distances. Still, a brooch alone should not date a grave, because brooches were inherited and copied.
 
 ## How were they made?
 
-Brooches were cast in a copper alloy, usually bronze or brass, from models rather than as one-offs. A model of wax or clay was pressed into a mould and then melted out, so several brooches of one type share proportions without ever being identical.
+They were cast in moulds of clay mixed with horsehair and dung, and each mould was good for a single casting. A wax model gave the shape, a piece of textile set the thickness of the metal. Its imprint can still be seen on the underside of some brooches.
 
-Many were gilded, others decorated with silver wire. The pin, iron or bronze, sat on a hinge under the shell. One lucky circumstance helps us a great deal: corrosion products on the back of many brooches preserved tiny scraps of wool and linen that would otherwise have rotted away. We therefore know what the dress that the brooches held was made of.
+"Bronze brooch" is often a loose label. When copper alloys from Uppland in Sweden were analysed, classic tin bronze turned out to be rare, and 17 gilded oval brooches from Birka stood out for their high copper content. Some pieces were also dressed up with silver wire, such as the pair from Santon Downham in England.
 
-Workshop evidence from trading places such as [Hedeby](/en/blog/hedeby-lost-trading-city/), including moulds and crucibles, suggests that brooches were not only made on farms but also bought from craftspeople in towns.
+Oval brooches were long regarded as early mass production. A 2026 study by Derek Parrott in the journal *Antiquity* disagrees. He compared 3D scans of 105 brooches of the so-called Berdal group with 244 mould fragments from **Ribe** in Denmark. Only seven brooches, two pairs and three singles, matched the moulds. On examples from Gimmeland in Norway, the rim pattern had been engraved into the metal after casting. Parrott concludes that there were many makers with habits of their own, though some matches may be missing simply because so much has been lost.
+
+Scraps of cloth survive on the brooches too. At Birka, more than 100 of 128 graves with oval brooches held fragments of the strap dress. The loops were mostly linen, with silk in 22 graves and wool in 14.
 
 ## Beads: the second jewel between the brooches
 
-Between the two brooches hung one or more bead strings. Most beads were **glass**, with others of amber, rock crystal and **carnelian**. Carnelian came from workshops in the Near East and South Asia along the eastern trade routes, the same routes that carried Arabic silver coins north. We cover that money in our article on [hacksilver](/en/blog/hacksilver-viking-payment/).
+Beads could hang between the two brooches, or a chain with a comb and other small tools. Most beads were **glass**, with others of amber, rock crystal and **carnelian**, a reddish gemstone.
 
-Some glass beads were made in the north. The Danish trading settlement **Ribe** is one of the earliest known places with bead production, from the early 8th century. Workshop traces also exist at Hedeby. Other beads, such as layered millefiori types, arrived as finished goods from far away.
+Glass beads were made in the north as well. A bead workshop was running in **Ribe** by about 700, and its raw material was salvage: coloured glass cubes from Roman and Byzantine mosaics. For white beads the makers crushed clear cubes backed with gold, melted them at low temperature and stirred in air bubbles until the glass turned opaque. Tiny droplets of gold in the beads gave the recipe away.
 
-A bead's worth was not just its material. Long strings showed that a woman, or her household, had access to long-distance trade. Taking whole strands into the grave showed surplus.
+Carnelian travelled much further. The Swedish History Museum in Stockholm displays a necklace from a chamber grave at Birka and assigns its carnelian and rock crystal to the Caucasus. For a bead from Repton in England, the archaeologist Cat Jarman thinks Gujarat in India more likely. The two cases do not add up to a single source for all carnelian beads. How eastern silver reached the north is covered in our article on [hacksilver](/en/blog/hacksilver-viking-payment/).
 
 ## What find spots say about mobility
 
-Oval brooch types appear far beyond their heartland. A rough overview:
+Jansson counted the known oval brooches by region in 1985. These are individual brooches, not graves, and more have been found since:
 
-| Region | What was found | What it suggests |
+| Region | Known oval brooches (as of 1985) | Note |
 |---|---|---|
-| Norway, Sweden, Denmark | Core distribution in women's graves | Standard dress of the region |
-| Birka (Lake Mälaren) | Many pairs, excavated from the 1870s by Hjalmar Stolpe | Households and traders of a trading town |
-| British Isles, esp. Danelaw, Scotland, Orkney | Isolated pairs in graves | Scandinavian women who migrated, or locals adopting the dress |
-| Iceland | Brooches from pagan graves | Settlement in the 9th and 10th centuries |
-| Russia and Eastern Europe, e.g. Gnezdovo, Staraya Ladoga | Scandinavian brooches in graves | Women within the eastern trade |
+| Norway | about 1,500 | Heartland |
+| Sweden | about 1,500 | Heartland, including Birka |
+| Denmark with Hedeby | about 170 | 50 of them from Hedeby; a newer count for Denmark is close to 400 |
+| Russia | 160 to 170 | More than twice as many as in the British Isles |
+| British Isles | about 75 | Rare in England |
+| Iceland | 35 | Settlers from various regions |
 
-Burial context matters. Where a pair lies on the shoulders, archaeologists generally read it as a woman in Scandinavian dress. Men wore cloak pins and penannular brooches, not oval brooches. So the distribution shows that **women** took part in Viking expansion, which sits awkwardly with the old picture of voyages made only by men. More on women's daily lives in [Viking women's role in society](/en/blog/viking-women-role-society/).
+Even in the heartland not every woman wore them. At [Hedeby](/en/blog/hedeby-lost-trading-city/), oval brooches lay in only 16 of the graves examined, about one per cent.
+
+Outside Scandinavia they are read as a sign of women in Scandinavian dress, and so as evidence that **women** took part in Viking expansion. In England other jewelry backs this up: the archaeologist Jane Kershaw counts more than 500 Scandinavian-style pieces from about 870 to 950, mostly from Norfolk and Lincolnshire. More on women's daily lives in [Viking women's role in society](/en/blog/viking-women-role-society/).
 
 ## Trefoil brooches: loot or fashion?
 
-Women's graves often also hold **trefoil brooches** with three clover-like lobes. They derive from Carolingian originals, belt or book fittings made in the Frankish realm. In Scandinavia they were converted into brooches by adding a pin on the back.
+Women's graves, at Birka for instance, also contain **trefoil brooches** with three lobes. Their model was a piece of Frankish men's gear: a strap distributor that held the sword harness to the belt. In the north such mounts were turned into brooches. A splendid example belongs to the [Hoen hoard](/en/blog/hoen-hoard-norways-viking-gold-find/).
 
-This is often read as proof of plunder. A broader view is safer: loot, trade and exchange are hard to tell apart in an individual find. What is certain is that people adopted Frankish ornament and gave it a new use. "Nordic" dress was never a closed system.
+A trefoil brooch is still no proof of plunder. Norse craftspeople were soon casting the shape themselves, with patterns of their own. And nothing about a Frankish original tells you whether it was stolen or bought.
 
 ## Myth versus fact
 
-**Myth: Viking jewelry was crude and heavy.** Fact: many pieces are finely made, with filigree, granulation and animal style. The casting moulds demanded precision.
+**Myth: oval brooches were elite jewelry.** Fact: researchers link them to prosperous free farmers. Many have casting flaws, and gilding made copper pass for gold.
 
-**Myth: everyone wore the same thing.** Fact: besides oval brooches there were ring brooches, cross-shaped brooches and regional forms such as those from Gotland. What was worn depended on region, period and rank.
+**Myth: every Viking woman wore them.** Fact: of 833 Norwegian women's graves analysed in a 1985 study by Solberg, 34 per cent held beads or textile tools but no oval brooch.
 
-**Myth: women wore jewelry for decoration only.** Fact: brooches held the dress up. Keys, knives, needle cases and scissors often hung from them. A key stood for more than a tool, it stood for responsibility over house and stores.
+**Myth: the key of the lady of the house hung from every brooch.** Fact: the National Museum of Denmark puts keys in only about 5 per cent of Viking Age women's graves, and says many of them would never have worked. Whether they stood for power over house and stores is therefore disputed.
 
 ## How to read a brooch pair in a grave
 
-Archaeologists look at several things at once. First, **position**: brooches at shoulder height suggest the dead woman was buried in her dress, while brooches scattered or placed beside the body may be gifts. Second, **wear**: a heavily rubbed pin catch points to years of use, a pristine piece to a new commission. Third, **repairs**, because many brooches were mended before they were discarded.
+**Position** comes first. Brooches on the upper chest suggest that the dead woman was buried in her dress. In some graves at [Birka](/en/blog/birka-swedens-first-town/), where Hjalmar Stolpe opened about 1,100 graves in the 19th century, they lay lower. Textile scholars argue about why: Hägg says they slipped down as bodies buried sitting up decayed, Larsson that they really were worn on the breasts. Hägg has the stronger case, because most brooches elsewhere lie higher up.
 
-Then comes the comparison with other grave goods. A pair of brooches with bead string, key and spindle whorl suggests a householder with textile work. A pair with silver jewelry, scales or weights points rather toward trade. It is rarely clear-cut, which is exactly why a cautious reading pays off.
+Then come the **signs of use**. Many brooches are polished smooth on the visible side, and some were crudely patched with iron rivets. Not every pair matches: Frida Espolin Norstein has studied odd pairs, single brooches and fragments from Britain, Ireland and Iceland. Oval brooches were made as pairs, but not always worn or buried as such.
 
-## Why this jewelry teaches so much
+**Gender** is the tricky part. Many graves are classed as women's graves because they contain oval brooches, so the claim that only women have them is partly circular. In mound 74 at Gnezdovo in Russia, an oval brooch lay with weapons and boat rivets. The State Historical Museum in Moscow suggests a woman was buried there with the warrior.
 
-The graves of **Birka** on Björkö in Lake Mälaren were excavated from the 1870s by Hjalmar Stolpe, who alone opened well over a thousand of them. That material still forms a foundation of Viking research. Our article on [Birka](/en/blog/birka-swedens-first-town/) goes into detail. The value of such sites lies in sheer numbers: compare a thousand graves and you can see which brooch was fashionable when, which bead colours were popular and which combinations stayed rare.
-
-Newer methods go further. Chemical analysis of alloys shows whether metal was recycled, studies of beads can reveal their origin, and isotope analysis of skeletons can show whether a person grew up where she was buried. In favourable cases that allows a life to be traced. Such individual cases must not be generalised, though, because most graves yield only a fraction of this information.
-
-## Our assessment
-
-Jewelry finds are often treated as a side issue next to swords and ships. We think that is a mistake. An oval brooch is a Viking Age mass product with a clear typology, which makes it a better **dating and trade indicator** than many showpieces. At the same time, caution is needed: finding a brooch in a grave does not tell you who the woman was. Graves show how the survivors wanted to bury someone, not necessarily how she looked in daily life.
+A grave shows how the survivors wanted to bury someone. Whether she wore her brooches every day or only at feasts, it does not say.
 
 <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/3XA6Lyp8dag" title="Eldruna - Grim - Epic Viking Folk Song" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
@@ -90,27 +89,29 @@ Jewelry finds are often treated as a side issue next to swords and ships. We thi
 
 ### What are Viking oval brooches?
 
-Oval brooches are shell-shaped copper-alloy clasps that women wore in pairs on the straps of an apron dress. They date mainly to the 9th and 10th centuries and are common across Scandinavia.
+Oval brooches are domed copper-alloy clasps that women used in pairs to fasten an apron dress. Most date to the 9th and 10th centuries and come from Norway and Sweden.
 
 ### How were tortoise brooches worn?
 
-One brooch sat on each shoulder and held up the overdress. Bead strings hung between them, and small everyday items such as keys or knives often hung from the brooches themselves.
+One sat on each side of the upper chest and joined the loops of the overdress. Beads could hang between them, and a knife, scissors or comb from the loops.
 
 ### Where did Viking beads come from?
 
-Some glass beads were made in northern workshops such as Ribe, others arrived as finished goods from far away. Carnelian beads came from the Near East and South Asia along eastern trade routes.
+Glass beads were made in places such as Ribe, from recycled mosaic glass. Carnelian and rock crystal came from the east, with the Caucasus or India named depending on the find.
 
-### Did Viking men wear brooches?
+### Did Viking men wear oval brooches?
 
-Yes, but different ones. Men fastened cloaks with pins and ring brooches. By current understanding, oval brooches occur only in women's graves.
+There is no convincing evidence that they did. Oval brooches count as women's dress. Men fastened their cloaks with other types, [usually a ring brooch](/en/blog/viking-clothing-jewelry/).
 
-### Were Viking brooches made of silver?
+### Were oval brooches made of silver?
 
-Most oval brooches are copper alloy, some gilded. Silver jewelry did exist, especially rings and pendants, but it was reserved for the wealthy.
+Hardly ever. Almost all are copper alloy, some of them gilded or silver-plated. The known exception is a silver pair from Hedeby.
 
 ## Sources
 
-- Jan Petersen: Vikingetidens smykker (1928), typology of Viking Age brooches
-- Birka grave research since Hjalmar Stolpe, later Anne-Sofie Gräslund
-- Finds and workshop evidence from Ribe and Hedeby
-- Museum collections on the Viking Age, for instance the Swedish History Museum in Stockholm and Norwegian museums
+- Hilde Thunem: [Viking Age brooches](https://urd.priv.no/viking/brooches.html), with figures and types after Jansson (1985), Petersen (1928) and Solberg (1985)
+- Hilde Thunem: [Viking women: the apron dress (smokkr)](https://urd.priv.no/viking/smokkr.html), textile finds from Birka and Hedeby after Hägg
+- Medievalists.net: [report on Derek Parrott's mould study](https://www.medievalists.net/2026/12/viking-jewellery-reveals-the-creativity-of-medieval-craftspeople/) (Antiquity, 2026)
+- Aarhus University: [bead makers in Ribe and Roman glass](https://nat.au.dk/en/about-the-faculty/news/show/artikel/fortidens-upcycling-vikingetidens-perlemagere-tryllede-med-romersk-glas)
+- Nord, Ullén, Tronner: Analysis of copper-alloy artefacts from the Viking Age (Journal of Nordic Archaeological Science 19, 2020)
+- National Museum of Denmark: Women in the Viking Age, on keys in graves

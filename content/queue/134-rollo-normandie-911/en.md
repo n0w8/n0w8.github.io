@@ -1,6 +1,6 @@
 ---
-title: "Rollo and Normandy: How Vikings Became Dukes in 911"
-description: "Rollo and Normandy: what was really agreed in 911 at Saint-Clair-sur-Epte, what the chronicler Dudo embellished and how Vikings became Norman dukes."
+title: "Rollo and Normandy: What Really Happened in 911"
+description: "Rollo and Normandy: what the king really granted in 911, why a charter of 918 is the best evidence, and what the chronicler Dudo added to the story."
 pubDate: 2026-01-01
 category: "Geschichte"
 tags: ["Rollo", "Normandy", "Viking Age", "Charles the Simple", "Normans", "Danegeld"]
@@ -14,40 +14,40 @@ author: "The Nordweg Editorial Team"
 draft: false
 ---
 
-One treaty in 911 turned a Viking warlord into the lord of Rouen, yet we know astonishingly little about its actual text. The charter is lost, and the fullest account was written by a cleric more than a century later, working for Rollo's descendants. Rollo and Normandy are inseparable in popular memory, but the evidence behind that pairing is thinner than most textbooks admit.
-
-This article separates what the sources really say from what later chroniclers made of it. It matters, because from that agreement grew a duchy that conquered England in 1066.
+Around 911 the West Frankish king Charles the Simple let the Viking leader Rollo have land around Rouen, and Normandy grew from there. No treaty text survives, and there may never have been one: the deal was possibly only spoken. The best evidence is a royal charter of 14 March 918, which mentions the land in passing. The famous scenes with the foot kiss and the king's daughter come from a cleric who wrote about a hundred years later for Rollo's descendants.
 
 ## Background: Vikings on the Seine
 
-From the middle of the ninth century, Danish and Norwegian fleets sailed up the Seine again and again. They sacked Rouen, besieged Paris (see [the siege of Paris in 885](/en/blog/siege-of-paris-885/)) and charged dearly for leaving, a pattern known in England as [Danegeld](/en/blog/danegeld-vikings-tribute/). The West Frankish monarchy was weak, and the counts in the west largely acted on their own.
+In the ninth century Viking fleets sailed up the Seine again and again. They plundered, besieged Paris (see [the siege of Paris in 885](/en/blog/siege-of-paris-885/)) and charged dearly for leaving, a pattern known in England as [Danegeld](/en/blog/danegeld-vikings-tribute/). The West Frankish monarchy was weak, and the counts in the west largely acted on their own.
 
-Around 911 a war leader called **Rollo** (probably Hrólfr in Old Norse) was camped with his men in the lower Seine valley. He had just suffered a defeat at Chartres at the hands of a coalition of West Frankish magnates. That likely pushed the king towards a negotiated settlement rather than more fighting. This is the sober reading, and it fits everything we know about the late Carolingian world. A Viking leader who could be tied to one place was worth more to the crown than a dead enemy it had no means of defeating.
+In July 911 a large Viking army was badly beaten by West Frankish magnates outside Chartres. The deal with the Northmen on the Seine followed, and their leader was **Rollo** (probably Hrólfr in Old Norse). Whether he fought at Chartres himself is uncertain: only Dudo puts him in command there, and Dudo credits him with almost every major Viking campaign in France. No contemporary source names him before 911.
 
-## What the sources say: Flodoard versus Dudo
+## What the sources say: the charter, Flodoard and Dudo
 
-Two sources shape our picture, and they could hardly be more different.
+Three sources carry the story, and they are not worth the same.
 
-- **Flodoard of Reims** wrote annals in the tenth century that stay close to events. He mentions the Normans and grants of territory, but not the embellished tale of the treaty ceremony.
-- **Dudo of Saint-Quentin** wrote a history of the Norman dynasty around the year 1000 for the dukes themselves. It is the main source for Rollo's biography, but also a eulogy to his patrons.
-
-A single source for the details, written by a court historian, should make anyone cautious. Where Dudo is alone, treat him carefully. Where he agrees with Flodoard, the ground is firmer.
+- **The charter of 918:** Charles the Simple gives land to the abbey of Saint-Germain-des-Prés and leaves out a part of it, the part he had granted to the Normans of the Seine, "Rollo and his companions". This is the earliest mention of Rollo.
+- **Flodoard of Reims** wrote in the tenth century, close to events. He reports that after the fighting at Chartres the Northmen received coastal districts and Rouen and accepted the Christian faith. He knows nothing of any grand ceremony.
+- **Dudo of Saint-Quentin** wrote his history of the Norman rulers on commission from Rollo's grandson Richard I and probably finished it around 1015. Almost everything you can read about Rollo's life comes from him, and almost none of it can be checked.
 
 ### Myth versus fact
 
 | Claim | Assessment |
 |---|---|
-| Rollo and King Charles III agreed a treaty at Saint-Clair-sur-Epte in 911 | The year and the outcome are considered secure, the exact place comes from later tradition |
-| Rollo was baptised under the name Robert | Later sources say so, baptism is plausible, details are uncertain |
-| Rollo refused to kiss the king's foot | A famous anecdote that belongs more to legend |
-| Rollo married Gisela, the king's daughter | Widely doubted in modern research |
-| Rollo was a Dane | Dudo says so, the Norse sagas call him a Norwegian |
+| Rollo and King Charles III agreed a treaty at Saint-Clair-sur-Epte in 911 | The grant is secured by the charter of 918, the year 911 is inferred, the meeting on the Epte is Dudo's story |
+| Rollo was baptised under the name Robert | Flodoard records that the Northmen converted; the name and the year 912 come from Norman tradition |
+| Rollo refused to kiss the king's foot | Found only in Dudo |
+| Rollo married Gisela, the king's daughter | Very doubtful, she would have been a small child at most |
+| Rollo was a Dane | Dudo says so, the Icelandic sagas call him a Norwegian |
+| Rollo was the first duke of Normandy | The title was first used by his descendants, around the year 1000 |
 
 ## 911: what was agreed
 
-According to tradition, Rollo received land around Rouen and along the coast. In return he was to defend the mouth of the Seine against other Viking bands and accept baptism. From the king's viewpoint this was clever: a Viking leader with land of his own suddenly had every reason to stop other Vikings from raiding there.
+Rollo and his companions got land around Rouen and along the coast, probably something like the Roumois and the Pays de Caux. Maps that colour in the whole of Normandy for 911 have nothing to support them. In return the Northmen became Christians and were to keep other Vikings off the Seine. For the king this was shrewd: a man who owned land at the river mouth had no wish to see strangers plunder it.
 
-Crucially, this was not the end of the story. The original grant was small. Flodoard reports that the Normans later received more territory, the Bessin and Maine region in 924, then the Cotentin and Avranchin in 933 under Rollo's son William Longsword. Normandy grew step by step, through negotiation and pressure, not with one stroke of the pen.
+Dudo tells a more generous version. In his account the king first offers Flanders, which Rollo turns down because of its marshes, and then adds the whole of Brittany to the land between the Epte and the sea.
+
+In reality the territory grew in stages. In 924, according to Flodoard, the Northmen were conceded Maine and the Bessin. In 933 Rollo's son William Longsword received "the land of the Bretons on the sea-shore", probably the Cotentin and Avranchin. These were closer to permissions than handovers, since the king had little say there himself. The bishops of Avranches did not dare return from exile in Rouen until 1030.
 
 Listen to *Koma Jarlsins* while you read on:
 
@@ -55,56 +55,76 @@ Listen to *Koma Jarlsins* while you read on:
 
 ## The foot kiss and other stories
 
-The most famous anecdote comes from later tradition. When Rollo was supposed to kiss the king's foot as a sign of homage, he refused and sent one of his warriors instead. The man lifted the foot so high that the king toppled backwards. It is a great scene, and it flatters the self-image of proud Northmen, which is exactly why it looks suspicious. Stories like this served to present the rulers of Normandy as equals of the king.
+The most famous anecdote is Dudo's. Rollo is told to kiss the king's foot and refuses: he will kneel before no one and kiss no one's foot. A warrior takes on the job, pulls the foot up to his mouth while standing, and the king topples over backwards. No other early source knows the scene. It flatters the rulers Dudo was writing for, which is exactly why it looks suspicious.
 
-The marriage to a royal daughter belongs in the same category. It would turn the treaty into an alliance between peers. Most scholars regard it as a later invention or exaggeration. What stands out is how much effort the chroniclers put in: Normandy needed a founding story that made its rule look legitimate and honourable.
+With Gisela, the king's daughter, a calendar helps. Charles the Simple first married in 907, so a legitimate daughter would still have been a toddler in 911. Dudo describes her as a tall, elegant woman. Some historians rescue the story with an illegitimate daughter or a child betrothal. The genealogist Settipani thinks the marriage is a mix-up.
+
+It is better attested that William Longsword had a different mother. A lament composed shortly after his death calls her a Christian from overseas. The Norman chroniclers turn her into Popa, the daughter of a Frankish count.
 
 ## Who was Rollo, really?
 
-This is where it gets difficult. Dudo makes him a Danish nobleman driven out of his homeland. The Icelandic sagas know a **Göngu-Hrólfr** (Hrolf the Walker), son of an earl of Møre in Norway, supposedly too big for any horse and therefore always on foot. Whether the two are the same man is open. The sagas were written down centuries later, and the identification is a hypothesis.
+This is where it gets difficult. Dudo makes him an exiled Dane. Snorri's *Heimskringla*, from the 13th century, has **Göngu-Hrólfr** (Hrolf the Walker), son of Earl Rögnvald of Møre in Norway, supposedly so big that no horse could carry him. King Harald outlawed him for raiding cattle in Viken, and he went on to win Normandy. Both versions are late. Many historians consider the Norwegian case stronger, but it is not settled.
 
-What is certain: Rollo is historical, so is his son William Longsword, and rule in Rouen passed to William and then to Richard I. Rollo's death is usually dated to around 930, but no one can say exactly.
+Genetics has not helped either. In 2016 Norwegian researchers opened the grave attributed to Rollo's great-grandson Richard II. The bones there and in the grave of Richard I turned out to be much older than Rollo, so they cannot belong to his descendants.
+
+Rollo died between 928 and 933. Flodoard mentions him for the last time in 928, and by 933 William appears as leader of the Northmen.
 
 ## What archaeology adds
 
-Unlike York or Hedeby, Normandy has yielded few clearly Viking Age settlement traces. That suggests the settlers were comparatively few and mixed quickly with the local population. Place names and loanwords therefore tell us more than excavations do. There is no mass cemetery to point to, and for that reason the question of how many Northmen actually came remains open. Some scholars think more of a warrior elite than of a mass migration.
+The Vikings are almost missing from the soil of Normandy. Only one grave is accepted as securely Viking, found at Pîtres, south of Rouen, in 1865: a burial with a pair of oval brooches, so probably a woman in Scandinavian dress. Then there are axes, swords and spearheads dredged from the lower Seine, only about half of them definitely Norse. Excavated settlements of the ninth and tenth centuries show no Scandinavian building style.
+
+Even the showpiece has gone. The Hague-Dike, an earthwork on the Cotentin, was long taken for a Viking fortress, until dating in 2004 placed it in the Bronze Age. The archaeologists Carpentier and Marcigny therefore reckon with only a few thousand Scandinavians, who were soon absorbed into Frankish society. Nobody can give an exact number.
 
 ## From Viking to Norman
 
-The change came surprisingly fast. By Rollo's grandson's generation the dukes spoke French, built churches and monasteries and married into Frankish noble families. The name itself gives away the origin: **Normandy** means "land of the Northmen". The term **Normans** became the collective name for the settlers' descendants, who increasingly saw themselves as French.
+The change took several generations. According to Flodoard, the Northmen of Rouen were still plundering Beauvais, Amiens and Noyon in 925, and the archbishop of Rouen had to ask for advice on converts who went back to the old faith. In 960 Rollo's grandson Richard I married Emma, daughter of the powerful Hugh the Great. Old Norse was probably spoken in Normandy until the early 11th century. The name itself gives away the origin: **Normandy** is the land of the Northmen.
 
-Still, Scandinavian traces survived, such as place names ending in -tot, -bec and -dalle, or seafaring words in French. For the linguistic side of this story, see the article on the [difference between Vikings and Norsemen](/en/blog/viking-vs-norse-difference/).
+What lasted is mainly place names: -tot for a farm, -bec for a stream, -dalle for a valley. There are seafaring words as well, such as *warec*, the old right to shipwrecked goods. For the linguistic side of this story, see the article on the [difference between Vikings and Norsemen](/en/blog/viking-vs-norse-difference/).
 
 ### Timeline
 
 1. **885-886:** Siege of Paris shows how far Vikings can push up the Seine.
-2. **911:** Defeat at Chartres and agreement with Charles the Simple, Rollo receives land around Rouen.
-3. **924 and 933:** Expansions of Norman territory according to Flodoard.
-4. **around 930:** Rollo dies, William Longsword succeeds him.
-5. **942:** William is murdered, his son Richard I follows as a child.
-6. **1066:** William the Conqueror, a direct descendant of Rollo, wins at Hastings.
+2. **911:** Viking defeat at Chartres, after which the Northmen receive land around Rouen.
+3. **918:** A royal charter names Rollo and his companions for the first time.
+4. **924 and 933:** Further concessions in the west, according to Flodoard.
+5. **928 to 933:** Rollo dies at some point in these years, William Longsword succeeds him.
+6. **942:** William is murdered, his son Richard I follows at the age of about ten.
+7. **1066:** William the Conqueror, five generations down from Rollo, wins at Hastings.
 
 ## Rouen as a centre of power
 
-Rouen had been a bishopric since Roman times, and the Vikings took over the existing administration rather than smashing it. That is a key point. Where they found a working system, they used it. Churches were rebuilt, monasteries got their property back and trade on the Seine restarted. The new lords relied on the very institutions they had once plundered.
+Rouen had been a bishopric since Roman times, and Rollo came to terms with its archbishop. He also had relics brought back to the abbey of Saint-Ouen. It was no monastic springtime yet: even in 996, at the end of his grandson Richard I's reign, one count finds only four monasteries.
 
-Under William Longsword this course continued. He strengthened ties to the Frankish court and the church, but also became entangled in the power struggles of the West Frankish magnates. His murder in 942 shows how unstable things remained. That the duchy survived this crisis, with Richard I still a child, speaks for the stability Rollo's successors had built.
+William Longsword joined in the power struggles of the West Frankish magnates and from 939 raided the lands of Count Arnulf of Flanders, for which he was excommunicated. On 17 December 942 Arnulf's men lured him to a meeting and killed him. His family's rule survived even that, although the heir was a child.
 
 ## Why the model worked
 
-You can read the treaty of 911 as an early example of how states dealt with mobile enemies: if you cannot beat them, you make them your border guards. It worked because both sides gained. Rollo got legitimacy and fixed holdings, the king got a buffer on the coast.
+The king took an enemy he could not drive out for good and made him a border guard. Rollo got recognised possession, Charles a buffer on the coast.
 
-My own assessment: the treaty was less a triumph of diplomacy than an admission that a military solution was out of reach. That is exactly why it is so revealing. It shows the Viking Age was not only about raiding but also about state formation, and that integration is sometimes a more stable path than deterrence.
+My own assessment: this was no triumph of diplomacy. Charles gave away land he barely controlled and got a promise of peace that ended in fresh raids in 925. Nobody in 911 could have known that a stable principality would come of it.
 
 ## The legacy
 
-Normandy did not remain a foreign body after 911. It became a core region of medieval France. Compare it with other settlement zones: England got the Danelaw, the east got the Rus, Normandy got a duchy. Only the last survived as a state, probably because it built on existing structures and adopted the language and religion of its surroundings early. That was no accident but the result of clever politics over several generations. For the whole chronology, see the [Viking Age timeline 793-1066](/en/blog/viking-age-timeline-793-1066/).
+In 1204 the French king Philip II took Normandy back. By then Normans had conquered England and founded lordships of their own in southern Italy and Sicily. For how this fits into the wider period, see the [Viking Age timeline 793-1066](/en/blog/viking-age-timeline-793-1066/).
 
-The Viking who received a few river villages in 911 thus stands at a turning point of European history. Whether he was really called Robert, kissed the king's foot or was a Dane matters less than the question of why his descendants became French so quickly. The answer probably lies in baptism, in land and in the marriages that took Rollo's family into the Frankish elite.
+## FAQ
+
+### Was Rollo the brother of Ragnar Lothbrok?
+
+No, that is an invention of the TV series *Vikings*. Neither Flodoard nor Dudo nor Snorri makes him Ragnar's brother, and the show places Rollo in events that happened before he was born.
+
+### Was Rollo the first duke of Normandy?
+
+By modern reckoning yes, by the usage of his own day no. The ducal title only became established between 987 and 1006, and the first to be styled duke was Rollo's great-grandson Richard II.
+
+### Is Rollo related to William the Conqueror?
+
+Yes. The line runs through William Longsword, Richard I, Richard II and Robert I to William the Conqueror.
 
 ## Sources
 
-- Flodoard of Reims: Annales (tenth century)
-- Dudo of Saint-Quentin: De moribus et actis primorum Normanniae ducum (around 1000)
-- Snorri Sturluson: Heimskringla, mention of Göngu-Hrólfr
-- General surveys of the history of Normandy and the Normans
+- Dudo of Saint-Quentin: [Gesta Normannorum, translated by Felice Lifshitz](https://sourcebooks.web.fordham.edu/source/dudu-stquentin-gesta-trans-lifshitz.asp), chapters 12 and 13
+- ORB Encyclopedia: [Rollo and the Northmen of Rouen](https://the-orb.arlima.net/encyclop/high/normandy/normhist/n10th2-3.html), with the evidence from Flodoard and the charter of 918
+- Foundation for Medieval Genealogy: Medieval Lands, Normandy, extracts from the charter, Flodoard and the chronicles
+- Snorri Sturluson: [Heimskringla, Harald Harfager's Saga](https://en.wikisource.org/wiki/Heimskringla/Harald_Harfager%27s_Saga), chapter 24
+- Carpentier and Marcigny: [article on the archaeology of the Vikings in Normandy](https://journals.openedition.org/nordiques/5294) (Nordiques, 2015, in French)
