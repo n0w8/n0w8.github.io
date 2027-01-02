@@ -1,7 +1,7 @@
 ---
 title: "The Viking Drinking Feast: Rules, Horns and Toasts"
 description: "The Viking drinking feast had firm rules: who sat where, who was toasted, what the Hávamál and sagas say, and what finds reveal about horns, cups and glass."
-pubDate: 2026-01-01
+pubDate: 2027-01-02
 category: "Alltag & Kultur"
 tags: ["Viking Daily Life", "Mead", "Viking Age", "Longhouse", "Sagas", "Hávamál"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"

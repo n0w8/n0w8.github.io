@@ -1,7 +1,7 @@
 ---
 title: "Trinkgelage der Wikinger: Regeln, Hörner und Trinksprüche"
 description: "Das Trinkgelage der Wikinger folgte festen Regeln: Wer saß wo, wem wurde zugetrunken, was verraten Hávamál und Sagas und was sagen Funde über Horn und Becher?"
-pubDate: 2026-01-01
+pubDate: 2027-01-02
 category: "Alltag & Kultur"
 tags: ["Wikinger Alltag", "Met", "Wikingerzeit", "Langhaus", "Sagas", "Hávamál"]
 heroImage: "/images/library/geschichte/snow-settlement.jpg"
